@@ -11,6 +11,8 @@
   Cache-Control: public, max-age=604800
 /coord/icons/*
   Cache-Control: public, max-age=604800
+/dict/*
+  Cache-Control: public, max-age=604800
 /show/*
   X-Robots-Tag: noindex, nofollow
 /forum/*

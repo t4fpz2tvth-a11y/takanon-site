@@ -1,0 +1,23 @@
+he-words.bin: the Hebrew word list used by this site's typing-slip check
+=======================================================================
+
+he-words.bin is a Bloom filter (a compact yes/no index) of the 467,683 Hebrew words of the Hspell project's word list,
+version 1.4. It is a word list generated from Hspell's dictionary, and is therefore licensed, like Hspell itself,
+under the GNU Affero General Public License (AGPL) version 3. The full text of the licence is in COPYING.txt, next to
+this file.
+
+Hspell is copyright (C) 2000-2017 Nadav Har'El and Dan Kenigsberg.
+Hspell: http://hspell.ivrix.org.il/   (source: https://github.com/ivrix/hspell)
+
+How the file was made: tools/dict/mkbloom.py in this site's source reads he_IL.dic and he_IL.aff (Hspell 1.4 in Myspell
+format, as distributed in https://github.com/LibreOffice/dictionaries, directory he_IL) and writes the filter. No
+change was made to the words; final letters are folded into ordinary ones before hashing.
+
+The source of this site, including the page that reads the file and the script that builds it, is public:
+https://github.com/t4fpz2tvth-a11y/takanon-site
+
+There is no warranty of any kind for this file.
+
+---------------------------------------------------------------------------------------------------------------------
+הקובץ he-words.bin הוא אינדקס דחוס של רשימת המילים של פרויקט Hspell (בודק האיות העברי החופשי של נדב הראל ודן קניגסברג),
+גרסה 1.4. הוא מופץ, כמו Hspell עצמו, ברישיון GNU AGPL גרסה 3 (הנוסח המלא: COPYING.txt). קוד המקור של האתר פתוח בכתובת שלמעלה.

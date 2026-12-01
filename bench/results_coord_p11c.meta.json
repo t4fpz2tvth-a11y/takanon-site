@@ -1,0 +1,35 @@
+{
+ "out": "bench/results_coord_p11c.json",
+ "set": "valid",
+ "target": "coord",
+ "tag": "p11c",
+ "exp": "live",
+ "judge": "anthropic/claude-sonnet-5.5",
+ "judges": null,
+ "reps": 3,
+ "site": "https://takanon-site.pages.dev",
+ "started": "2026-12-01T19:57:24.989Z",
+ "written": "2026-12-01T20:07:25.612Z",
+ "finished": false,
+ "builds": [
+  "13dc3edb"
+ ],
+ "summary": {
+  "anthropic/claude-haiku-5.5": {
+   "rows": 63,
+   "scored": 63,
+   "infra": 0,
+   "infra_by": {},
+   "unscored": 0,
+   "mean": 1.381,
+   "mean_unseen": 1.353,
+   "scored_unseen": 51,
+   "no_serious": 0.937,
+   "reps": 2,
+   "left_out_share": 0,
+   "builds": [
+    "13dc3edb"
+   ]
+  }
+ }
+}

@@ -9,8 +9,8 @@
 // 30.11.2026 (Yoni: "גם אם אין תשובה למקרה הספציפי, אם יש סעיף שמדבר על מקרה כללי"): a fourth case, st: 'route' — no clause names
 // the circumstance, and the answer gave the request by a general power ("נסיבות יוצאות דופן"). Sent by the preview copies (PV15).
 // 2.12.2026 (Yoni: a coordinator asked the follow-up box for something the page has a button for): a fifth case, st: 'cmd' — a
-// follow-up in the coordinators' bot that opened as a request ("תכתוב…", "תכין…") and fitted none of the page's actions. Only the
-// opening verb is sent and kept ("cmd:verb:תכתוב"), never the follow-up's words: it counts what else is asked of the box.
+// follow-up in the coordinators' bot that opened as a request ("תכתוב…", "תכין…") and fitted none of the page's actions. Yoni chose
+// to keep the follow-up itself ("הכל", 11:03), scrubbed as the others: it shows what else is asked of the box.
 // POST { q, st, step, words, build, page, lang, q0?, a0?, asked? } -> { ok }
 import { json, text, setup, sha } from '../_lib.js';
 const PER_HOUR = 40;
@@ -25,9 +25,8 @@ export async function onRequestPost({ request, env }) {
   if (!origin && request.headers.get('Sec-Fetch-Site') !== 'same-origin') return text('forbidden', 403);
   if (!env.DB) return text('the storage is not connected yet (binding DB)', 503);
   let b; try { b = await request.json(); } catch (_) { return text('bad request', 400); }
-  const cmd = b && b.st === 'cmd' ? /^cmd:verb:([א-ת]{2,10})$/.exec(String(b.q || '')) : null;
-  if (b && b.st === 'cmd' && !cmd) return text('bad request', 400);
-  const q = cmd ? 'בקשה לפעולה שהדף לא זיהה, נפתחה במילה "' + cmd[1] + '"' : scrub(b && b.q, 300);
+  const cmd = !!(b && b.st === 'cmd');
+  const q = scrub(b && b.q, 300);
   if (!q) return text('bad request', 400);
   await setup(env);
   const now = Date.now(), ipH = (await sha((request.headers.get('CF-Connecting-IP') || 'x') + '|miss')).slice(0, 16);

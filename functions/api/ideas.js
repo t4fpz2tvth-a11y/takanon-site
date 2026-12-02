@@ -13,7 +13,7 @@
 //   POST { op: 'done', id }                 -> { ok }             the files are in: the head is told now
 //   POST { op: 'mine' }                     -> { rows }           the sender's own suggestions and the replies (marks them seen)
 //   POST { op: 'list' }          (the head) -> { rows, waiting }
-//   POST { op: 'reply', id, text, verdict } (the head) -> { ok, sent }   the sender gets a notification
+//   POST { op: 'reply', id, text, verdict } (the head) -> { ok, sent, mailed }   the sender gets a notification and a mail
 //   POST { op: 'piece', fid, seq }          -> { data }           the head, or the sender of that file
 //   POST { op: 'access' } / { op: 'access', uids: [...] } (the head) -> { people: [{ uid, name, on }] }
 //   POST { op: 'delete', id }    (the head) -> { ok }             the suggestion and its files
@@ -51,6 +51,33 @@ async function tellHead(env, origin, row) {
   try { sent = await notify(env, 'admin', 'הצעה חדשה מאת ' + row.name, link); } catch (_) {}
   try { mailed = await headMail(env, origin, 'הצעה חדשה מאת ' + row.name, 'התקבלה הצעה חדשה בתיבת ההצעות של בוט הרכזים, מאת ' + row.name + '.\nההצעה עצמה מחכה בבוט: ניהול > הצעות. היא תישאר פתוחה, עם תזכורת יומית, עד שתיכתב לה תגובה.', link); } catch (_) {}
   return { sent, mailed };
+}
+// 2.12.2026 21:34 (Yoni: "השולח יקבל מייל"): the head's reply also goes to the sender by mail, to the address the sender gave in
+// the details form (log/<uid>), through the small script of the department's tracking sheet, as the remarks on cases do. A script
+// that has the tool "idea_reply" (Code.gs of 2.12.2026) words it as a reply to a suggestion; an older script does not know the
+// tool, and the mail goes through "send_mail", whose own wording speaks of a remark on a case, so the label says what it is.
+async function mailSender(env, uid, link, reply, verdict) {
+  try {
+    const row = await env.DB.prepare('SELECT data FROM docs WHERE path = ?').bind('config/sheet').first(), cfg = row ? JSON.parse(row.data) : {};
+    const secret = (env.SHEET_SECRET && String(env.SHEET_SECRET).length >= 24) ? String(env.SHEET_SECRET) : cfg.secret || '';
+    const rec = await env.DB.prepare('SELECT data FROM docs WHERE path = ?').bind('log/' + uid).first(), to = rec ? String(JSON.parse(rec.data).email || '').trim() : '';
+    if (!cfg.url || secret.length < 24 || to.length > 120 || !/^[^@\s,;<>]+@[^@\s,;<>]+\.[^@\s,;<>]+$/.test(to)) return false;
+    const call = async (tool, args) => { const r = await fetch(cfg.url, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ tool, args, secret }), redirect: 'follow' }); let j = null; try { j = JSON.parse(await r.text()); } catch (_) {} return j; };
+    const text = (verdict ? verdict + '. ' : '') + reply;
+    let j = await call('idea_reply', { to, link, text: text.slice(0, 3000) });
+    if (!(j && j.ok)) j = await call('send_mail', { to, link, label: 'תיבת ההצעות: תגובה להצעה ששלחת (לא מקרה של סטודנט)', text: text.slice(0, 700) });
+    return !!(j && j.ok);
+  } catch (_) { return false; }
+}
+// 2.12.2026 21:34 (Yoni: "לשמור על הצעות חצי שנה"): a suggestion that got its reply is kept for half a year from the reply, then
+// removed with its files. One that still waits for a reply is never removed by time.
+const KEEP = 183 * 864e5;
+async function sweep(env, now) {
+  try {
+    const old = 'SELECT id FROM ideas WHERE reply_t IS NOT NULL AND reply_t < ?';
+    await env.DB.batch([env.DB.prepare('DELETE FROM idea_chunks WHERE fid IN (SELECT fid FROM idea_files WHERE idea IN (' + old + '))').bind(now - KEEP),
+      env.DB.prepare('DELETE FROM idea_files WHERE idea IN (' + old + ')').bind(now - KEEP), env.DB.prepare('DELETE FROM ideas WHERE reply_t IS NOT NULL AND reply_t < ?').bind(now - KEEP)]);
+  } catch (_) {}
 }
 export async function onRequestPost({ request, env, waitUntil }) {
   const url = new URL(request.url), origin = request.headers.get('Origin');
@@ -134,6 +161,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   // ---- the head
   if (!u.admin) return json({ code: 'permission_denied' }, 403);
   if (b.op === 'list') {
+    await sweep(env, now);
     const rs = (await env.DB.prepare('SELECT id, uid, name, body, t, verdict, reply, reply_t, seen FROM ideas WHERE ' + READY + ' ORDER BY t DESC LIMIT 500').bind(now - 600e3).all()).results || [];
     const fs = await filesOf(env, rs.map(r => r.id));
     return json({ waiting: rs.filter(r => !r.reply_t).length, verdicts: VERDICTS,
@@ -145,8 +173,10 @@ export async function onRequestPost({ request, env, waitUntil }) {
     const row = await env.DB.prepare('SELECT uid, base FROM ideas WHERE id = ?').bind(id).first();
     if (!row) return json({ error: 'missing' }, 404);
     await env.DB.prepare('UPDATE ideas SET reply = ?, verdict = ?, reply_t = ?, ready = 1 WHERE id = ?').bind(reply, verdict, now, id).run();
-    let sent = 0; try { sent = await notify(env, row.uid, 'רמ״ח הגיב להצעה שלך', url.origin + (row.base === '/coord-next/' ? '/coord-next/' : '/coord/') + '?ideas=1'); } catch (_) {}
-    return json({ ok: true, sent });
+    const link = url.origin + (row.base === '/coord-next/' ? '/coord-next/' : '/coord/') + '?ideas=1';
+    let sent = 0; try { sent = await notify(env, row.uid, 'רמ״ח הגיב להצעה שלך', link); } catch (_) {}
+    const mailed = row.uid === 'admin' ? false : await mailSender(env, row.uid, url.origin + '/coord/?ideas=1', reply, verdict);   // the script takes links to /coord/ only
+    return json({ ok: true, sent, mailed });
   }
   if (b.op === 'delete') {
     const id = String(b.id || ''); if (!ID.test(id)) return json({ error: 'bad id' }, 400);

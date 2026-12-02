@@ -44,7 +44,7 @@ async function sendOne(env, k, endpoint) {
   if (r.status === 404 || r.status === 410) await env.DB.prepare('DELETE FROM push_subs WHERE endpoint = ?').bind(endpoint).run();   // the device unsubscribed
   return r.status;
 }
-async function notify(env, uid, body, url) {
+export async function notify(env, uid, body, url) {
   const subs = (await env.DB.prepare('SELECT endpoint FROM push_subs WHERE uid = ?').bind(uid).all()).results || [];
   if (!subs.length) return 0;
   await env.DB.prepare('INSERT INTO push_msg (uid, body, url, t) VALUES (?, ?, ?, ?) ON CONFLICT (uid) DO UPDATE SET body = excluded.body, url = excluded.url, t = excluded.t').bind(uid, body, url, Date.now()).run();
@@ -121,13 +121,13 @@ const cfgDel = (env, k) => env.DB.prepare('DELETE FROM push_cfg WHERE k = ?').bi
 const quietNow = () => { const h = ilHour(Date.now()); return h >= 23 || h < 7; };
 // a mail to the department's mailbox through the sheet's script. A script that has the tool "alert" (Code.gs of 24.11.2026) sends
 // it under its own subject; an older script does not know the tool, and the mail goes through "send_mail", marked as an alert
-async function headMail(env, origin, title, text) {
+export async function headMail(env, origin, title, text, link0) {
   try {
     const row = await env.DB.prepare('SELECT data FROM docs WHERE path = ?').bind('config/sheet').first(), cfg = row ? JSON.parse(row.data) : {};
     const secret = (env.SHEET_SECRET && String(env.SHEET_SECRET).length >= 24) ? String(env.SHEET_SECRET) : cfg.secret || '';
     if (!cfg.url || secret.length < 24) return false;
     const call = async (tool, args) => { const r = await fetch(cfg.url, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ tool, args, secret }), redirect: 'follow' }); let j = null; try { j = JSON.parse(await r.text()); } catch (_) {} return j; };
-    const link = origin + '/coord/';
+    const link = link0 || origin + '/coord/';
     let j = await call('alert', { title, text, link });
     if (!(j && j.ok)) j = await call('send_mail', { to: 'r_academy@aguda.org.il', label: 'התראת מערכת (לא הערה למקרה): ' + title, text, link });
     return !!(j && j.ok);
@@ -257,6 +257,12 @@ const ilHour = t => Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Je
 const ilDow = t => new Date(ilDay(t) + 'T12:00:00Z').getUTCDay();   // the day of the week in Israel, 0 = Sunday
 // 28.11.2026 (Yoni): the reminders about open cases go out as notifications only (never a mail), Sunday to Thursday, 9:00 to 18:00
 export const workHours = t => ilDow(t) <= 4 && ilHour(t) >= 9 && ilHour(t) < 18;
+// the suggestions that wait for the head's reply (/api/ideas keeps them; a suggestion whose files never finished arriving counts after ten minutes)
+async function waitingIdeas(env, now) {
+  try { const r = await env.DB.prepare('SELECT COUNT(*) AS n, MIN(t) AS t0 FROM ideas WHERE reply_t IS NULL AND (ready = 1 OR t < ?)').bind(now - 600e3).first(); if (!r || !r.n) return { n: 0 };
+    const o = await env.DB.prepare('SELECT base FROM ideas WHERE reply_t IS NULL AND (ready = 1 OR t < ?) ORDER BY t LIMIT 1').bind(now - 600e3).first();
+    return { n: r.n, t0: r.t0, base: o && o.base === '/coord-next/' ? '/coord-next/' : '/coord/' }; } catch (_) { return { n: 0 }; }   // no table yet: nothing waits
+}
 export async function onRequestGet({ env }) {
   if (!env.DB) return json({ error: 'not set up' }, 503);
   await setup(env); await tables(env);
@@ -281,7 +287,11 @@ export async function onRequestPost({ request, env }) {
       const cases = rs.map(r => { try { return JSON.parse(r.data); } catch (_) { return null; } }), parts = [];
       if (doDay) { const w = dueToday(cases, day, now, ilDow(now) === 0); await mark(uid, day); if (w.n) parts.push(w.n === 1 ? 'מקרה אחד למעקב היום' : w.n + ' מקרים למעקב היום'); }
       if (doEve) { const n = dueWeekend(cases, now); await mark(uid, day + 'w'); if (n) parts.push(n === 1 ? 'מקרה אחד עם יעד בסוף השבוע' : n + ' מקרים עם יעד בסוף השבוע'); }
-      if (parts.length && await notify(env, uid, parts.join(' · '), origin + '/coord/?my=1')) sent++;
+      // 2.12.2026 (Yoni: "וזה יבקש ממני להתייחס לזה, עד שאני אגיב"): the head's daily reminder of the suggestions that still wait for his reply
+      let ideasUrl = '';
+      if (doDay && uid === 'admin') { try { const w = await waitingIdeas(env, now); if (w.n) { const d = Math.floor((now - w.t0) / 864e5);
+        parts.push((w.n === 1 ? 'הצעה אחת מחכה לתגובה שלך' : w.n + ' הצעות מחכות לתגובה שלך') + (d >= 1 ? (w.n === 1 ? ', כבר ' : ', הוותיקה כבר ') + (d === 1 ? 'יום' : d + ' ימים') : '')); if (parts.length === 1) ideasUrl = origin + w.base + '?ideas=1'; } } catch (_) {} }
+      if (parts.length && await notify(env, uid, parts.join(' · '), ideasUrl || origin + '/coord/?my=1')) sent++;
     }
     await env.DB.prepare('DELETE FROM push_day WHERE day < ?').bind(ilDay(now - 7 * 864e5)).run();
     return json({ sent, health });

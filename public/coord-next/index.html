@@ -506,6 +506,197 @@
     async function counts() { try { var r = await call('/api/db', { op: 'list', path: 'fb', limit: 2000 }); var n = ((await r.json()).docs || []).filter(function (x) { return !x.data.read; }).length; btn.textContent = 'משובים' + (n ? ' (' + n + ' חדשים)' : ''); } catch (_) {} }
     feedbackTab.counts = counts;
   }
+  // 2.12.2026 21:03 (Yoni: "לרכזים וגם ליו"רים יש רעיונות והצעות ומחשבות שהם רוצים לתת לי, שזה לא מקרה ספציפי... שזה יגיע אליי...
+  // וזה יבקש ממני להתייחס לזה, עד שאני אגיב, ככה שזה לא ילך לאיבוד במיילים, וגם לא בוואטסאפ"): the suggestions box (/api/ideas).
+  // Whoever the head let in (for now the campus chairs he named) has a button that opens a small form: the idea, files if they
+  // wish, and below it what they sent before with the head's replies. The head has "הצעות" with the number that waits for him;
+  // a suggestion stays open until he writes a reply, and the sender is then told. No model is called.
+  // 21:08 (Yoni: "שגם תציג לי... כאילו אני גם יו"ר קמפוס"): the head opens the sender's form himself ("לראות כמו יו״ר קמפוס",
+  // or ?ideas=demo); what he sends from there is marked as a trial and reaches his own list like any other.
+  var IDEAS = /^\/coord-next\//.test(location.pathname);   // the trial copy only, until Yoni approves it for the live page
+  var IDEA_MAX_FILES = 5, IDEA_MAX_FILE = 8 * 1048576, IDEA_PIECE = 510000;
+  function ideaUi() {
+    var dk = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
+    var line = 'var(--field-edge, #8A93A6)', soft = 'var(--muted, ' + (dk ? '#9BA5BA' : '#566079') + ')';
+    return { line: line, soft: soft, sheet: 'var(--sheet, ' + (dk ? '#161D2B' : '#fff') + ')', ink: 'var(--ink, ' + (dk ? '#E6EAF2' : '#141B2D') + ')',
+      bs: 'font:inherit;min-height:44px;padding:0 1rem;border-radius:10px;border:1px solid ' + line + ';background:transparent;color:inherit;cursor:pointer',
+      main: 'font:inherit;font-weight:600;min-height:44px;padding:0 1.2rem;border-radius:10px;border:1px solid var(--accent, #1F5FBF);background:var(--accent, #1F5FBF);color:#fff;cursor:pointer',
+      ta: 'font:inherit;width:100%;box-sizing:border-box;padding:.6rem .7rem;border-radius:10px;border:1px solid ' + line + ';background:transparent;color:inherit;resize:vertical',
+      esc: function (s) { return String(s == null ? '' : s).replace(/[<>&"]/g, function (c) { return { '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;' }[c]; }); },
+      when: function (t) { try { return new Date(t).toLocaleString('he-IL', { day: 'numeric', month: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit' }); } catch (_) { return ''; } },
+      size: function (n) { return n >= 1048576 ? (Math.round(n / 104857.6) / 10) + ' מ״ב' : Math.max(1, Math.round(n / 1024)) + ' ק״ב'; } };
+  }
+  function ideaDialog(id, title, inner, btn, onClose) {
+    var U = ideaUi(), d = document.createElement('div'); d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-labelledby', id + '-t');
+    d.setAttribute('style', 'position:fixed;inset:0;z-index:100;background:rgba(14,19,30,.6);display:grid;place-items:center;padding:16px;font:15px/1.6 inherit');
+    d.innerHTML = '<div dir="rtl" style="background:' + U.sheet + ';color:' + U.ink + ';max-width:640px;width:100%;box-sizing:border-box;padding:1.2rem;border-radius:14px;display:grid;gap:.8rem;max-height:90vh;overflow:auto">' +
+      '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><h2 id="' + id + '-t" style="font-size:1.15rem;margin:0">' + title + '</h2><button type="button" data-close style="' + U.bs + '">סגירה</button></div>' + inner + '</div>';
+    var app = document.querySelector('.app'), bar = btn && btn.closest('div'); if (app) app.inert = true; if (bar) bar.inert = true;
+    var shut = function () { document.removeEventListener('keydown', onKey, true); d.remove(); if (app) app.inert = false; if (bar) bar.inert = false; if (onClose) onClose(); try { if (btn) btn.focus(); } catch (_) {} };
+    var onKey = function (e) { if (e.key === 'Escape' && d.isConnected && !document.querySelector('[role="alertdialog"]')) { e.preventDefault(); if (!d.__busy || !d.__busy()) shut(); } };
+    document.addEventListener('keydown', onKey, true);
+    document.body.appendChild(d);
+    d.querySelector('[data-close]').addEventListener('click', shut);
+    tapOut(d, shut, function () { return (d.__busy && d.__busy()) || (d.__dirty && d.__dirty()); });
+    setTimeout(function () { var h = d.querySelector('#' + id + '-t'); if (h) { h.setAttribute('tabindex', '-1'); h.focus(); } }, 0);
+    d.__shut = shut;
+    return d;
+  }
+  async function ideaApi(body) { var r = await call('/api/ideas', body), j = null; try { j = await r.json(); } catch (_) {} if (!r.ok) { var e = new Error((j && (j.error || j.code)) || String(r.status)); e.status = r.status; throw e; } return j || {}; }
+  function ideaB64(u8) { var s = ''; for (var i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000)); return btoa(s); }
+  // a file of a suggestion, read back piece by piece: a picture is shown in place, anything else is saved to the device
+  async function ideaFileOpen(f, b) {
+    var U = ideaUi(), was = b.textContent, li = b.closest('[data-idea]') || b.parentNode, old = li.querySelector('[data-shot="' + f.fid + '"]');
+    if (old) { old.remove(); return; }
+    b.disabled = true;
+    try {
+      var parts = [];
+      for (var i = 0; i < f.n; i++) { b.textContent = 'טוען… ' + Math.round(100 * i / f.n) + '%'; var j = await ideaApi({ op: 'piece', fid: f.fid, seq: i }), bin = atob(j.data), u8 = new Uint8Array(bin.length); for (var k = 0; k < bin.length; k++) u8[k] = bin.charCodeAt(k); parts.push(u8); }
+      var url = URL.createObjectURL(new Blob(parts, { type: f.mime || 'application/octet-stream' }));
+      if (/^image\/(png|jpe?g|gif|webp)$/i.test(f.mime)) { var im = document.createElement('img'); im.src = url; im.alt = f.name; im.setAttribute('data-shot', f.fid); im.setAttribute('style', 'max-width:100%;border-radius:8px;border:1px solid ' + U.line + ';grid-column:1/-1'); b.parentNode.insertAdjacentElement('afterend', im); }
+      else { var a = document.createElement('a'); a.href = url; a.download = f.name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(url); }, 60000); }
+      b.textContent = was;
+    } catch (_) { b.textContent = 'הקובץ לא נטען. לנסות שוב'; }
+    b.disabled = false;
+  }
+  function ideaFilesHtml(files) {
+    var U = ideaUi();
+    return files && files.length ? '<div style="display:flex;flex-wrap:wrap;gap:6px">' + files.map(function (f) { return '<button type="button" data-file="' + U.esc(f.fid) + '" style="font:inherit;font-size:.9rem;min-height:40px;padding:0 .8rem;border-radius:8px;border:1px solid ' + U.line + ';background:transparent;color:inherit;cursor:pointer;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">📎 <bdi>' + U.esc(f.name) + '</bdi> (' + U.size(f.size) + ')</button>'; }).join('') + '</div>' : '';
+  }
+  // ---- the sender's form (demo: the head, trying it as a campus chair would see it)
+  function ideaBox(btn, demo) {
+    var U = ideaUi(), picked = [], busy = false, rows = [];
+    var d = ideaDialog('tk-id', 'רעיון או הצעה', 
+      (demo ? '<p style="margin:0;padding:.5rem .7rem;border-radius:10px;border:1px dashed ' + U.line + ';font-size:.9rem">כך יו״ר קמפוס רואה את התיבה. מה שתשלח מכאן יסומן ״הצעת ניסיון״ ויגיע לרשימת ההצעות שלך כמו כל הצעה, כך שאפשר לנסות גם את התגובה.</p>' : '') +
+      '<p style="margin:0;color:' + U.soft + ';font-size:.92rem">רעיון, הצעה או מחשבה ליוני, שאינם מקרה של סטודנט. ההצעה מגיעה אליו עם השם שלך, ורק הוא רואה אותה. היא נשארת פתוחה אצלו עד שהוא עונה, והתגובה תופיע כאן. בלי פרטים מזהים של סטודנטים.</p>' +
+      '<label for="tk-id-text" style="font-weight:600">מה ההצעה?</label>' +
+      '<textarea id="tk-id-text" rows="5" maxlength="4000" style="' + U.ta + '"></textarea>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center"><input type="file" id="tk-id-file" multiple hidden><button type="button" id="tk-id-pick" style="' + U.bs + '">צירוף קבצים</button><span style="color:' + U.soft + ';font-size:.85rem">עד ' + IDEA_MAX_FILES + ' קבצים, עד 8 מ״ב כל אחד</span></div>' +
+      '<ul id="tk-id-files" style="list-style:none;margin:0;padding:0;display:grid;gap:.3rem"></ul>' +
+      '<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><button type="button" id="tk-id-send" style="' + U.main + '">שליחה ליוני</button><span id="tk-id-say" role="status" style="min-height:1.4em"></span></div>' +
+      '<h3 style="font-size:1rem;margin:.4rem 0 0">ההצעות ששלחתי</h3><div id="tk-id-mine">טוען…</div>', btn, function () { if (btn && btn.__refresh) btn.__refresh(); });
+    var ta = d.querySelector('#tk-id-text'), inp = d.querySelector('#tk-id-file'), fl = d.querySelector('#tk-id-files'), say = d.querySelector('#tk-id-say'), send = d.querySelector('#tk-id-send'), mine = d.querySelector('#tk-id-mine');
+    d.__busy = function () { return busy; }; d.__dirty = function () { return !!ta.value.trim() || picked.length > 0; };
+    function paintFiles() {
+      fl.innerHTML = picked.map(function (f, i) { return '<li style="display:flex;justify-content:space-between;align-items:center;gap:8px;border:1px solid ' + U.line + ';border-radius:8px;padding:.25rem .6rem"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap"><bdi>' + U.esc(f.name) + '</bdi> (' + U.size(f.size) + ')</span><button type="button" data-drop="' + i + '" aria-label="הסרת ' + U.esc(f.name) + '" style="font:inherit;min-height:40px;padding:0 .7rem;border:0;background:none;color:inherit;text-decoration:underline;cursor:pointer">הסרה</button></li>'; }).join('');
+    }
+    d.querySelector('#tk-id-pick').addEventListener('click', function () { inp.click(); });
+    inp.addEventListener('change', function () {
+      var skipped = [];
+      [].slice.call(inp.files || []).forEach(function (f) { if (!f.size || f.size > IDEA_MAX_FILE) skipped.push(f.name + ' (גדול מ־8 מ״ב)'); else if (picked.length >= IDEA_MAX_FILES) skipped.push(f.name + ' (יותר מ־' + IDEA_MAX_FILES + ' קבצים)'); else picked.push(f); });
+      inp.value = ''; paintFiles(); say.textContent = skipped.length ? 'לא צורף: ' + skipped.join(', ') : '';
+    });
+    fl.addEventListener('click', function (e) { var b = e.target.closest('[data-drop]'); if (!b || busy) return; picked.splice(Number(b.getAttribute('data-drop')), 1); paintFiles(); d.querySelector('#tk-id-pick').focus(); });
+    function paintMine() {
+      mine.innerHTML = rows.length ? '<ul style="list-style:none;margin:0;padding:0;display:grid;gap:.6rem">' + rows.map(function (r) {
+        return '<li data-idea="' + U.esc(r.id) + '" style="border:1px solid ' + U.line + ';border-radius:10px;padding:.7rem .8rem;display:grid;gap:.35rem">' +
+          '<div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:' + U.soft + ';font-size:.85rem"><span>' + U.esc(U.when(r.t)) + '</span><b style="color:' + U.ink + '">' + (r.replyT ? (r.verdict ? U.esc(r.verdict) : 'יש תגובה') + (r.fresh ? ' · חדש' : '') : 'מחכה לתגובה') + '</b></div>' +
+          '<div style="white-space:pre-wrap;overflow-wrap:anywhere">' + U.esc(r.text) + '</div>' + ideaFilesHtml(r.files) +
+          (r.replyT ? '<div style="border-inline-start:3px solid var(--accent, #1F5FBF);padding-inline-start:.7rem;display:grid;gap:.15rem"><span style="color:' + U.soft + ';font-size:.85rem">התגובה של יוני · ' + U.esc(U.when(r.replyT)) + '</span><div style="white-space:pre-wrap;overflow-wrap:anywhere">' + U.esc(r.reply) + '</div></div>' : '') + '</li>'; }).join('') + '</ul>'
+        : '<p style="margin:0;color:' + U.soft + '">עוד לא נשלחו הצעות.</p>';
+    }
+    async function load() { try { rows = (await ideaApi({ op: 'mine' })).rows || []; paintMine(); } catch (_) { mine.textContent = 'הרשימה לא נטענה. נסו שוב.'; } }
+    mine.addEventListener('click', function (e) { var b = e.target.closest('[data-file]'); if (!b) return; var fid = b.getAttribute('data-file'), f = null; rows.forEach(function (r) { (r.files || []).forEach(function (x) { if (x.fid === fid) f = x; }); }); if (f) ideaFileOpen(f, b); });
+    send.addEventListener('click', async function () {
+      var txt = ta.value.trim(); if (busy) return;
+      if (txt.length < 3) { say.textContent = 'כתבו את ההצעה לפני השליחה.'; ta.focus(); return; }
+      busy = true; send.disabled = true; say.textContent = 'שולח…'; var failed = [];
+      try {
+        var id = (await ideaApi({ op: 'send', text: txt, files: picked.length, demo: !!demo })).id;
+        for (var i = 0; i < picked.length; i++) {
+          var f = picked[i];
+          try {
+            var u8 = new Uint8Array(await f.arrayBuffer()), n = Math.max(1, Math.ceil(u8.length / IDEA_PIECE));
+            var fid = (await ideaApi({ op: 'file', idea: id, name: f.name, mime: f.type || '', size: u8.length, n: n })).fid;
+            for (var s = 0; s < n; s++) { say.textContent = 'מעלה קובץ ' + (i + 1) + ' מתוך ' + picked.length + '… ' + Math.round(100 * s / n) + '%'; await ideaApi({ op: 'chunk', fid: fid, seq: s, data: ideaB64(u8.subarray(s * IDEA_PIECE, (s + 1) * IDEA_PIECE)) }); }
+          } catch (_) { failed.push(f.name); }
+        }
+        if (picked.length) await ideaApi({ op: 'done', id: id });
+        ta.value = ''; picked = []; paintFiles();
+        say.textContent = 'ההצעה נשלחה ליוני.' + (failed.length ? ' הקבצים האלה לא עלו ולא צורפו: ' + failed.join(', ') + '.' : '') + ' כשתהיה תגובה תגיע התראה, והיא תופיע כאן למטה.';
+        await load();
+      } catch (e) { say.textContent = e.status === 429 ? 'נשלחו הרבה הצעות היום. נסו שוב מחר.' : e.status === 403 ? 'התיבה לא פתוחה עבורך כרגע.' : 'ההצעה לא נשלחה. בדקו את החיבור ונסו שוב; מה שכתבתם נשאר כאן.'; }
+      busy = false; send.disabled = false;
+    });
+    load();
+  }
+  // ---- the head's list
+  function ideasTab(btn) {
+    var U = ideaUi(), rows = [], verdicts = ['מתקבל', 'בבדיקה', 'לא כרגע'];
+    var d = ideaDialog('tk-il', 'הצעות ורעיונות',
+      '<p style="margin:0;color:' + U.soft + ';font-size:.9rem">מה שיו״רי הקמפוסים שלחו בתיבת ההצעות. רק אתה רואה את הרשימה. הצעה נשארת ב״מחכות״, עם תזכורת פעם ביום בימי חול, עד שנכתבת לה תגובה; השולח מקבל התראה על התגובה.</p>' +
+      '<p id="tk-il-sum" style="margin:0;font-weight:600"></p><p id="tk-il-say" role="status" style="margin:0;min-height:1.4em"></p><div id="tk-il-list">טוען…</div>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:8px"><button type="button" id="tk-il-demo" style="' + U.bs + '">לראות כמו יו״ר קמפוס</button></div>' +
+      '<details id="tk-il-acc"><summary style="cursor:pointer;min-height:40px;display:flex;align-items:center">מי יכול לשלוח הצעות</summary><div id="tk-il-people" style="display:grid;gap:.2rem;margin-top:.3rem">טוען…</div></details>', btn, function () { if (btn && btn.__refresh) btn.__refresh(); });
+    var list = d.querySelector('#tk-il-list'), sum = d.querySelector('#tk-il-sum'), say = d.querySelector('#tk-il-say'), people = d.querySelector('#tk-il-people');
+    d.__dirty = function () { return [].some.call(list.querySelectorAll('textarea'), function (t) { return !!t.value.trim() && t.value !== t.defaultValue; }); };
+    function days(t) { var n = Math.floor((Date.now() - t) / 864e5); return n < 1 ? 'היום' : n === 1 ? 'מאתמול' : 'כבר ' + n + ' ימים'; }
+    function form(r) {
+      return '<div data-form style="display:grid;gap:.4rem"><label for="tk-il-r-' + r.id + '" style="font-weight:600">' + (r.replyT ? 'עריכת התגובה' : 'התגובה שלך') + '</label><textarea id="tk-il-r-' + r.id + '" rows="3" maxlength="4000" style="' + U.ta + '">' + U.esc(r.reply || '') + '</textarea>' +
+        '<fieldset style="border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.2rem 1rem"><legend style="padding:0;color:' + U.soft + ';font-size:.85rem">מה עושים עם זה (לא חובה)</legend>' + verdicts.map(function (v) { return '<label style="display:inline-flex;align-items:center;gap:.35rem;min-height:40px"><input type="radio" name="tk-il-v-' + r.id + '" value="' + U.esc(v) + '"' + (r.verdict === v ? ' checked' : '') + '>' + U.esc(v) + '</label>'; }).join('') + '</fieldset>' +
+        '<div><button type="button" data-reply style="' + U.main + '">' + (r.replyT ? 'שמירת התגובה ועדכון השולח' : 'שליחת התגובה') + '</button></div></div>';
+    }
+    function item(r) {
+      return '<li data-idea="' + U.esc(r.id) + '" style="border:1px solid ' + U.line + ';border-radius:10px;padding:.7rem .8rem;display:grid;gap:.4rem">' +
+        '<div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b>' + U.esc(r.name) + '</b><span style="color:' + U.soft + ';font-size:.85rem">' + U.esc(U.when(r.t)) + (r.replyT ? '' : ' · מחכה ' + days(r.t)) + '</span></div>' +
+        '<div style="white-space:pre-wrap;overflow-wrap:anywhere">' + U.esc(r.text) + '</div>' + ideaFilesHtml(r.files) +
+        (r.replyT ? '<div style="border-inline-start:3px solid var(--accent, #1F5FBF);padding-inline-start:.7rem;display:grid;gap:.15rem"><span style="color:' + U.soft + ';font-size:.85rem">ענית ב־' + U.esc(U.when(r.replyT)) + (r.verdict ? ' · ' + U.esc(r.verdict) : '') + (r.seen ? ' · השולח ראה' : ' · השולח עוד לא ראה') + '</span><div style="white-space:pre-wrap;overflow-wrap:anywhere">' + U.esc(r.reply) + '</div></div>' +
+          '<details><summary style="cursor:pointer;min-height:40px;display:flex;align-items:center;color:' + U.soft + '">עריכה או מחיקה</summary>' + form(r) + '<div style="margin-top:.4rem"><button type="button" data-del style="' + U.bs + '">מחיקת ההצעה</button></div></details>'
+          : form(r)) + '</li>';
+    }
+    function paint() {
+      var wait = rows.filter(function (r) { return !r.replyT; }).sort(function (a, b) { return a.t - b.t; }), doneRows = rows.filter(function (r) { return r.replyT; });
+      sum.textContent = wait.length ? (wait.length === 1 ? 'הצעה אחת מחכה לתגובה שלך' : wait.length + ' הצעות מחכות לתגובה שלך') : rows.length ? 'אין הצעות שמחכות. ענית על הכול.' : '';
+      list.innerHTML = rows.length ? (wait.length ? '<h3 style="font-size:1rem;margin:0 0 .4rem">מחכות לתגובה</h3><ul style="list-style:none;margin:0 0 .8rem;padding:0;display:grid;gap:.6rem">' + wait.map(item).join('') + '</ul>' : '') +
+        (doneRows.length ? '<details' + (wait.length ? '' : ' open') + '><summary style="cursor:pointer;min-height:40px;display:flex;align-items:center;font-weight:600">נענו (' + doneRows.length + ')</summary><ul style="list-style:none;margin:.4rem 0 0;padding:0;display:grid;gap:.6rem">' + doneRows.map(item).join('') + '</ul></details>' : '')
+        : '<p style="margin:0">עוד לא התקבלו הצעות.</p>';
+    }
+    async function load() { try { var j = await ideaApi({ op: 'list' }); rows = j.rows || []; if (j.verdicts && j.verdicts.length) verdicts = j.verdicts; paint(); } catch (_) { list.textContent = 'הרשימה לא נטענה. נסו שוב.'; } }
+    list.addEventListener('click', async function (e) {
+      var li = e.target.closest('[data-idea]'); if (!li) return; var id = li.getAttribute('data-idea'), r = rows.filter(function (x) { return x.id === id; })[0]; if (!r) return;
+      var fb = e.target.closest('[data-file]'); if (fb) { var f = (r.files || []).filter(function (x) { return x.fid === fb.getAttribute('data-file'); })[0]; if (f) ideaFileOpen(f, fb); return; }
+      var rb = e.target.closest('[data-reply]');
+      if (rb) {
+        var ta = li.querySelector('textarea'), v = li.querySelector('input[type=radio]:checked'), txt = ta.value.trim();
+        if (!txt) { say.textContent = 'כתבו תגובה לפני השליחה.'; ta.focus(); return; }
+        rb.disabled = true;
+        try { var j = await ideaApi({ op: 'reply', id: id, text: txt, verdict: v ? v.value : '' }); say.textContent = 'התגובה נשמרה. ' + (j.sent ? r.name + ' קיבל/ה התראה.' : r.name + ' יראה/תראה אותה בכניסה הבאה לבוט (אין אצלו/ה התראות פעילות).'); await load(); var h = d.querySelector('#tk-il-t'); if (h) h.focus(); }
+        catch (_) { say.textContent = 'התגובה לא נשמרה. נסו שוב.'; rb.disabled = false; }
+        return;
+      }
+      if (e.target.closest('[data-del]')) { if (!(await askIn('למחוק את ההצעה של ' + r.name + ', עם הקבצים והתגובה? אי אפשר לשחזר.', 'מחיקה', 'ביטול'))) return; try { await ideaApi({ op: 'delete', id: id }); say.textContent = 'ההצעה נמחקה.'; await load(); } catch (_) { say.textContent = 'המחיקה נכשלה. נסו שוב.'; } }
+    });
+    d.querySelector('#tk-il-demo').addEventListener('click', function () { d.__shut(); ideaBox(btn, true); });
+    var acc = d.querySelector('#tk-il-acc'), accLoaded = false;
+    function paintPeople(ps) {
+      people.innerHTML = ps.map(function (p) { return '<label style="display:flex;align-items:center;gap:.5rem;min-height:40px"><input type="checkbox" value="' + U.esc(p.uid) + '"' + (p.on ? ' checked' : '') + '><bdi>' + U.esc(p.name) + '</bdi></label>'; }).join('') +
+        '<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:.3rem"><button type="button" id="tk-il-save" style="' + U.bs + '">שמירת הרשימה</button><span id="tk-il-accsay" role="status"></span></div>';
+      people.querySelector('#tk-il-save').addEventListener('click', async function () { var s2 = people.querySelector('#tk-il-accsay'); try { var uids = [].map.call(people.querySelectorAll('input:checked'), function (x) { return x.value; }); paintPeople((await ideaApi({ op: 'access', uids: uids })).people || []); people.querySelector('#tk-il-accsay').textContent = 'נשמר. ' + uids.length + ' יכולים לשלוח הצעות.'; } catch (_) { s2.textContent = 'השמירה נכשלה. נסו שוב.'; } });
+    }
+    acc.addEventListener('toggle', async function () { if (!acc.open || accLoaded) return; accLoaded = true; try { paintPeople((await ideaApi({ op: 'access' })).people || []); } catch (_) { accLoaded = false; people.textContent = 'הרשימה לא נטענה.'; } });
+    load();
+  }
+  // the button on the bar: the sender's "רעיון / הצעה", the head's "הצעות" with the number that waits
+  function ideasButton(bar) {
+    if (!IDEAS || BENCH) return;
+    var want = (/[?&]ideas=(1|demo)\b/.exec(location.search) || [])[1];
+    ideaApi({ op: 'state' }).then(function (j) {
+      if (!j || !j.can || document.getElementById('tk-ideas')) return;
+      var ib = document.createElement('button'); ib.type = 'button'; ib.id = 'tk-ideas';
+      ib.setAttribute('style', 'font:inherit;font-size:14px;min-height:40px;padding:6px 12px;border-radius:8px;border:1px solid var(--field-edge, #8A93A6);background:var(--sheet, #fff);color:var(--ink, #141B2D);cursor:pointer');
+      var label = function (s) { ib.textContent = s.admin ? (s.waiting ? 'הצעות · ' + s.waiting + (s.waiting === 1 ? ' מחכה' : ' מחכות') : 'הצעות') : (s.news ? 'הצעה · תגובה' : 'הצעה'); };
+      label(j);
+      ib.__refresh = function () { ideaApi({ op: 'state' }).then(label).catch(function () {}); };
+      if (!j.admin) ib.setAttribute('aria-label', 'רעיון או הצעה ליוני');
+      ib.addEventListener('click', function () { if (j.admin) ideasTab(ib); else ideaBox(ib, false); });
+      // the sender's button is a quiet link beside "יציאה", as tall as it: a button of its own height pushed the opening screen
+      // of a phone past the fold (measured 2.12.2026: 30 px), the day Yoni asked that the opening screen need no scrolling
+      var out = bar.querySelector('#tk-out');
+      if (!j.admin && out) { ib.setAttribute('style', out.getAttribute('style')); ib.style.color = 'var(--ink, #141B2D)'; ib.style.fontWeight = '600'; ib.style.fontSize = '14px'; }
+      bar.insertBefore(ib, bar.firstChild);
+      if (want) { try { history.replaceState(null, '', location.pathname); } catch (_) {} if (want === 'demo' && j.admin) ideaBox(ib, true); else ib.click(); }
+    }).catch(function () {});
+  }
   function adminTools() {
     var bar = document.createElement('div');
     // audit 3.11.2026: a bar at the top of the page, not floating over the question box while scrolling
@@ -655,6 +846,7 @@
       }, 250);
     })();
     bar.querySelector('#tk-out').addEventListener('click', async function () { if (await askIn('לצאת מהמכשיר הזה? בכניסה הבאה יידרש הקוד שוב.', 'יציאה', 'ביטול')) { try { localStorage.removeItem(KEY); } catch (_) {} code = ''; fetch('/api/db', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{"op":"logout"}' }).catch(function () {}).then(function () { location.reload(); }); } });
+    ideasButton(bar);
     if (!me.admin) return;
     var waB = bar.querySelector('#tk-watch'); if (waB) waB.addEventListener('click', function () { watchPanel(waB); });
     var stB = bar.querySelector('#tk-stat'); if (stB) stB.addEventListener('click', function () { statPanel(stB); });

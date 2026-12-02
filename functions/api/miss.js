@@ -8,6 +8,9 @@
 // answer (a0) and whether the bot had asked something (asked). The same scrubbing; the same list; the same year.
 // 30.11.2026 (Yoni: "גם אם אין תשובה למקרה הספציפי, אם יש סעיף שמדבר על מקרה כללי"): a fourth case, st: 'route' — no clause names
 // the circumstance, and the answer gave the request by a general power ("נסיבות יוצאות דופן"). Sent by the preview copies (PV15).
+// 2.12.2026 (Yoni: a coordinator asked the follow-up box for something the page has a button for): a fifth case, st: 'cmd' — a
+// follow-up in the coordinators' bot that opened as a request ("תכתוב…", "תכין…") and fitted none of the page's actions. Only the
+// opening verb is sent and kept ("cmd:verb:תכתוב"), never the follow-up's words: it counts what else is asked of the box.
 // POST { q, st, step, words, build, page, lang, q0?, a0?, asked? } -> { ok }
 import { json, text, setup, sha } from '../_lib.js';
 const PER_HOUR = 40;
@@ -22,7 +25,9 @@ export async function onRequestPost({ request, env }) {
   if (!origin && request.headers.get('Sec-Fetch-Site') !== 'same-origin') return text('forbidden', 403);
   if (!env.DB) return text('the storage is not connected yet (binding DB)', 503);
   let b; try { b = await request.json(); } catch (_) { return text('bad request', 400); }
-  const q = scrub(b && b.q, 300);
+  const cmd = b && b.st === 'cmd' ? /^cmd:verb:([א-ת]{2,10})$/.exec(String(b.q || '')) : null;
+  if (b && b.st === 'cmd' && !cmd) return text('bad request', 400);
+  const q = cmd ? 'בקשה לפעולה שהדף לא זיהה, נפתחה במילה "' + cmd[1] + '"' : scrub(b && b.q, 300);
   if (!q) return text('bad request', 400);
   await setup(env);
   const now = Date.now(), ipH = (await sha((request.headers.get('CF-Connecting-IP') || 'x') + '|miss')).slice(0, 16);
@@ -33,7 +38,7 @@ export async function onRequestPost({ request, env }) {
   await env.DB.prepare('INSERT INTO hits (k, h, n) VALUES (?, ?, 1) ON CONFLICT(k, h) DO UPDATE SET n = n + 1').bind(k, h).run();
   const words = Array.isArray(b.words) ? b.words.map(w => scrub(w, 30)).filter(w => /^[א-ת"'\- ]{2,30}$/.test(w)).slice(0, 8) : [];
   const refine = b.st === 'refine';
-  const data = { q, st: refine ? 'refine' : b.st === 'wide' ? 'wide' : b.st === 'route' ? 'route' : 'nf', step: Math.max(1, Math.min(4, Number(b.step) || 1)), words, build: String(b.build || '').slice(0, 20),
+  const data = { q, st: refine ? 'refine' : b.st === 'wide' ? 'wide' : b.st === 'route' ? 'route' : cmd ? 'cmd' : 'nf', step: Math.max(1, Math.min(4, Number(b.step) || 1)), words, build: String(b.build || '').slice(0, 20),
     page: b.page === 'coord' ? 'coord' : 'public', lang: ['he', 'en', 'ar'].includes(b.lang) ? b.lang : 'he', t0: new Date(now).toISOString(), done: false };
   if (refine) { data.q0 = scrub(b.q0, 300); data.a0 = scrub(b.a0, 400); data.asked = b.asked === true; if (!data.q0) return text('bad request', 400); }
   const id = 'm' + crypto.randomUUID().replace(/-/g, '').slice(0, 19);

@@ -1,4 +1,6 @@
 דילוג לתוכן העיקרי
+טופס חיפוש
+חיפוש
 En / עב
 accessibility הגדלת גופן
 text_fields

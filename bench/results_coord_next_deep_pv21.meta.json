@@ -1,0 +1,35 @@
+{
+ "out": "bench/results_coord_next_deep_pv21.json",
+ "set": "deep",
+ "target": "coord-next",
+ "tag": "deep_pv21",
+ "exp": "live",
+ "judge": "anthropic/claude-sonnet-5.5",
+ "judges": null,
+ "reps": 2,
+ "site": "https://takanon-site.pages.dev",
+ "started": "2026-12-14T19:14:44.259Z",
+ "written": "2026-12-14T19:24:45.060Z",
+ "finished": false,
+ "builds": [
+  "c54a724b"
+ ],
+ "summary": {
+  "anthropic/claude-haiku-5.5": {
+   "rows": 84,
+   "scored": 84,
+   "infra": 0,
+   "infra_by": {},
+   "unscored": 0,
+   "mean": 1.345,
+   "mean_unseen": 1.347,
+   "scored_unseen": 75,
+   "no_serious": 0.917,
+   "reps": 1,
+   "left_out_share": 0,
+   "builds": [
+    "c54a724b"
+   ]
+  }
+ }
+}

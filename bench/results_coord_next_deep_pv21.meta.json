@@ -9,23 +9,23 @@
  "reps": 2,
  "site": "https://takanon-site.pages.dev",
  "started": "2026-12-14T19:14:44.259Z",
- "written": "2026-12-14T19:24:45.060Z",
+ "written": "2026-12-14T19:34:49.711Z",
  "finished": false,
  "builds": [
   "c54a724b"
  ],
  "summary": {
   "anthropic/claude-haiku-5.5": {
-   "rows": 84,
-   "scored": 84,
+   "rows": 160,
+   "scored": 160,
    "infra": 0,
    "infra_by": {},
    "unscored": 0,
-   "mean": 1.345,
-   "mean_unseen": 1.347,
-   "scored_unseen": 75,
-   "no_serious": 0.917,
-   "reps": 1,
+   "mean": 1.419,
+   "mean_unseen": 1.417,
+   "scored_unseen": 144,
+   "no_serious": 0.938,
+   "reps": 2,
    "left_out_share": 0,
    "builds": [
     "c54a724b"

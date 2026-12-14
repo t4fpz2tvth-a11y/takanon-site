@@ -3,7 +3,8 @@
 //   POST { op: 'get' }                         (the head) -> { leads, shares, people: [{ uid, name }] }
 //   POST { op: 'set', leads, shares }          (the head) keeps it. leads: { <uid>: { of: [uid…], write: bool } };
 //                                              shares: { '<owner uid>/<case id>': [uid…] }
-//   POST { op: 'mine' }                        (signed in) -> { of: [{ uid, name }], write, shares: [{ owner, id }] }: what I may read
+//   POST { op: 'mine' }                        (signed in) -> { of: [{ uid, name }], write, shares: [{ owner, id }], ledBy: [{ uid, name }] }:
+//                                              what I may read, and who leads me (14.12.2026, PV23)
 //   POST { op: 'remark', owner, id, text }     (a lead the head allowed to write) adds a remark to a case of one of their
 //                                              coordinators; nothing else of the case is touched
 // The reading itself is done by /api/db, which checks this record (see the note there).
@@ -26,8 +27,10 @@ export async function onRequestPost({ request, env }) {
   const acc = await read(env);
   const names = async () => Object.fromEntries((((await env.DB.prepare('SELECT uid, name FROM codes').all()).results) || []).map(r => [r.uid, r.name]));
   if (b.op === 'mine') {
-    const lead = acc.leads[u.uid], nm = lead || Object.values(acc.shares).some(l => l.includes(u.uid)) ? await names() : {};
+    const lead = acc.leads[u.uid], over = Object.entries(acc.leads).filter(([k, v]) => k !== u.uid && v.of.includes(u.uid)).map(([k]) => k);
+    const nm = lead || over.length || Object.values(acc.shares).some(l => l.includes(u.uid)) ? await names() : {};
     return json({ of: lead ? lead.of.map(x => ({ uid: x, name: nm[x] || '' })) : [], write: !!(lead && lead.write),
+      ledBy: over.map(x => ({ uid: x, name: nm[x] || '' })),   // 14.12.2026 (PV23): who leads me, by the head's decision, so that the coordinators' answers can suggest consulting them
       shares: Object.entries(acc.shares).filter(([, l]) => l.includes(u.uid)).map(([k]) => ({ owner: k.split('/')[0], id: k.split('/')[1], name: nm[k.split('/')[0]] || '' })) });
   }
   if (b.op === 'remark') {

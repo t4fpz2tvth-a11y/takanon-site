@@ -125,7 +125,8 @@ export async function onRequestPost(context) {
     'deepseek/deepseek-v4.1-flash-1017', '~deepseek/deepseek-pro-latest', 'openai/gpt-6-luna-pro', 'xiaomi/mimo-v2.6-pro', 'z-ai/glm-5.3-flashx', 'cohere/command-a-plus', 'mistralai/mistral-large-4-0', 'nvidia/nemotron-3.5-super-vl', 'meta/muse-spark-1.3', 'qwen/qwen3.8-max-0902', 'google/gemini-4-argon', 'x-ai/grok-4.7', 'moonshotai/kimi-k3.1-pro', 'inclusionai/ling-3.1-flash', 'reflection/beam-1.0-501b-a23b', 'stepfun/step-5-preview', 'openai/gpt-6.1-sol'];
   const tests = BUILTIN_TESTS.concat((env.TEST_MODELS || '').split(',').map(s => s.trim()).filter(Boolean));
   if (body.model && !(test && tests.includes(body.model))) return json('model not allowed', 403);
-  const model = body.model || (body.tier === 'quick' ? (env.MODEL_QUICK || env.MODEL) : env.MODEL);
+  // 15.12.2026 (PV24): tier 'deep', the advisor's "רעיונות נוספים" (pressed on demand): MODEL_DEEP when set, else the usual model
+  const model = body.model || (body.tier === 'quick' ? (env.MODEL_QUICK || env.MODEL) : body.tier === 'deep' ? (env.MODEL_DEEP || env.MODEL) : env.MODEL);
   // 4.11.2026, speed experiments (comparison calls only, ?exp=a,b): live = the live answer length limits; noreason = no hidden
   // reasoning step; cache = the fixed rules at the start of the prompt (up to the page's mark U+2063) are cached by the provider
   const exp = test ? new Set((url.searchParams.get('exp') || '').split(',').filter(Boolean)) : new Set();

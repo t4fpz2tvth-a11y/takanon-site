@@ -1,1 +1,1 @@
-{"models": ["anthropic/claude-haiku-5.5"], "batch": 5, "k": 3, "exp": "live", "run": 190, "tag": "ideas3_sonnet", "set": "ideas", "reps": 2, "ideas": true, "dmodel": "anthropic/claude-sonnet-5.5", "judge": "anthropic/claude-sonnet-5.5", "target": "coord-next"}
+{"models": ["anthropic/claude-haiku-5.5"], "batch": 5, "k": 4, "exp": "live", "run": 191, "tag": "pub_live", "set": "pub", "reps": 2, "judge": "anthropic/claude-sonnet-5.5", "target": ""}

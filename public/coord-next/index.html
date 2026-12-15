@@ -749,8 +749,8 @@
   // 15.12.2026 (Yoni: "מאשר הכל. תמשיך"; 14.12 23:11: "אני רוצה שגם היורים יוסיפו לספר הדרכים וגם אחרים שאאשר"): the playbook
   // (/api/playbook), the union's experience that the "רעיונות נוספים" button draws on. The head and the writers he chose (for now the
   // campus chairs) add, edit and hide items; each keeps its author and date; the head is told of any change by another writer, and
-  // only he deletes and chooses the writers. In the trial copy only, until the advisor's test.
-  var PLAYBOOK_UI = /^\/coord-next\//.test(location.pathname);
+  // only he deletes and chooses the writers. Live in /coord/ and /coord-next/ since 15.12.2026.
+  var PLAYBOOK_UI = /^\/coord(?:-next)?\//.test(location.pathname);   // 15.12.2026 12:23 (Yoni: "כן"): in the live coordinators' bot too
   var PB_FIELDS = [['topic', 'נושא', 40, 'למשל: נוכחות, בחינות, מלגות, כללי'], ['when', 'מתי', 300, 'המצב, במילים של רכז'], ['what', 'מה עושים', 700, 'הצעד עצמו, בשורה או שתיים'], ['who', 'מול מי', 200, 'הגורם, כפי שהוא מופיע ברשימות הבוט'], ['source', 'מקור', 200, 'סעיף שבמאגר, ניסיון האגודה, או עצה כללית'], ['caution', 'זהירות', 300, 'מה לא להבטיח, ומתי השיטה לא מתאימה']];
   async function pbApi(body) { var r = await call('/api/playbook', body), j = null; try { j = await r.json(); } catch (_) {} if (!r.ok) { var e = new Error((j && (j.error || j.code)) || String(r.status)); e.status = r.status; throw e; } return j || {}; }
   function playbookTab(btn, st) {

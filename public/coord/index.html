@@ -749,8 +749,8 @@
   // 15.12.2026 (Yoni: "מאשר הכל. תמשיך"; 14.12 23:11: "אני רוצה שגם היורים יוסיפו לספר הדרכים וגם אחרים שאאשר"): the playbook
   // (/api/playbook), the union's experience that the "רעיונות נוספים" button draws on. The head and the writers he chose (for now the
   // campus chairs) add, edit and hide items; each keeps its author and date; the head is told of any change by another writer, and
-  // only he deletes and chooses the writers. In the trial copy only, until the advisor's test.
-  var PLAYBOOK_UI = /^\/coord-next\//.test(location.pathname);
+  // only he deletes and chooses the writers. Live in /coord/ and /coord-next/ since 15.12.2026.
+  var PLAYBOOK_UI = /^\/coord(?:-next)?\//.test(location.pathname);   // 15.12.2026 12:23 (Yoni: "כן"): in the live coordinators' bot too
   var PB_FIELDS = [['topic', 'נושא', 40, 'למשל: נוכחות, בחינות, מלגות, כללי'], ['when', 'מתי', 300, 'המצב, במילים של רכז'], ['what', 'מה עושים', 700, 'הצעד עצמו, בשורה או שתיים'], ['who', 'מול מי', 200, 'הגורם, כפי שהוא מופיע ברשימות הבוט'], ['source', 'מקור', 200, 'סעיף שבמאגר, ניסיון האגודה, או עצה כללית'], ['caution', 'זהירות', 300, 'מה לא להבטיח, ומתי השיטה לא מתאימה']];
   async function pbApi(body) { var r = await call('/api/playbook', body), j = null; try { j = await r.json(); } catch (_) {} if (!r.ok) { var e = new Error((j && (j.error || j.code)) || String(r.status)); e.status = r.status; throw e; } return j || {}; }
   function playbookTab(btn, st) {
@@ -3048,7 +3048,7 @@ const PV23 = /*__PV23__*/true;
 // under a coordinator's answer asks the model, only when pressed, for 3-5 further ideas: from the union's playbook (/api/playbook,
 // written by the head, the campus chairs and whoever he adds), from similar cases in the log, and general advocacy; every idea
 // marked as advice, never as the regulations, with its source, its chance and its cost. In coord-next only, until the test.
-const PV24 = /*__PV24__*/false;
+const PV24 = /*__PV24__*/true;
 const PV20 = /*__PV20__*/true;   // 2.12.2026: a follow-up that asks for one of the page's own buttons runs it, or offers it
 const PV19 = /*__PV19__*/true;   // 2.12.2026: a yod or a vav dropped or added (כתיב מלא / חסר), when the dictionary says the word is not Hebrew
 const PV18 = /*__PV18__*/true;   // 1.12.2026: the dictionary's verdict from five-letter words (six without it)

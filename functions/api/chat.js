@@ -125,8 +125,11 @@ export async function onRequestPost(context) {
     'deepseek/deepseek-v4.1-flash-1017', '~deepseek/deepseek-pro-latest', 'openai/gpt-6-luna-pro', 'xiaomi/mimo-v2.6-pro', 'z-ai/glm-5.3-flashx', 'cohere/command-a-plus', 'mistralai/mistral-large-4-0', 'nvidia/nemotron-3.5-super-vl', 'meta/muse-spark-1.3', 'qwen/qwen3.8-max-0902', 'google/gemini-4-argon', 'x-ai/grok-4.7', 'moonshotai/kimi-k3.1-pro', 'inclusionai/ling-3.1-flash', 'reflection/beam-1.0-501b-a23b', 'stepfun/step-5-preview', 'openai/gpt-6.1-sol'];
   const tests = BUILTIN_TESTS.concat((env.TEST_MODELS || '').split(',').map(s => s.trim()).filter(Boolean));
   if (body.model && !(test && tests.includes(body.model))) return json('model not allowed', 403);
-  // 15.12.2026 (PV24): tier 'deep', the advisor's "רעיונות נוספים" (pressed on demand): MODEL_DEEP when set, else the usual model
-  const model = body.model || (body.tier === 'quick' ? (env.MODEL_QUICK || env.MODEL) : body.tier === 'deep' ? (env.MODEL_DEEP || env.MODEL) : env.MODEL);
+  // 15.12.2026 (PV24): tier 'deep', the advisor's "רעיונות נוספים" (pressed on demand). 15.12.2026 12:23 (Yoni: "כן", to Sonnet for
+  // the button; ideas 1.08 with Haiku, 1.46 with Sonnet, about 0.018$ a press): MODEL_DEEP when set, else Sonnet, and only for a
+  // signed-in coordinator; anyone else who asks for 'deep' gets the usual model, so the public page cannot spend the dearer model
+  const DEEP_DEFAULT = 'anthropic/claude-sonnet-5.5';
+  const model = body.model || (body.tier === 'quick' ? (env.MODEL_QUICK || env.MODEL) : body.tier === 'deep' ? (own ? (env.MODEL_DEEP || DEEP_DEFAULT) : env.MODEL) : env.MODEL);
   // 4.11.2026, speed experiments (comparison calls only, ?exp=a,b): live = the live answer length limits; noreason = no hidden
   // reasoning step; cache = the fixed rules at the start of the prompt (up to the page's mark U+2063) are cached by the provider
   const exp = test ? new Set((url.searchParams.get('exp') || '').split(',').filter(Boolean)) : new Set();

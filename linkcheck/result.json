@@ -1,0 +1,6615 @@
+{
+ "t": "2026-12-23T12:08:06.696Z",
+ "all": 502,
+ "ok": 496,
+ "unreachable": 1,
+ "broken": 5,
+ "home": 37,
+ "rows": [
+  {
+   "url": "http://law.huji.ac.il/book/%D7%AA%D7%95%D7%90%D7%A8-%D7%A8%D7%90%D7%A9%D7%95%D7%9F-%D7%91%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%9D",
+   "for": [
+    "law443"
+   ],
+   "status": 200,
+   "end": "https://law.huji.ac.il/book/%D7%AA%D7%95%D7%90%D7%A8-%D7%A8%D7%90%D7%A9%D7%95%D7%9F-%D7%91%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 125356,
+   "title": "תואר בוגר במשפטים | הפקולטה למשפטים",
+   "home": false,
+   "moved": true
+  },
+  {
+   "url": "http://pnyot.huji.ac.il/tuition",
+   "for": [
+    "contacts"
+   ],
+   "status": 200,
+   "end": "https://www.huji.ac.il/cgi-bin/mm/ScriptsU/mgrqcgi?appname=RISHUM&prgname=CreateExtMessageToUniversity&arguments=-N0,-N516",
+   "type": "text/html",
+   "len": 35123,
+   "title": "האוניברסיטה העברית - יצירת קשר",
+   "home": false,
+   "moved": true
+  },
+  {
+   "url": "https://academic-secretary.huji.ac.il/%D7%9C%D7%95%D7%97-%D7%A9%D7%A0%D7%94-%D7%90%D7%A7%D7%93%D7%9E%D7%99",
+   "for": [
+    "calendar_5787",
+    "calendar_5788",
+    "c323",
+    "c324"
+   ],
+   "status": 200,
+   "end": "https://academic-secretary.huji.ac.il/%D7%9C%D7%95%D7%97-%D7%A9%D7%A0%D7%94-%D7%90%D7%A7%D7%93%D7%9E%D7%99",
+   "type": "text/html",
+   "len": 157399,
+   "title": "לוח השנה האקדמית | המינהל האקדמי",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://academic-secretary.huji.ac.il/%D7%A9%D7%9C%D7%91%D7%99-%D7%91%D7%99%D7%A8%D7%95%D7%A8-%D7%AA%D7%9C%D7%95%D7%A0%D7%94",
+   "for": [
+    "mishmaat_steps"
+   ],
+   "status": 200,
+   "end": "https://academic-secretary.huji.ac.il/%D7%A9%D7%9C%D7%91%D7%99-%D7%91%D7%99%D7%A8%D7%95%D7%A8-%D7%AA%D7%9C%D7%95%D7%A0%D7%94",
+   "type": "text/html",
+   "len": 77625,
+   "title": "שלבי בירור תלונה | המינהל האקדמי",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://academic-secretary.huji.ac.il/%D7%AA%D7%A7%D7%A0%D7%95%D7%A0%D7%99%D7%9D",
+   "for": [
+    "univ",
+    "calendar_old"
+   ],
+   "status": 200,
+   "end": "https://academic-secretary.huji.ac.il/%D7%AA%D7%A7%D7%A0%D7%95%D7%A0%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 99026,
+   "title": "תקנונים | המינהל האקדמי",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/committee_harvot_barzel.pdf",
+   "for": [
+    "mishmaat_war"
+   ],
+   "status": 200,
+   "end": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/committee_harvot_barzel.pdf",
+   "type": "application/pdf",
+   "len": 240305,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/hangashat_homrei_limud.pdf",
+   "for": [
+    "access"
+   ],
+   "status": 200,
+   "end": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/hangashat_homrei_limud.pdf",
+   "type": "application/pdf",
+   "len": 800170,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/kvilot_0.pdf",
+   "for": [
+    "kvilot"
+   ],
+   "status": 200,
+   "end": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/kvilot_0.pdf",
+   "type": "application/pdf",
+   "len": 184335,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/mihya.pdf",
+   "for": [
+    "research3"
+   ],
+   "status": 200,
+   "end": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/mihya.pdf",
+   "type": "application/pdf",
+   "len": 570017,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/nohal_bdikat_migbala.pdf",
+   "for": [
+    "migbala"
+   ],
+   "status": 200,
+   "end": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/nohal_bdikat_migbala.pdf",
+   "type": "application/pdf",
+   "len": 631875,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/seder_limudim_tashpaz.pdf",
+   "for": [
+    "holidays_5787"
+   ],
+   "status": 200,
+   "end": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/seder_limudim_tashpaz.pdf",
+   "type": "application/pdf",
+   "len": 257831,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/talmidei_mehkar_2023.pdf",
+   "for": [
+    "research4"
+   ],
+   "status": 200,
+   "end": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/talmidei_mehkar_2023.pdf",
+   "type": "application/pdf",
+   "len": 271939,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/tqnvn_hnkhyyt_stvdntym.yvt_ltrym_mtqdmym_bvnybrsyth_hbryt.pdf",
+   "for": [
+    "research5"
+   ],
+   "status": 200,
+   "end": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/tqnvn_hnkhyyt_stvdntym.yvt_ltrym_mtqdmym_bvnybrsyth_hbryt.pdf",
+   "type": "application/pdf",
+   "len": 374924,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://aguda.prpl.global/",
+   "for": [
+    "union"
+   ],
+   "status": 200,
+   "end": "https://aguda.prpl.global/",
+   "type": "text/html",
+   "len": 37624,
+   "title": "אגודת הסטודנטים של האוניברסיטה העברית",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://aguda.prpl.global/articles/101",
+   "for": [
+    "c510"
+   ],
+   "status": 200,
+   "end": "https://aguda.prpl.global/articles/101",
+   "type": "text/html",
+   "len": 50728,
+   "title": "אגודת הסטודנטים של האוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://aguda.prpl.global/articles/bilwjuzgi5l1636642019222",
+   "for": [
+    "c511"
+   ],
+   "status": 200,
+   "end": "https://aguda.prpl.global/articles/bilwjuzgi5l1636642019222",
+   "type": "text/html",
+   "len": 85410,
+   "title": "אגודת הסטודנטים של האוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://aguda.prpl.global/boards",
+   "for": [
+    "c718"
+   ],
+   "status": 200,
+   "end": "https://aguda.prpl.global/boards",
+   "type": "text/html",
+   "len": 29331,
+   "title": "אגודת הסטודנטים של האוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://amirim.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://amirim.huji.ac.il/",
+   "type": "text/html",
+   "len": 73716,
+   "title": "אמירים תוכנית הצטיינות",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://ap.huji.ac.il/%D7%99%D7%A6%D7%99%D7%A8%D7%AA-%D7%A7%D7%A9%D7%A8",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://ap.huji.ac.il/%D7%99%D7%A6%D7%99%D7%A8%D7%AA-%D7%A7%D7%A9%D7%A8",
+   "type": "text/html",
+   "len": 53858,
+   "title": "צור קשר | תכנית אבני פינה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://biotechnology.huji.ac.il/book/%D7%9E%D7%9C%D7%92%D7%95%D7%AA",
+   "for": [
+    "science_biotech"
+   ],
+   "status": 200,
+   "end": "https://biotechnology.huji.ac.il/book/%D7%9E%D7%9C%D7%92%D7%95%D7%AA",
+   "type": "text/html",
+   "len": 53561,
+   "title": "מלגות | החוג העל-פקולטאי לביוטכנולוגיה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://bschool.huji.ac.il/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-%D7%97%D7%A8%D7%91%D7%95%D7%AA-%D7%91%D7%A8%D7%96%D7%9C",
+   "for": [
+    "bschool80"
+   ],
+   "status": 200,
+   "end": "https://bschool.huji.ac.il/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-%D7%97%D7%A8%D7%91%D7%95%D7%AA-%D7%91%D7%A8%D7%96%D7%9C",
+   "type": "text/html",
+   "len": 102398,
+   "title": "מילואים חרבות ברזל | בית הספר למנהל עסקים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://bschool.huji.ac.il/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8%D7%A0%D7%98%D7%99%D7%9D",
+   "for": [
+    "bschool_phd"
+   ],
+   "status": 200,
+   "end": "https://bschool.huji.ac.il/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8%D7%A0%D7%98%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 104720,
+   "title": "מלגות דוקטורנטים | בית הספר למנהל עסקים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://bschool.huji.ac.il/%D7%9E%D7%AA%D7%95%D7%95%D7%94-%D7%9E%D7%99%D7%95%D7%97%D7%93",
+   "for": [
+    "bschool83"
+   ],
+   "status": 200,
+   "end": "https://bschool.huji.ac.il/%D7%9E%D7%AA%D7%95%D7%95%D7%94-%D7%9E%D7%99%D7%95%D7%97%D7%93",
+   "type": "text/html",
+   "len": 97466,
+   "title": "מתווה מיוחד | בית הספר למנהל עסקים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://bschool.huji.ac.il/Accelerated-study-track",
+   "for": [
+    "bschool84"
+   ],
+   "status": 200,
+   "end": "https://bschool.huji.ac.il/Accelerated-study-track",
+   "type": "text/html",
+   "len": 129058,
+   "title": "מסלול אלפא – מסלול מואץ לתלמידי מנהל עסקים וחשבונאות | בית הספר למנהל עסקים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://bschool.huji.ac.il/Accelerated-study-track-all",
+   "for": [
+    "bschool76"
+   ],
+   "status": 200,
+   "end": "https://bschool.huji.ac.il/Accelerated-study-track-all",
+   "type": "text/html",
+   "len": 116018,
+   "title": "מסלול מואץ לתלמידי תואר ראשון מכל הפקולטות | בית הספר למנהל עסקים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://bschool.huji.ac.il/phd",
+   "for": [
+    "bschool7"
+   ],
+   "status": 200,
+   "end": "https://bschool.huji.ac.il/phd",
+   "type": "text/html",
+   "len": 118402,
+   "title": "תואר שלישי (PhD) | בית הספר למנהל עסקים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://bschool.huji.ac.il/positions",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://bschool.huji.ac.il/positions",
+   "type": "text/html",
+   "len": 174530,
+   "title": "בעלי.ות תפקידים | בית הספר למנהל עסקים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://bschool.huji.ac.il/school-staff",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://bschool.huji.ac.il/school-staff",
+   "type": "text/html",
+   "len": 139715,
+   "title": "סגל מנהלי | בית הספר למנהל עסקים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://bschool.huji.ac.il/secretariat",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://bschool.huji.ac.il/secretariat",
+   "type": "text/html",
+   "len": 116932,
+   "title": "מזכירות תלמידים ויועצ.ות לימודים | בית הספר למנהל עסקים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://bus.gov.il/",
+   "for": [
+    "transit"
+   ],
+   "status": 200,
+   "end": "https://bus.gov.il/",
+   "type": "text/html",
+   "len": 8513,
+   "title": "דף הבית | הרשות הארצית לתחבורה ציבורית",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://bus.gov.il/Student",
+   "for": [
+    "c508"
+   ],
+   "status": 200,
+   "end": "https://bus.gov.il/Student",
+   "type": "text/html",
+   "len": 8513,
+   "title": "דף הבית | הרשות הארצית לתחבורה ציבורית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://bus.gov.il/route-planner-guide",
+   "for": [
+    "c507"
+   ],
+   "status": 200,
+   "end": "https://bus.gov.il/route-planner-guide",
+   "type": "text/html",
+   "len": 8513,
+   "title": "דף הבית | הרשות הארצית לתחבורה ציבורית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://che.org.il/wp-content/uploads/2026/11/%D7%9E%D7%AA%D7%95%D7%95%D7%94-%D7%9E%D7%A9%D7%A8%D7%AA%D7%99%D7%9D-%D7%AA%D7%A9%D7%A4%D7%96-%D7%9E%D7%A9%D7%95%D7%AA%D7%A3-%D7%9C%D7%95%D7%A8%D7%94-%D7%95%D7%A8%D7%9E-%D7%A8%D7%9E%D7%90-22.10.26-%D7%A1%D7%95%D7%A4%D7%99.pdf",
+   "for": [
+    "miluim_mlg27"
+   ],
+   "status": 200,
+   "end": "https://che.org.il/wp-content/uploads/2026/11/%D7%9E%D7%AA%D7%95%D7%95%D7%94-%D7%9E%D7%A9%D7%A8%D7%AA%D7%99%D7%9D-%D7%AA%D7%A9%D7%A4%D7%96-%D7%9E%D7%A9%D7%95%D7%AA%D7%A3-%D7%9C%D7%95%D7%A8%D7%94-%D7%95%D7%A8%D7%9E-%D7%A8%D7%9E%D7%90-22.10.26-%D7%A1%D7%95%D7%A4%D7%99.pdf",
+   "type": "application/pdf",
+   "len": 100619,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://chemistry.huji.ac.il/contacts-0",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://chemistry.huji.ac.il/contacts-0",
+   "type": "text/html",
+   "len": 66889,
+   "title": "יצירת קשר עם החוג לכימיה | Institute of Chemistry",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://chemistry.huji.ac.il/scholarships-stipends-and-positions",
+   "for": [
+    "science_chem"
+   ],
+   "status": 200,
+   "end": "https://chemistry.huji.ac.il/scholarships-stipends-and-positions",
+   "type": "text/html",
+   "len": 64135,
+   "title": "Scholarships and positions | Institute of Chemistry",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://cognitive.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://cognitive.huji.ac.il/",
+   "type": "text/html",
+   "len": 63816,
+   "title": "החוג למדעי הקוגניציה והמוח",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://complit.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://complit.huji.ac.il/",
+   "type": "text/html",
+   "len": 60860,
+   "title": "החוג לספרות כללית והשוואתית",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://criminology.huji.ac.il/%D7%AA%D7%95%D7%90%D7%A8-%D7%9E%D7%95%D7%A1%D7%9E%D7%9A",
+   "for": [
+    "law1012"
+   ],
+   "status": 200,
+   "end": "https://criminology.huji.ac.il/%D7%AA%D7%95%D7%90%D7%A8-%D7%9E%D7%95%D7%A1%D7%9E%D7%9A",
+   "type": "text/html",
+   "len": 67021,
+   "title": "תואר מוסמך | המכון לקרימינולוגיה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://criminology.huji.ac.il/book/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://criminology.huji.ac.il/book/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8",
+   "type": "text/html",
+   "len": 50867,
+   "title": "צור קשר | המכון לקרימינולוגיה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://culture.huji.ac.il/book/administrative-staff",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://culture.huji.ac.il/book/administrative-staff",
+   "type": "text/html",
+   "len": 50742,
+   "title": "Administrative Staff | התכנית ללימודי תרבות",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://dental.huji.ac.il/%D7%92%D7%95%D7%A8%D7%9E%D7%99-%D7%AA%D7%9E%D7%99%D7%9B%D7%94-%D7%9C%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%AA-%D7%A9%D7%9C-%D7%94%D7%A4%D7%A7%D7%95%D7%9C%D7%98%D7%94-%D7%9C%D7%A8%D7%A4%D7%95%D7%90%D7%AA-%D7%A9%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+   "for": [
+    "dental420"
+   ],
+   "status": 200,
+   "end": "https://dental.huji.ac.il/%D7%92%D7%95%D7%A8%D7%9E%D7%99-%D7%AA%D7%9E%D7%99%D7%9B%D7%94-%D7%9C%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%AA-%D7%A9%D7%9C-%D7%94%D7%A4%D7%A7%D7%95%D7%9C%D7%98%D7%94-%D7%9C%D7%A8%D7%A4%D7%95%D7%90%D7%AA-%D7%A9%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 89000,
+   "title": "גורמי תמיכה לסטודנט/ית של הפקולטה לרפואת שיניים | הפקולטה לרפואת שיניים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://dental.huji.ac.il/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-%D7%97%D7%A8%D7%91%D7%95%D7%AA-%D7%91%D7%A8%D7%96%D7%9C",
+   "for": [
+    "dental95"
+   ],
+   "status": 200,
+   "end": "https://dental.huji.ac.il/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-%D7%97%D7%A8%D7%91%D7%95%D7%AA-%D7%91%D7%A8%D7%96%D7%9C",
+   "type": "text/html",
+   "len": 76764,
+   "title": "מילואים חרבות ברזל | הפקולטה לרפואת שיניים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://dental.huji.ac.il/%D7%A0%D7%95%D7%94%D7%9C%D7%99-%D7%94%D7%95%D7%A8%D7%90%D7%94-%D7%95%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D",
+   "for": [
+    "dental102"
+   ],
+   "status": 200,
+   "end": "https://dental.huji.ac.il/%D7%A0%D7%95%D7%94%D7%9C%D7%99-%D7%94%D7%95%D7%A8%D7%90%D7%94-%D7%95%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 75392,
+   "title": "נוהלי הוראה ולימודים | הפקולטה לרפואת שיניים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://dental.huji.ac.il/%D7%A1%D7%99%D7%95%D7%A2-%D7%94%D7%93%D7%93%D7%99",
+   "for": [
+    "dental998"
+   ],
+   "status": 200,
+   "end": "https://dental.huji.ac.il/%D7%A1%D7%99%D7%95%D7%A2-%D7%94%D7%93%D7%93%D7%99",
+   "type": "text/html",
+   "len": 79990,
+   "title": "סיוע הדדי | הפקולטה לרפואת שיניים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://dental.huji.ac.il/people",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://dental.huji.ac.il/people",
+   "type": "text/html",
+   "len": 110381,
+   "title": "צוות | הפקולטה לרפואת שיניים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://dental.huji.ac.il/sites/default/files/dentist.he/files/tqnvn_rpvt_shynyym_mvdkn_3.8.22_.pdf",
+   "for": [
+    "dental9"
+   ],
+   "status": 200,
+   "end": "https://dental.huji.ac.il/sites/default/files/dentist.he/files/tqnvn_rpvt_shynyym_mvdkn_3.8.22_.pdf",
+   "type": "application/pdf",
+   "len": 226864,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://dental.huji.ac.il/sites/default/files/dentist.he/files/tqnvn_vhnkhyvt_lktybt_htsh_vbvdt_gmr_-_ynvr_2026.pdf",
+   "for": [
+    "dental424"
+   ],
+   "status": 200,
+   "end": "https://dental.huji.ac.il/sites/default/files/dentist.he/files/tqnvn_vhnkhyvt_lktybt_htsh_vbvdt_gmr_-_ynvr_2026.pdf",
+   "type": "application/pdf",
+   "len": 366518,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://dorms.huji.ac.il/",
+   "for": [
+    "contacts"
+   ],
+   "status": 200,
+   "end": "https://dorms.huji.ac.il/",
+   "type": "text/html",
+   "len": 40709,
+   "title": "&#x5DE;&#x5E2;&#x5D5;&#x5E0;&#x5D5;&#x5EA; &#x5D4;&#x5E1;&#x5D8;&#x5D5;&#x5D3;&#x5E0;&#x5D8;&#x5D9;&#x5DD; &#x5D9;&#x5E8",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://dorms.huji.ac.il/media/uglonlbz/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F-%D7%A2%D7%91%D7%A8%D7%99%D7%AA-%D7%9B%D7%95%D7%9C%D7%9C-%D7%A0%D7%A1%D7%A4%D7%97-%D7%9E%D7%A9%D7%9E%D7%A2%D7%AA-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F-%D7%9B%D7%95%D7%9C%D7%9C-%D7%92%D7%99%D7%9C-%D7%A2%D7%93%D7%9B%D7%95%D7%9F.pdf",
+   "for": [
+    "dorms_takanon"
+   ],
+   "status": 200,
+   "end": "https://dorms.huji.ac.il/media/uglonlbz/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F-%D7%A2%D7%91%D7%A8%D7%99%D7%AA-%D7%9B%D7%95%D7%9C%D7%9C-%D7%A0%D7%A1%D7%A4%D7%97-%D7%9E%D7%A9%D7%9E%D7%A2%D7%AA-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F-%D7%9B%D7%95%D7%9C%D7%9C-%D7%92%D7%99%D7%9C-%D7%A2%D7%93%D7%9B%D7%95%D7%9F.pdf",
+   "type": "application/pdf",
+   "len": 329132,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://dormsreg.huji.ac.il/%D7%9E%D7%99%D7%93%D7%A2-%D7%9B%D7%9C%D7%9C%D7%99/",
+   "for": [
+    "dorms_agreement"
+   ],
+   "status": 0,
+   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://drive.google.com/file/d/1QjDqilBcg8ban0FpDHv-T9tJHKAV0zVF/view",
+   "for": [
+    "union_takanon"
+   ],
+   "status": 200,
+   "end": "https://drive.google.com/file/d/1QjDqilBcg8ban0FpDHv-T9tJHKAV0zVF/view",
+   "type": "text/html",
+   "len": 88335,
+   "title": "תקנון 18052026.pdf - Google Drive",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://earth.huji.ac.il/Tearim_mitkadmim",
+   "for": [
+    "science_earth"
+   ],
+   "status": 200,
+   "end": "https://earth.huji.ac.il/Tearim_mitkadmim",
+   "type": "text/html",
+   "len": 101657,
+   "title": "מתווה מלגות לתארים מתקדמים | המכון למדעי כדור הארץ",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://education.huji.ac.il/%D7%9E%D7%A0%D7%94%D7%9C%D7%99/%D7%9E%D7%96%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99%D7%9D",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://education.huji.ac.il/%D7%9E%D7%A0%D7%94%D7%9C%D7%99/%D7%9E%D7%96%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 102543,
+   "title": "מזכירות תלמידים | בית הספר לחינוך",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://education.huji.ac.il/people/staff/student_secretariat",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://education.huji.ac.il/people/staff/student_secretariat",
+   "type": "text/html",
+   "len": 72278,
+   "title": "מזכירות תלמידים | בית הספר לחינוך",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://education.huji.ac.il/professional_development_education_staff",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://education.huji.ac.il/professional_development_education_staff",
+   "type": "text/html",
+   "len": 78888,
+   "title": "צוות המחלקה | בית הספר לחינוך",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://education.huji.ac.il/staff_administrative",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://education.huji.ac.il/staff_administrative",
+   "type": "text/html",
+   "len": 81988,
+   "title": "סגל מנהלי | בית הספר לחינוך",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://education.huji.ac.il/students_BA1",
+   "for": [
+    "edu1109"
+   ],
+   "status": 200,
+   "end": "https://education.huji.ac.il/students_BA1",
+   "type": "text/html",
+   "len": 95264,
+   "title": "סטודנטים לתואר ראשון | בית הספר לחינוך",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://education.huji.ac.il/students_scholarships",
+   "for": [
+    "edu44"
+   ],
+   "status": 200,
+   "end": "https://education.huji.ac.il/students_scholarships",
+   "type": "text/html",
+   "len": 76143,
+   "title": "פרסים ומלגות | בית הספר לחינוך",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://education.huji.ac.il/students_teacher_training",
+   "for": [
+    "edu38"
+   ],
+   "status": 200,
+   "end": "https://education.huji.ac.il/students_teacher_training",
+   "type": "text/html",
+   "len": 102520,
+   "title": "סטודנטים לתעודת הוראה | בית הספר לחינוך",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://education.huji.ac.il/studies",
+   "for": [
+    "edu1144"
+   ],
+   "status": 200,
+   "end": "https://education.huji.ac.il/studies",
+   "type": "text/html",
+   "len": 79302,
+   "title": "לימודים | בית הספר לחינוך",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://education.huji.ac.il/studies_MA_educational_counseling",
+   "for": [
+    "edu42",
+    "edu43"
+   ],
+   "status": 200,
+   "end": "https://education.huji.ac.il/studies_MA_educational_counseling",
+   "type": "text/html",
+   "len": 82180,
+   "title": "ייעוץ חינוכי (240) | בית הספר לחינוך",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://education.huji.ac.il/studies_overview_secretary",
+   "for": [
+    "edu1",
+    "edu2",
+    "edu3",
+    "edu4"
+   ],
+   "status": 200,
+   "end": "https://education.huji.ac.il/studies_overview_secretary",
+   "type": "text/html",
+   "len": 77701,
+   "title": "פירוט בעלי תפקידים במזכירות תלמידים | בית הספר לחינוך",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://education.huji.ac.il/studies_special_status",
+   "for": [
+    "edu10",
+    "edu11"
+   ],
+   "status": 200,
+   "end": "https://education.huji.ac.il/studies_special_status",
+   "type": "text/html",
+   "len": 77857,
+   "title": "סטודנט במעמד מיוחד | בית הספר לחינוך",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://education.huji.ac.il/studies_teacher_training_about_program",
+   "for": [
+    "edu1273"
+   ],
+   "status": 200,
+   "end": "https://education.huji.ac.il/studies_teacher_training_about_program",
+   "type": "text/html",
+   "len": 86467,
+   "title": "על הלימודים | בית הספר לחינוך",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://education.huji.ac.il/studies_teacher_training_study_program",
+   "for": [
+    "edu22",
+    "edu24",
+    "edu25"
+   ],
+   "status": 200,
+   "end": "https://education.huji.ac.il/studies_teacher_training_study_program",
+   "type": "text/html",
+   "len": 85715,
+   "title": "מבנה הלימודים | בית הספר לחינוך",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://education.huji.ac.il/studies_teacher_training_tracks",
+   "for": [
+    "edu26",
+    "edu27",
+    "edu28",
+    "edu29"
+   ],
+   "status": 200,
+   "end": "https://education.huji.ac.il/studies_teacher_training_tracks",
+   "type": "text/html",
+   "len": 90174,
+   "title": "מסלולים | בית הספר לחינוך",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://en-science.huji.ac.il/ma-consultants/institute-mathematics",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://en-science.huji.ac.il/ma-consultants/institute-mathematics",
+   "type": "text/html",
+   "len": 74143,
+   "title": "The Institute of Mathematics | Faculty of Sciences",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://en-science.huji.ac.il/people/ma-consultants/institute-earth-sciences",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://en-science.huji.ac.il/people/ma-consultants/institute-earth-sciences",
+   "type": "text/html",
+   "len": 73943,
+   "title": "The Institute of Earth Sciences | Faculty of Sciences",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://en.aph.huji.ac.il/faculty/administrative-staff",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://en.aph.huji.ac.il/faculty/administrative-staff",
+   "type": "text/html",
+   "len": 147557,
+   "title": "Administrative Staff | The Institute of Applied Physics",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://en.arthistory.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://en.arthistory.huji.ac.il/",
+   "type": "text/html",
+   "len": 68168,
+   "title": "Art History Department",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://en.asia.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://en.asia.huji.ac.il/",
+   "type": "text/html",
+   "len": 49915,
+   "title": "Department of Asian Studies",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://en.classics.huji.ac.il/people",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://en.classics.huji.ac.il/people",
+   "type": "text/html",
+   "len": 81244,
+   "title": "People | Department of Classical Studies",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://en.cognitive.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://en.cognitive.huji.ac.il/",
+   "type": "text/html",
+   "len": 48951,
+   "title": "Department of Cognitive and Brain Sciences",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://en.complit.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://en.complit.huji.ac.il/",
+   "type": "text/html",
+   "len": 48673,
+   "title": "Department of General and Comparative Literature",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://en.german.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://en.german.huji.ac.il/",
+   "type": "text/html",
+   "len": 50031,
+   "title": "Department for German Language and Literature",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://en.hebrew-language.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://en.hebrew-language.huji.ac.il/",
+   "type": "text/html",
+   "len": 49868,
+   "title": "The Department of Hebrew Language",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://en.huji.ac.il/sports-and-fitness",
+   "for": [
+    "huji_services"
+   ],
+   "status": 200,
+   "end": "https://en.huji.ac.il/sports-and-fitness",
+   "type": "text/html",
+   "len": 120276,
+   "title": "Sports &amp; Fitness | en.new.huji",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://en.inter.huji.ac.il/people",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://en.inter.huji.ac.il/people",
+   "type": "text/html",
+   "len": 86377,
+   "title": "People | Multidisciplinary Program",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://en.politics.huji.ac.il/people",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://en.politics.huji.ac.il/people",
+   "type": "text/html",
+   "len": 89959,
+   "title": "People | The Department of Political Science",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://en.religion.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://en.religion.huji.ac.il/",
+   "type": "text/html",
+   "len": 50292,
+   "title": "The Department of Comparative Religion",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://en.russian.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://en.russian.huji.ac.il/",
+   "type": "text/html",
+   "len": 58379,
+   "title": "Department of Russian and Slavic Studies",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://en.talmud.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://en.talmud.huji.ac.il/",
+   "type": "text/html",
+   "len": 45003,
+   "title": "Department of Talmud and Halakha",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://en.theatre.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://en.theatre.huji.ac.il/",
+   "type": "text/html",
+   "len": 51148,
+   "title": "The Department of Theatre Studies",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://english.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://english.huji.ac.il/",
+   "type": "text/html",
+   "len": 75298,
+   "title": "English Department",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://folklore.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://folklore.huji.ac.il/",
+   "type": "text/html",
+   "len": 69258,
+   "title": "התוכנית לחקר פולקלור ותרבות עממית",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://hafakulta.agri.huji.ac.il/%D7%90%D7%A0%D7%98%D7%95%D7%9E%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://hafakulta.agri.huji.ac.il/%D7%90%D7%A0%D7%98%D7%95%D7%9E%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94",
+   "type": "text/html",
+   "len": 123447,
+   "title": "המחלקה לאנטומולוגיה | הפקולטה לחקלאות מזון וסביבה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://hafakulta.agri.huji.ac.il/%D7%91%D7%99%D7%95%D7%9B%D7%99%D7%9E%D7%99%D7%94-%D7%9E%D7%93%D7%A2%D7%99-%D7%94%D7%9E%D7%96%D7%95%D7%9F-%D7%95%D7%AA%D7%96%D7%95%D7%A0%D7%94",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://hafakulta.agri.huji.ac.il/%D7%91%D7%99%D7%95%D7%9B%D7%99%D7%9E%D7%99%D7%94-%D7%9E%D7%93%D7%A2%D7%99-%D7%94%D7%9E%D7%96%D7%95%D7%9F-%D7%95%D7%AA%D7%96%D7%95%D7%A0%D7%94",
+   "type": "text/html",
+   "len": 125542,
+   "title": "המכון לביוכימיה מדעי המזון ותזונה | הפקולטה לחקלאות מזון וסביבה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://hafakulta.agri.huji.ac.il/%D7%91%D7%99%D7%AA-%D7%94%D7%A1%D7%A4%D7%A8-%D7%94%D7%91%D7%99%D7%A0%D7%9C%D7%90%D7%95%D7%9E%D7%99-%D7%9C%D7%9E%D7%93%D7%A2%D7%99-%D7%94%D7%97%D7%A7%D7%9C%D7%90%D7%95%D7%AA",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://hafakulta.agri.huji.ac.il/%D7%91%D7%99%D7%AA-%D7%94%D7%A1%D7%A4%D7%A8-%D7%94%D7%91%D7%99%D7%A0%D7%9C%D7%90%D7%95%D7%9E%D7%99-%D7%9C%D7%9E%D7%93%D7%A2%D7%99-%D7%94%D7%97%D7%A7%D7%9C%D7%90%D7%95%D7%AA",
+   "type": "text/html",
+   "len": 123826,
+   "title": "בית הספר הבינלאומי למדעי החקלאות | הפקולטה לחקלאות מזון וסביבה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://hafakulta.agri.huji.ac.il/%D7%94%D7%9E%D7%9B%D7%95%D7%9F-%D7%9C%D7%9E%D7%93%D7%A2%D7%99-%D7%94%D7%A1%D7%91%D7%99%D7%91%D7%94",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://hafakulta.agri.huji.ac.il/%D7%94%D7%9E%D7%9B%D7%95%D7%9F-%D7%9C%D7%9E%D7%93%D7%A2%D7%99-%D7%94%D7%A1%D7%91%D7%99%D7%91%D7%94",
+   "type": "text/html",
+   "len": 122318,
+   "title": "המכון למדעי הסביבה | הפקולטה לחקלאות מזון וסביבה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://hafakulta.agri.huji.ac.il/%D7%98%D7%9C%D7%A4%D7%95%D7%A0%D7%99%D7%9D",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://hafakulta.agri.huji.ac.il/%D7%98%D7%9C%D7%A4%D7%95%D7%A0%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 129169,
+   "title": "מדריך טלפונים בפקולטה | הפקולטה לחקלאות מזון וסביבה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://hafakulta.agri.huji.ac.il/%D7%9B%D7%9C%D7%9B%D7%9C%D7%AA-%D7%A1%D7%91%D7%99%D7%91%D7%94-%D7%95%D7%A0%D7%99%D7%94%D7%95%D7%9C",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://hafakulta.agri.huji.ac.il/%D7%9B%D7%9C%D7%9B%D7%9C%D7%AA-%D7%A1%D7%91%D7%99%D7%91%D7%94-%D7%95%D7%A0%D7%99%D7%94%D7%95%D7%9C",
+   "type": "text/html",
+   "len": 122948,
+   "title": "המחלקה לכלכלת סביבה וניהול | הפקולטה לחקלאות מזון וסביבה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://hafakulta.agri.huji.ac.il/%D7%9E%D7%93%D7%A2%D7%99-%D7%94%D7%A6%D7%9E%D7%97-%D7%95%D7%92%D7%A0%D7%98%D7%99%D7%A7%D7%94-%D7%91%D7%97%D7%A7%D7%9C%D7%90%D7%95%D7%AA",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://hafakulta.agri.huji.ac.il/%D7%9E%D7%93%D7%A2%D7%99-%D7%94%D7%A6%D7%9E%D7%97-%D7%95%D7%92%D7%A0%D7%98%D7%99%D7%A7%D7%94-%D7%91%D7%97%D7%A7%D7%9C%D7%90%D7%95%D7%AA",
+   "type": "text/html",
+   "len": 123138,
+   "title": "המכון למדעי הצמח וגנטיקה בחקלאות | הפקולטה לחקלאות מזון וסביבה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://hafakulta.agri.huji.ac.il/%D7%9E%D7%93%D7%A2%D7%99-%D7%94%D7%A7%D7%A8%D7%A7%D7%A2-%D7%95%D7%94%D7%9E%D7%99%D7%9D",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://hafakulta.agri.huji.ac.il/%D7%9E%D7%93%D7%A2%D7%99-%D7%94%D7%A7%D7%A8%D7%A7%D7%A2-%D7%95%D7%94%D7%9E%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 122517,
+   "title": "המחלקה למדעי הקרקע והמים | הפקולטה לחקלאות מזון וסביבה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://hafakulta.agri.huji.ac.il/%D7%9E%D7%97%D7%9C%D7%95%D7%AA-%D7%A6%D7%9E%D7%97%D7%99%D7%9D-%D7%95%D7%9E%D7%99%D7%A7%D7%A8%D7%95%D7%91%D7%99%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://hafakulta.agri.huji.ac.il/%D7%9E%D7%97%D7%9C%D7%95%D7%AA-%D7%A6%D7%9E%D7%97%D7%99%D7%9D-%D7%95%D7%9E%D7%99%D7%A7%D7%A8%D7%95%D7%91%D7%99%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94",
+   "type": "text/html",
+   "len": 123957,
+   "title": "המחלקה למחלות צמחים ומיקרוביולוגיה | הפקולטה לחקלאות מזון וסביבה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://hafakulta.agri.huji.ac.il/hanhala",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://hafakulta.agri.huji.ac.il/hanhala",
+   "type": "text/html",
+   "len": 171039,
+   "title": "הנהלת הפקולטה | הפקולטה לחקלאות מזון וסביבה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://hatrada.huji.ac.il/",
+   "for": [
+    "contacts"
+   ],
+   "status": 200,
+   "end": "https://hatrada.huji.ac.il/",
+   "type": "text/html",
+   "len": 51019,
+   "title": "הנציבות למניעת הטרדה מינית",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://hatrada.huji.ac.il/sites/default/files/hatrada/files/tqnvn_lmnyt_htrdh_mynyt_-_mrts_2025.pdf",
+   "for": [
+    "harassment"
+   ],
+   "status": 200,
+   "end": "https://hatrada.huji.ac.il/sites/default/files/hatrada/files/tqnvn_lmnyt_htrdh_mynyt_-_mrts_2025.pdf",
+   "type": "application/pdf",
+   "len": 436128,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://he.mathematics.huji.ac.il/%D7%90%D7%A0%D7%A9%D7%99-%D7%A7%D7%A9%D7%A8",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://he.mathematics.huji.ac.il/%D7%90%D7%A0%D7%A9%D7%99-%D7%A7%D7%A9%D7%A8",
+   "type": "text/html",
+   "len": 78376,
+   "title": "אנשי קשר | מכון איינשטיין למתמטיקה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://he.mathematics.huji.ac.il/%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8%D7%98",
+   "for": [
+    "sci38"
+   ],
+   "status": 200,
+   "end": "https://he.mathematics.huji.ac.il/%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8%D7%98",
+   "type": "text/html",
+   "len": 83809,
+   "title": "דוקטורט | מכון איינשטיין למתמטיקה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://he.mathematics.huji.ac.il/%D7%9E%D7%95%D7%A1%D7%9E%D7%9A",
+   "for": [
+    "sci37"
+   ],
+   "status": 200,
+   "end": "https://he.mathematics.huji.ac.il/%D7%9E%D7%95%D7%A1%D7%9E%D7%9A",
+   "type": "text/html",
+   "len": 106300,
+   "title": "מוסמך | מכון איינשטיין למתמטיקה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://he.mathematics.huji.ac.il/%D7%A4%D7%A8%D7%A1%D7%99%D7%9D-%D7%9C%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99-%D7%AA%D7%90%D7%A8%D7%99%D7%9D-%D7%9E%D7%AA%D7%A7%D7%93%D7%9E%D7%99%D7%9D",
+   "for": [
+    "sci39"
+   ],
+   "status": 200,
+   "end": "https://he.mathematics.huji.ac.il/%D7%A4%D7%A8%D7%A1%D7%99%D7%9D-%D7%9C%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99-%D7%AA%D7%90%D7%A8%D7%99%D7%9D-%D7%9E%D7%AA%D7%A7%D7%93%D7%9E%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 80738,
+   "title": "פרסים לתלמידי תארים מתקדמים | מכון איינשטיין למתמטיקה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://he.mathematics.huji.ac.il/%D7%AA%D7%90%D7%A8%D7%99%D7%9D-%D7%9E%D7%AA%D7%A7%D7%93%D7%9E%D7%99%D7%9D",
+   "for": [
+    "science_math"
+   ],
+   "status": 200,
+   "end": "https://he.mathematics.huji.ac.il/%D7%AA%D7%90%D7%A8%D7%99%D7%9D-%D7%9E%D7%AA%D7%A7%D7%93%D7%9E%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 76321,
+   "title": "תארים מתקדמים | מכון איינשטיין למתמטיקה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://he.mathematics.huji.ac.il/%D7%AA%D7%9E%D7%99%D7%9B%D7%94-%D7%9B%D7%9C%D7%9B%D7%9C%D7%99%D7%AA",
+   "for": [
+    "sci40"
+   ],
+   "status": 200,
+   "end": "https://he.mathematics.huji.ac.il/%D7%AA%D7%9E%D7%99%D7%9B%D7%94-%D7%9B%D7%9C%D7%9B%D7%9C%D7%99%D7%AA",
+   "type": "text/html",
+   "len": 79089,
+   "title": "תמיכה כלכלית | מכון איינשטיין למתמטיקה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://heb.archaeology.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://heb.archaeology.huji.ac.il/",
+   "type": "text/html",
+   "len": 84870,
+   "title": "החוג לארכאולוגיה והמזרח הקרוב הקדום",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://hebliterature.huji.ac.il/home",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://hebliterature.huji.ac.il/home",
+   "type": "text/html",
+   "len": 86132,
+   "title": "החוג לספרות עברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://hebrew-language.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://hebrew-language.huji.ac.il/",
+   "type": "text/html",
+   "len": 63080,
+   "title": "החוג ללשון העברית",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://heshinadvancedstudies.huji.ac.il/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8%D7%98",
+   "for": [
+    "law_heshin"
+   ],
+   "status": 200,
+   "end": "https://heshinadvancedstudies.huji.ac.il/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8%D7%98",
+   "type": "text/html",
+   "len": 60797,
+   "title": "מלגות דוקטורט | מרכז מישאל חשין ללימודי משפט מתקדמים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://heshinadvancedstudies.huji.ac.il/%D7%A0%D7%95%D7%94%D7%9C-%D7%A7%D7%91%D7%9C%D7%94",
+   "for": [
+    "law1026"
+   ],
+   "status": 200,
+   "end": "https://heshinadvancedstudies.huji.ac.il/%D7%A0%D7%95%D7%94%D7%9C-%D7%A7%D7%91%D7%9C%D7%94",
+   "type": "text/html",
+   "len": 59864,
+   "title": "נוהל קבלה | מרכז מישאל חשין ללימודי משפט מתקדמים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://history.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://history.huji.ac.il/",
+   "type": "text/html",
+   "len": 64859,
+   "title": "החוג להיסטוריה",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://hum.huji.ac.il/%D7%91%D7%A2%D7%9C%D7%99-%D7%AA%D7%A4%D7%A7%D7%99%D7%93%D7%99%D7%9D",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://hum.huji.ac.il/%D7%91%D7%A2%D7%9C%D7%99-%D7%AA%D7%A4%D7%A7%D7%99%D7%93%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 128849,
+   "title": "בעלי תפקידים | הפקולטה למדעי הרוח",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://hum.huji.ac.il/%D7%97%D7%99%D7%93%D7%95%D7%A9-%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D",
+   "for": [
+    "hum1138"
+   ],
+   "status": 200,
+   "end": "https://hum.huji.ac.il/%D7%97%D7%99%D7%93%D7%95%D7%A9-%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 79278,
+   "title": "חידוש לימודים | הפקולטה למדעי הרוח",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://hum.huji.ac.il/%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D-%D7%91%D7%99%D7%9F%D6%BE%D7%9E%D7%95%D7%A1%D7%93%D7%99%D7%99%D7%9D",
+   "for": [
+    "hum52"
+   ],
+   "status": 200,
+   "end": "https://hum.huji.ac.il/%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D-%D7%91%D7%99%D7%9F%D6%BE%D7%9E%D7%95%D7%A1%D7%93%D7%99%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 81692,
+   "title": "לימודים בין־מוסדיים | הפקולטה למדעי הרוח",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://hum.huji.ac.il/%D7%9E%D7%96%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%9C%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99-%D7%94%D7%95%D7%A8%D7%90%D7%94-%D7%95%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99%D7%9D",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://hum.huji.ac.il/%D7%9E%D7%96%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%9C%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99-%D7%94%D7%95%D7%A8%D7%90%D7%94-%D7%95%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 101706,
+   "title": "מזכירות לענייני הוראה ותלמידים | הפקולטה למדעי הרוח",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://hum.huji.ac.il/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-58",
+   "for": [
+    "hum_ma_sch"
+   ],
+   "status": 200,
+   "end": "https://hum.huji.ac.il/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-58",
+   "type": "text/html",
+   "len": 90769,
+   "title": "מלגות מוסמך | הפקולטה למדעי הרוח",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://hum.huji.ac.il/%D7%AA%D7%95%D7%90%D7%A8-%D7%A8%D7%90%D7%A9%D7%95%D7%9F",
+   "for": [
+    "hum1134"
+   ],
+   "status": 200,
+   "end": "https://hum.huji.ac.il/%D7%AA%D7%95%D7%90%D7%A8-%D7%A8%D7%90%D7%A9%D7%95%D7%9F",
+   "type": "text/html",
+   "len": 108624,
+   "title": "תואר ראשון (בוגר) | הפקולטה למדעי הרוח",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://hum.huji.ac.il/%D7%AA%D7%95%D7%90%D7%A8-%D7%A9%D7%A0%D7%99",
+   "for": [
+    "hum1135"
+   ],
+   "status": 200,
+   "end": "https://hum.huji.ac.il/%D7%AA%D7%95%D7%90%D7%A8-%D7%A9%D7%A0%D7%99",
+   "type": "text/html",
+   "len": 113976,
+   "title": "תואר שני (מוסמך) | הפקולטה למדעי הרוח",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://hum.huji.ac.il/sites/default/files/hum/files/mktb_lstvdntym-mdy_hrvkh-tshph.pdf",
+   "for": [
+    "hum1246"
+   ],
+   "status": 200,
+   "end": "https://hum.huji.ac.il/sites/default/files/hum/files/mktb_lstvdntym-mdy_hrvkh-tshph.pdf",
+   "type": "application/pdf",
+   "len": 247621,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://ilas.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://ilas.huji.ac.il/",
+   "type": "text/html",
+   "len": 61743,
+   "title": "החוג ללימודי ספרד, פורטוגל ואמריקה הלטינית",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/bachelor/Communication-and-Journalism",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/bachelor/Communication-and-Journalism",
+   "type": "text/html",
+   "len": 69383,
+   "title": "תקשורת ועיתונאות | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/bachelor/Comparative-Religion",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/bachelor/Comparative-Religion",
+   "type": "text/html",
+   "len": 68421,
+   "title": "מדע הדתות | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/bachelor/Computer-Sciences",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/bachelor/Computer-Sciences",
+   "type": "text/html",
+   "len": 79833,
+   "title": "מדעי המחשב | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/bachelor/Dental-Medicine",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/bachelor/Dental-Medicine",
+   "type": "text/html",
+   "len": 88928,
+   "title": "רפואת שיניים | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/bachelor/Economics",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/bachelor/Economics",
+   "type": "text/html",
+   "len": 65047,
+   "title": "כלכלה | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/bachelor/Electrical-Engineering-and-Applied-Physics",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/bachelor/Electrical-Engineering-and-Applied-Physics",
+   "type": "text/html",
+   "len": 78068,
+   "title": "הנדסת חשמל ופיזיקה יישומית | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/bachelor/Electrical-and-Computer-Engineering",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/bachelor/Electrical-and-Computer-Engineering",
+   "type": "text/html",
+   "len": 63876,
+   "title": "הנדסת חשמל ומדעי המחשב | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/bachelor/English",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/bachelor/English",
+   "type": "text/html",
+   "len": 64728,
+   "title": "אנגלית | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/bachelor/Islamic-and-Middle-East-Stud",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/bachelor/Islamic-and-Middle-East-Stud",
+   "type": "text/html",
+   "len": 80368,
+   "title": "לימודי האסלאם והמזרח התיכון | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/bachelor/Life-Sciences",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/bachelor/Life-Sciences",
+   "type": "text/html",
+   "len": 71304,
+   "title": "מדעי החיים | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/bachelor/Medicine",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/bachelor/Medicine",
+   "type": "text/html",
+   "len": 78837,
+   "title": "רפואה | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/bachelor/Military-Track-Medicine",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/bachelor/Military-Track-Medicine",
+   "type": "text/html",
+   "len": 79952,
+   "title": "רפואה - המסלול הצבאי - צמרת | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/bachelor/Nursing-Ein-Kerem",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/bachelor/Nursing-Ein-Kerem",
+   "type": "text/html",
+   "len": 98957,
+   "title": "אֲחָיוּת (סיעוד) - החוג לאחיות ע&quot;ש הנרייטה סאלד בפקולטה לרפואה של הדסה והאוניברסיטה העברית | הרשמה לאוניברסיטה העבר",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/bachelor/Physics",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/bachelor/Physics",
+   "type": "text/html",
+   "len": 65323,
+   "title": "פיסיקה | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/bachelor/Psycobiology-Program",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/bachelor/Psycobiology-Program",
+   "type": "text/html",
+   "len": 56420,
+   "title": "צירוף פסיכולוגיה ומדעי החיים | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/bachelor/School-Of-Pharmacy",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/bachelor/School-Of-Pharmacy",
+   "type": "text/html",
+   "len": 72405,
+   "title": "רוקחות | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/bachelor/Sociology-and-Anthropology",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/bachelor/Sociology-and-Anthropology",
+   "type": "text/html",
+   "len": 67188,
+   "title": "סוציולוגיה ואנתרופולוגיה | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/bachelor/Statistics-And-Data-Science",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/bachelor/Statistics-And-Data-Science",
+   "type": "text/html",
+   "len": 67823,
+   "title": "סטטיסטיקה ומדע הנתונים | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/master/Bio-Medical-Sciences",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/master/Bio-Medical-Sciences",
+   "type": "text/html",
+   "len": 35938,
+   "title": "מדעים ביורפואיים | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/master/Child-Clinical-and-School-Psychology",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/master/Child-Clinical-and-School-Psychology",
+   "type": "text/html",
+   "len": 31762,
+   "title": "פסיכולוגיה חינוכית וקלינית של הילד | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/master/Classical-Studies",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/master/Classical-Studies",
+   "type": "text/html",
+   "len": 36101,
+   "title": "לימודים קלאסיים | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/master/Combined-Studies-In-Education",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/master/Combined-Studies-In-Education",
+   "type": "text/html",
+   "len": 32117,
+   "title": "לימודים משולבים במדעי החינוך | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/master/Environmental-Sciences",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/master/Environmental-Sciences",
+   "type": "text/html",
+   "len": 36037,
+   "title": "מדעי הסביבה | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/master/Geography",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/master/Geography",
+   "type": "text/html",
+   "len": 33021,
+   "title": "גאואינפורמטיקה ומדע המרחב | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/master/Geology",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/master/Geology",
+   "type": "text/html",
+   "len": 32777,
+   "title": "גאולוגיה | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/master/Mathematics",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/master/Mathematics",
+   "type": "text/html",
+   "len": 42955,
+   "title": "מתמטיקה | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/master/Public-Policy-Program-in-Leadership",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/master/Public-Policy-Program-in-Leadership",
+   "type": "text/html",
+   "len": 33580,
+   "title": "מדיניות ציבורית - מגמת מנהיגות | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/master/Teaching-And-Learning",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/master/Teaching-And-Learning",
+   "type": "text/html",
+   "len": 36390,
+   "title": "למידה והוראה | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://info.huji.ac.il/master/Yiddish",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://info.huji.ac.il/master/Yiddish",
+   "type": "text/html",
+   "len": 38500,
+   "title": "יידיש | הרשמה לאוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://ir.huji.ac.il/%D7%A6%D7%A8%D7%95-%D7%A7%D7%A9%D7%A8",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://ir.huji.ac.il/%D7%A6%D7%A8%D7%95-%D7%A7%D7%A9%D7%A8",
+   "type": "text/html",
+   "len": 56390,
+   "title": "צרו קשר | המחלקה ליחסים בין-לאומיים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://jewish-history.huji.ac.il/book/%D7%94%D7%99%D7%A1%D7%98%D7%95%D7%A8%D7%99%D7%94-%D7%A9%D7%9C-%D7%94%D7%97%D7%95%D7%92",
+   "for": [
+    "book"
+   ],
+   "status": 404,
+   "end": "https://jewish-history.huji.ac.il/book/%D7%94%D7%99%D7%A1%D7%98%D7%95%D7%A8%D7%99%D7%94-%D7%A9%D7%9C-%D7%94%D7%97%D7%95%D7%92",
+   "type": "text/html",
+   "len": 9269,
+   "title": "404 Not Found",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://jewishstudies.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://jewishstudies.huji.ac.il/",
+   "type": "text/html",
+   "len": 56013,
+   "title": "התוכנית במדעי היהדות",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://jewishthought.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://jewishthought.huji.ac.il/",
+   "type": "text/html",
+   "len": 87714,
+   "title": "החוג למחשבת ישראל",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://languages.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://languages.huji.ac.il/",
+   "type": "text/html",
+   "len": 74272,
+   "title": "היחידה ללימודי שפות",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://law.huji.ac.il/%D7%91%D7%A2%D7%9C%D7%99-%D7%AA%D7%A4%D7%A7%D7%99%D7%93%D7%99%D7%9D-%D7%91%D7%A4%D7%A7%D7%95%D7%9C%D7%98%D7%94",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://law.huji.ac.il/%D7%91%D7%A2%D7%9C%D7%99-%D7%AA%D7%A4%D7%A7%D7%99%D7%93%D7%99%D7%9D-%D7%91%D7%A4%D7%A7%D7%95%D7%9C%D7%98%D7%94",
+   "type": "text/html",
+   "len": 150913,
+   "title": "בעלי תפקידים בפקולטה | הפקולטה למשפטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://law.huji.ac.il/%D7%94%D7%9E%D7%96%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%9C%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99-%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99%D7%9D",
+   "for": [
+    "law125",
+    "book"
+   ],
+   "status": 200,
+   "end": "https://law.huji.ac.il/%D7%94%D7%9E%D7%96%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%9C%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99-%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 114029,
+   "title": "המזכירות לענייני תלמידים | הפקולטה למשפטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://law.huji.ac.il/%D7%94%D7%AA%D7%90%D7%9E%D7%95%D7%AA-%D7%A2%D7%9C-%D7%A8%D7%A7%D7%A2-%D7%9C%D7%A7%D7%95%D7%99%D7%95%D7%AA-%D7%9C%D7%9E%D7%99%D7%93%D7%94/",
+   "for": [
+    "law851"
+   ],
+   "status": 200,
+   "end": "https://law.huji.ac.il/%D7%94%D7%AA%D7%90%D7%9E%D7%95%D7%AA-%D7%A2%D7%9C-%D7%A8%D7%A7%D7%A2-%D7%9C%D7%A7%D7%95%D7%99%D7%95%D7%AA-%D7%9C%D7%9E%D7%99%D7%93%D7%94/",
+   "type": "text/html",
+   "len": 107864,
+   "title": "התאמות על רקע לקויות למידה | הפקולטה למשפטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://law.huji.ac.il/%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://law.huji.ac.il/%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 125127,
+   "title": "ייעוץ | הפקולטה למשפטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://law.huji.ac.il/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-%D7%97%D7%A8%D7%91%D7%95%D7%AA-%D7%91%D7%A8%D7%96%D7%9C",
+   "for": [
+    "law117"
+   ],
+   "status": 200,
+   "end": "https://law.huji.ac.il/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-%D7%97%D7%A8%D7%91%D7%95%D7%AA-%D7%91%D7%A8%D7%96%D7%9C",
+   "type": "text/html",
+   "len": 111278,
+   "title": "מילואים חרבות ברזל | הפקולטה למשפטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://law.huji.ac.il/book/%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99-%D7%94%D7%AA%D7%95%D7%90%D7%A8-%D7%94%D7%A9%D7%9C%D7%99%D7%A9%D7%99-%D7%91%D7%A7%D7%A8%D7%99%D7%9E%D7%99%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94-%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8-%D7%9C%D7%A4%D7%99%D7%9C%D7%95%D7%A1%D7%95%D7%A4%D7%99%D7%94",
+   "for": [
+    "law905"
+   ],
+   "status": 200,
+   "end": "https://law.huji.ac.il/book/%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99-%D7%94%D7%AA%D7%95%D7%90%D7%A8-%D7%94%D7%A9%D7%9C%D7%99%D7%A9%D7%99-%D7%91%D7%A7%D7%A8%D7%99%D7%9E%D7%99%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94-%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8-%D7%9C%D7%A4%D7%99%D7%9C%D7%95%D7%A1%D7%95%D7%A4%D7%99%D7%94",
+   "type": "text/html",
+   "len": 124165,
+   "title": "לימודי התואר השלישי בקרימינולוגיה &quot;דוקטור לפילוסופיה&quot; | הפקולטה למשפטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://law.huji.ac.il/book/%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99-%D7%9E%D7%95%D7%A1%D7%9E%D7%9A-%D7%91%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%9D",
+   "for": [
+    "law901"
+   ],
+   "status": 200,
+   "end": "https://law.huji.ac.il/book/%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99-%D7%9E%D7%95%D7%A1%D7%9E%D7%9A-%D7%91%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 177569,
+   "title": "לימודי מוסמך במשפטים | הפקולטה למשפטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://law.huji.ac.il/book/%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99-%D7%9E%D7%95%D7%A1%D7%9E%D7%9A-%D7%91%D7%A7%D7%A8%D7%99%D7%9E%D7%99%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94",
+   "for": [
+    "law904"
+   ],
+   "status": 200,
+   "end": "https://law.huji.ac.il/book/%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99-%D7%9E%D7%95%D7%A1%D7%9E%D7%9A-%D7%91%D7%A7%D7%A8%D7%99%D7%9E%D7%99%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94",
+   "type": "text/html",
+   "len": 156458,
+   "title": "לימודי מוסמך בקרימינולוגיה | הפקולטה למשפטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://law.huji.ac.il/book/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%94%D7%A4%D7%A7%D7%95%D7%9C%D7%98%D7%94-0",
+   "for": [
+    "law900?"
+   ],
+   "status": 200,
+   "end": "https://law.huji.ac.il/book/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%94%D7%A4%D7%A7%D7%95%D7%9C%D7%98%D7%94-0",
+   "type": "text/html",
+   "len": 111855,
+   "title": "תקנון הפקולטה | הפקולטה למשפטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://law.huji.ac.il/book/llm-program-regulations",
+   "for": [
+    "law902"
+   ],
+   "status": 200,
+   "end": "https://law.huji.ac.il/book/llm-program-regulations",
+   "type": "text/html",
+   "len": 136631,
+   "title": "LLM Program Regulations | הפקולטה למשפטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://law.huji.ac.il/sites/default/files/law/files/law_graduate_regulations_-_june_2024.pdf",
+   "for": [
+    "law849"
+   ],
+   "status": 200,
+   "end": "https://law.huji.ac.il/sites/default/files/law/files/law_graduate_regulations_-_june_2024.pdf",
+   "type": "application/pdf",
+   "len": 485138,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://law.huji.ac.il/sites/default/files/law/files/takanon2026.pdf",
+   "for": [
+    "law900"
+   ],
+   "status": 404,
+   "end": "https://law.huji.ac.il/sites/default/files/law/files/takanon2026.pdf",
+   "type": "text/html",
+   "len": 9269,
+   "title": "404 Not Found",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://law.huji.ac.il/sites/default/files/law/files/takanondoc2021.docx",
+   "for": [
+    "law1129"
+   ],
+   "status": 200,
+   "end": "https://law.huji.ac.il/sites/default/files/law/files/takanondoc2021.docx",
+   "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "len": 35653,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://libraries.huji.ac.il/",
+   "for": [
+    "libraries",
+    "contacts"
+   ],
+   "status": 200,
+   "end": "https://libraries.huji.ac.il/",
+   "type": "text/html",
+   "len": 122242,
+   "title": "רשות הספריות",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://ling.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://ling.huji.ac.il/",
+   "type": "text/html",
+   "len": 87010,
+   "title": "החוג לבלשנות",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://linktr.ee/AgudaHUJI",
+   "for": [
+    "contacts"
+   ],
+   "status": 406,
+   "end": "https://linktr.ee/AgudaHUJI",
+   "type": "",
+   "len": 0,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://mathematics.huji.ac.il/people",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://mathematics.huji.ac.il/people",
+   "type": "text/html",
+   "len": 109479,
+   "title": "People | Einstein Institute of Mathematics",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/Pages/medStudentsSupport.aspx",
+   "for": [
+    "med512",
+    "book"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/Pages/medStudentsSupport.aspx",
+   "type": "text/html",
+   "len": 124779,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/Pages/reserveService.aspx",
+   "for": [
+    "med17"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/Pages/reserveService.aspx",
+   "type": "text/html",
+   "len": 151967,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/aboutFaculty/Pages/facultyOfficials.aspx",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/aboutFaculty/Pages/facultyOfficials.aspx",
+   "type": "text/html",
+   "len": 123529,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/education/curriculumMedicine/Pages/Convention.aspx",
+   "for": [
+    "med533"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/education/curriculumMedicine/Pages/Convention.aspx",
+   "type": "text/html",
+   "len": 152819,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/education/curriculumMedicine/Pages/MDPHDMarom.aspx",
+   "for": [
+    "med156"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/education/curriculumMedicine/Pages/MDPHDMarom.aspx",
+   "type": "text/html",
+   "len": 133744,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/MDMSc.aspx",
+   "for": [
+    "med146"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/MDMSc.aspx",
+   "type": "text/html",
+   "len": 114421,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/directTrackExam.aspx",
+   "for": [
+    "med19"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/directTrackExam.aspx",
+   "type": "text/html",
+   "len": 120764,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/examination.aspx",
+   "for": [
+    "med151"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/examination.aspx",
+   "type": "text/html",
+   "len": 115263,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/finalExam.aspx",
+   "for": [
+    "med20"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/finalExam.aspx",
+   "type": "text/html",
+   "len": 116799,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/graduated.aspx",
+   "for": [
+    "med21"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/graduated.aspx",
+   "type": "text/html",
+   "len": 132509,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/postgraduate.aspx",
+   "for": [
+    "med22"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/postgraduate.aspx",
+   "type": "text/html",
+   "len": 129225,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/scholarships.aspx",
+   "for": [
+    "med23"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/scholarships.aspx",
+   "type": "text/html",
+   "len": 116775,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/scholarshipsMDPhD.aspx",
+   "for": [
+    "med24"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/scholarshipsMDPhD.aspx",
+   "type": "text/html",
+   "len": 113769,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/supervising.aspx",
+   "for": [
+    "med25"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/supervising.aspx",
+   "type": "text/html",
+   "len": 126737,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/MDClinical.aspx",
+   "for": [
+    "med26"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/MDClinical.aspx",
+   "type": "text/html",
+   "len": 146270,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/completing.aspx",
+   "for": [
+    "med27"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/completing.aspx",
+   "type": "text/html",
+   "len": 124062,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/completingReserveService.aspx",
+   "for": [
+    "med28"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/completingReserveService.aspx",
+   "type": "text/html",
+   "len": 121362,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/exams.aspx",
+   "for": [
+    "med30"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/exams.aspx",
+   "type": "text/html",
+   "len": 162804,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/md.aspx",
+   "for": [
+    "med31"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/md.aspx",
+   "type": "text/html",
+   "len": 139843,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/nationalFinalExams.aspx",
+   "for": [
+    "med32"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/nationalFinalExams.aspx",
+   "type": "text/html",
+   "len": 125019,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/scholarshipsMDPhD.aspx",
+   "for": [
+    "med158"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/scholarshipsMDPhD.aspx",
+   "type": "text/html",
+   "len": 113806,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/staj.aspx",
+   "for": [
+    "med33"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/staj.aspx",
+   "type": "text/html",
+   "len": 144084,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/thesisMD.aspx",
+   "for": [
+    "med34"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/thesisMD.aspx",
+   "type": "text/html",
+   "len": 114283,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsNursing/Pages/graduated.aspx",
+   "for": [
+    "med35"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsNursing/Pages/graduated.aspx",
+   "type": "text/html",
+   "len": 128790,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsNursing/Pages/scholarships.aspx",
+   "for": [
+    "med36"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsNursing/Pages/scholarships.aspx",
+   "type": "text/html",
+   "len": 113724,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsOccupationalTherapy/Pages/clinicalTraining.aspx",
+   "for": [
+    "med37"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsOccupationalTherapy/Pages/clinicalTraining.aspx",
+   "type": "text/html",
+   "len": 144584,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsOccupationalTherapy/Pages/graduated.aspx",
+   "for": [
+    "med38"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsOccupationalTherapy/Pages/graduated.aspx",
+   "type": "text/html",
+   "len": 148235,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsOccupationalTherapy/Pages/scholarships.aspx",
+   "for": [
+    "med39"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsOccupationalTherapy/Pages/scholarships.aspx",
+   "type": "text/html",
+   "len": 114667,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsPublicHealth/Pages/combinedStudyMDMPH.aspx",
+   "for": [
+    "med172"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsPublicHealth/Pages/combinedStudyMDMPH.aspx",
+   "type": "text/html",
+   "len": 112554,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsPublicHealth/Pages/finalExam.aspx",
+   "for": [
+    "med173"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsPublicHealth/Pages/finalExam.aspx",
+   "type": "text/html",
+   "len": 111022,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsPublicHealth/Pages/postgraduate.aspx",
+   "for": [
+    "med44"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsPublicHealth/Pages/postgraduate.aspx",
+   "type": "text/html",
+   "len": 123782,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsPublicHealth/Pages/scholarships.aspx",
+   "for": [
+    "med45"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsPublicHealth/Pages/scholarships.aspx",
+   "type": "text/html",
+   "len": 114364,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsPublicHealth/Pages/supplementalThesis.aspx",
+   "for": [
+    "med46"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsPublicHealth/Pages/supplementalThesis.aspx",
+   "type": "text/html",
+   "len": 114285,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsPublicHealth/Pages/thesis.aspx",
+   "for": [
+    "med47"
+   ],
+   "status": 200,
+   "end": "https://medicine.ada.huji.ac.il/he/regulations/regulationsPublicHealth/Pages/thesis.aspx",
+   "type": "text/html",
+   "len": 131569,
+   "title": "הפקולטה לרפואה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://musicology.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://musicology.huji.ac.il/",
+   "type": "text/html",
+   "len": 60032,
+   "title": "החוג למוסיקולוגיה",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://new.huji.ac.il/%D7%94%D7%A7%D7%9E%D7%A4%D7%95%D7%A1%D7%99%D7%9D-%D7%A9%D7%9C%D7%A0%D7%95",
+   "for": [
+    "campuses"
+   ],
+   "status": 200,
+   "end": "https://new.huji.ac.il/%D7%94%D7%A7%D7%9E%D7%A4%D7%95%D7%A1%D7%99%D7%9D-%D7%A9%D7%9C%D7%A0%D7%95",
+   "type": "text/html",
+   "len": 122932,
+   "title": "הקמפוסים שלנו | האוניברסיטה העברית בירושלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://new.huji.ac.il/%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%9D-%D7%9C%D7%90-%D7%9E%D7%9F-%D7%94%D7%9E%D7%A0%D7%99%D7%99%D7%9F",
+   "for": [
+    "c385"
+   ],
+   "status": 200,
+   "end": "https://new.huji.ac.il/%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%9D-%D7%9C%D7%90-%D7%9E%D7%9F-%D7%94%D7%9E%D7%A0%D7%99%D7%99%D7%9F",
+   "type": "text/html",
+   "len": 115688,
+   "title": "סטודנטים לא מן המניין | האוניברסיטה העברית בירושלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://new.huji.ac.il/sites/default/files/mainsite/files/mishmaat_talmidim_2021.pdf",
+   "for": [
+    "mishmaat"
+   ],
+   "status": 200,
+   "end": "https://new.huji.ac.il/sites/default/files/mainsite/files/mishmaat_talmidim_2021.pdf",
+   "type": "application/pdf",
+   "len": 768922,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://new.huji.ac.il/sites/default/files/mainsite/files/mnyt_hyshvn_bmqvmvt_tsybvryym_vhkhshyph_lyshvn.pdf",
+   "for": [
+    "campus_smoking"
+   ],
+   "status": 200,
+   "end": "https://new.huji.ac.il/sites/default/files/mainsite/files/mnyt_hyshvn_bmqvmvt_tsybvryym_vhkhshyph_lyshvn.pdf",
+   "type": "application/pdf",
+   "len": 91901,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://new.huji.ac.il/sites/default/files/mainsite/files/vulnerable_populations_heb.pdf",
+   "for": [
+    "vulnerable"
+   ],
+   "status": 200,
+   "end": "https://new.huji.ac.il/sites/default/files/mainsite/files/vulnerable_populations_heb.pdf",
+   "type": "application/pdf",
+   "len": 187976,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://new.huji.ac.il/sites/default/files/mainsite/files/ysvr_knyst_bly_khyym_lshtkhy_hqmpvsym_shl_hvnybrsyth_hbryt.pdf",
+   "for": [
+    "campus_animals"
+   ],
+   "status": 200,
+   "end": "https://new.huji.ac.il/sites/default/files/mainsite/files/ysvr_knyst_bly_khyym_lshtkhy_hqmpvsym_shl_hvnybrsyth_hbryt.pdf",
+   "type": "application/pdf",
+   "len": 55923,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://new.huji.ac.il/update_miluim",
+   "for": [
+    "miluim",
+    "miluim_outline",
+    "book"
+   ],
+   "status": 200,
+   "end": "https://new.huji.ac.il/update_miluim",
+   "type": "text/html",
+   "len": 178594,
+   "title": "מתווה הקלות והטבות למשרתי ומשרתות המילואים תשפ&quot;ז | האוניברסיטה העברית בירושלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://openday-science.huji.ac.il/home",
+   "for": [
+    "science_openday"
+   ],
+   "status": 200,
+   "end": "https://openday-science.huji.ac.il/home",
+   "type": "text/html",
+   "len": 81736,
+   "title": "יום פתוח - הפקולטה למתמטיקה ולמדעי הטבע",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://openscholar.huji.ac.il/sites/default/files/acs/files/hafsakat_limudim.pdf",
+   "for": [
+    "c299",
+    "c300",
+    "c301"
+   ],
+   "status": 200,
+   "end": "https://openscholar.huji.ac.il/sites/default/files/acs/files/hafsakat_limudim.pdf",
+   "type": "application/pdf",
+   "len": 81178,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://openscholar.huji.ac.il/sites/default/files/acs/files/morim_talmidim.pdf",
+   "for": [
+    "c302",
+    "c303",
+    "c304"
+   ],
+   "status": 200,
+   "end": "https://openscholar.huji.ac.il/sites/default/files/acs/files/morim_talmidim.pdf",
+   "type": "application/pdf",
+   "len": 59806,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://openscholar.huji.ac.il/sites/default/files/acs/files/prohibition_of_consensual_intimate_relations-heb.pdf",
+   "for": [
+    "c305"
+   ],
+   "status": 200,
+   "end": "https://openscholar.huji.ac.il/sites/default/files/acs/files/prohibition_of_consensual_intimate_relations-heb.pdf",
+   "type": "application/pdf",
+   "len": 65754,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://openscholar.huji.ac.il/sites/default/files/hujiscience/files/tqnvn_hnkhyyt_stvdntym.yvt_ltrym_mtqdmym_bvnybrsyth_hbryt_2.docx",
+   "for": [
+    "science1204"
+   ],
+   "status": 200,
+   "end": "https://openscholar.huji.ac.il/sites/default/files/hujiscience/files/tqnvn_hnkhyyt_stvdntym.yvt_ltrym_mtqdmym_bvnybrsyth_hbryt_2.docx",
+   "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "len": 33720,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://openscholar.huji.ac.il/sites/default/files/pharmacyschoolheb/files/hnkhyvt_lktybt_bvdt_gmr.doc",
+   "for": [
+    "med546"
+   ],
+   "status": 200,
+   "end": "https://openscholar.huji.ac.il/sites/default/files/pharmacyschoolheb/files/hnkhyvt_lktybt_bvdt_gmr.doc",
+   "type": "application/msword",
+   "len": 63488,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://openscholar.huji.ac.il/sites/default/files/pharmacyschoolheb/files/hnkhyvt_lktybt_htst_mkhqr_syvm_shnh_tvr_mvsmk.docx",
+   "for": [
+    "med545"
+   ],
+   "status": 200,
+   "end": "https://openscholar.huji.ac.il/sites/default/files/pharmacyschoolheb/files/hnkhyvt_lktybt_htst_mkhqr_syvm_shnh_tvr_mvsmk.docx",
+   "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "len": 13797,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://overseas.huji.ac.il/wp-content/uploads/2022/01/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%A2%D7%91%D7%A8%D7%99%D7%AA.pdf",
+   "for": [
+    "mechina"
+   ],
+   "status": 200,
+   "end": "https://overseas.huji.ac.il/wp-content/uploads/2022/01/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%A2%D7%91%D7%A8%D7%99%D7%AA.pdf",
+   "type": "application/pdf",
+   "len": 109923,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://pharmacyschool.huji.ac.il/%D7%A0%D7%A1%D7%A4%D7%97%D7%99%D7%9D-%D7%9C%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%91%D7%99%D7%94%D7%A1",
+   "for": [
+    "med171"
+   ],
+   "status": 200,
+   "end": "https://pharmacyschool.huji.ac.il/%D7%A0%D7%A1%D7%A4%D7%97%D7%99%D7%9D-%D7%9C%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%91%D7%99%D7%94%D7%A1",
+   "type": "text/html",
+   "len": 66541,
+   "title": "נספחים לתקנון ביה&quot;ס | בית הספר לרוקחות",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://philosophy.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://philosophy.huji.ac.il/",
+   "type": "text/html",
+   "len": 62626,
+   "title": "החוג לפילוסופיה",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://politics.huji.ac.il/book/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://politics.huji.ac.il/book/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8",
+   "type": "text/html",
+   "len": 53498,
+   "title": "יצירת קשר | המחלקה למדע המדינה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://ppe.huji.ac.il/book/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://ppe.huji.ac.il/book/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8",
+   "type": "text/html",
+   "len": 54969,
+   "title": "צרו קשר | תכנית משולבת: פילוסופיה, כלכלה, מדע המדינה (פכ\"מ)",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://psychology.huji.ac.il/academic_programs/phd",
+   "for": [
+    "social_psyphd"
+   ],
+   "status": 200,
+   "end": "https://psychology.huji.ac.il/academic_programs/phd",
+   "type": "text/html",
+   "len": 56300,
+   "title": "תואר דוקטור | המחלקה לפסיכולוגיה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://rector.huji.ac.il/news/%D7%94%D7%AA%D7%90%D7%A8%D7%92%D7%A0%D7%95%D7%AA-%D7%9E%D7%A2%D7%A8%D7%9A-%D7%94%D7%94%D7%95%D7%A8%D7%90%D7%94-%D7%A2%D7%9D-%D7%A1%D7%99%D7%95%D7%9D-%D7%9E%D7%A6%D7%91-%D7%94%D7%97%D7%99%D7%A8%D7%95%D7%9D",
+   "for": [
+    "c550",
+    "c551"
+   ],
+   "status": 200,
+   "end": "https://rector.huji.ac.il/news/%D7%94%D7%AA%D7%90%D7%A8%D7%92%D7%A0%D7%95%D7%AA-%D7%9E%D7%A2%D7%A8%D7%9A-%D7%94%D7%94%D7%95%D7%A8%D7%90%D7%94-%D7%A2%D7%9D-%D7%A1%D7%99%D7%95%D7%9D-%D7%9E%D7%A6%D7%91-%D7%94%D7%97%D7%99%D7%A8%D7%95%D7%9D",
+   "type": "text/html",
+   "len": 85697,
+   "title": "התארגנות מערך ההוראה עם סיום מצב החירום | לשכת הרקטור",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://research-students.huji.ac.il/",
+   "for": [
+    "contacts"
+   ],
+   "status": 200,
+   "end": "https://research-students.huji.ac.il/",
+   "type": "text/html",
+   "len": 89858,
+   "title": "הרשות לתלמידי מחקר",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://research-students.huji.ac.il/%D7%94%D7%A4%D7%A1%D7%A7%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D-%D7%95%D7%97%D7%99%D7%93%D7%95%D7%A9%D7%9D",
+   "for": [
+    "research405"
+   ],
+   "status": 200,
+   "end": "https://research-students.huji.ac.il/%D7%94%D7%A4%D7%A1%D7%A7%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D-%D7%95%D7%97%D7%99%D7%93%D7%95%D7%A9%D7%9D",
+   "type": "text/html",
+   "len": 83587,
+   "title": "הפסקת הלימודים וחידושם | הרשות לתלמידי מחקר",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://research-students.huji.ac.il/%D7%9E%D7%94%D7%9C%D7%9A-%D7%94%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D",
+   "for": [
+    "research404"
+   ],
+   "status": 200,
+   "end": "https://research-students.huji.ac.il/%D7%9E%D7%94%D7%9C%D7%9A-%D7%94%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 124745,
+   "title": "מהלך הלימודים | הרשות לתלמידי מחקר",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://research.huji.ac.il/%D7%94%D7%92%D7%A9%D7%AA-%D7%94%D7%A6%D7%A2%D7%95%D7%AA",
+   "for": [
+    "research_rates"
+   ],
+   "status": 200,
+   "end": "https://research.huji.ac.il/%D7%94%D7%92%D7%A9%D7%AA-%D7%94%D7%A6%D7%A2%D7%95%D7%AA",
+   "type": "text/html",
+   "len": 113198,
+   "title": "הגשת הצעה | הרשות למחקר ופיתוח",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://romance.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://romance.huji.ac.il/",
+   "type": "text/html",
+   "len": 54220,
+   "title": "החוג ללימודים רומאניים",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://route.bus.gov.il/",
+   "for": [
+    "contacts"
+   ],
+   "status": 200,
+   "end": "https://route.bus.gov.il/",
+   "type": "text/html",
+   "len": 84817,
+   "title": "תכנון מסלול | הרשות הארצית לתחבורה ציבורית",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://schoolofpharmacy.huji.ac.il/b-sc-protocol",
+   "for": [
+    "med598"
+   ],
+   "status": 200,
+   "end": "https://schoolofpharmacy.huji.ac.il/b-sc-protocol",
+   "type": "text/html",
+   "len": 101415,
+   "title": "בית הספר לרוקחות, הפקולטה לרפואה | B.Sc Protocol",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://schoolofpharmacy.huji.ac.il/excellence-program-protocol",
+   "for": [
+    "med599"
+   ],
+   "status": 200,
+   "end": "https://schoolofpharmacy.huji.ac.il/excellence-program-protocol",
+   "type": "text/html",
+   "len": 96943,
+   "title": "בית הספר לרוקחות, הפקולטה לרפואה | Excellence Program Protocol",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://schoolofpharmacy.huji.ac.il/m-sc-protocol",
+   "for": [
+    "med600"
+   ],
+   "status": 200,
+   "end": "https://schoolofpharmacy.huji.ac.il/m-sc-protocol",
+   "type": "text/html",
+   "len": 99137,
+   "title": "בית הספר לרוקחות, הפקולטה לרפואה | M.Sc Protocol",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://schoolofpharmacy.huji.ac.il/pharmd-protocol",
+   "for": [
+    "med601"
+   ],
+   "status": 200,
+   "end": "https://schoolofpharmacy.huji.ac.il/pharmd-protocol",
+   "type": "text/html",
+   "len": 84670,
+   "title": "בית הספר לרוקחות, הפקולטה לרפואה | PharmD Protocol",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://schoolofpharmacy.huji.ac.il/professional-internship-protocol",
+   "for": [
+    "med602"
+   ],
+   "status": 200,
+   "end": "https://schoolofpharmacy.huji.ac.il/professional-internship-protocol",
+   "type": "text/html",
+   "len": 86795,
+   "title": "בית הספר לרוקחות, הפקולטה לרפואה | Professional Internship Protocol",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://science.huji.ac.il/%D7%A7%D7%91%D7%9C%D7%94-%D7%94%D7%A8%D7%A9%D7%9E%D7%94-%D7%95%D7%9E%D7%99%D7%93%D7%A2-%D7%A0%D7%95%D7%A1%D7%A3",
+   "for": [
+    "science1208"
+   ],
+   "status": 200,
+   "end": "https://science.huji.ac.il/%D7%A7%D7%91%D7%9C%D7%94-%D7%94%D7%A8%D7%A9%D7%9E%D7%94-%D7%95%D7%9E%D7%99%D7%93%D7%A2-%D7%A0%D7%95%D7%A1%D7%A3",
+   "type": "text/html",
+   "len": 130684,
+   "title": "כל המידע לתלמידי מוסמך | הפקולטה למתמטיקה ולמדעי הטבע",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://science.huji.ac.il/%D7%AA%D7%95%D7%90%D7%A8-%D7%A9%D7%A0%D7%99%D7%9E%D7%95%D7%A1%D7%9E%D7%9A",
+   "for": [
+    "sci35"
+   ],
+   "status": 200,
+   "end": "https://science.huji.ac.il/%D7%AA%D7%95%D7%90%D7%A8-%D7%A9%D7%A0%D7%99%D7%9E%D7%95%D7%A1%D7%9E%D7%9A",
+   "type": "text/html",
+   "len": 87976,
+   "title": "תואר שני(מוסמך) | הפקולטה למתמטיקה ולמדעי הטבע",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://science.huji.ac.il/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%A4%D7%A7%D7%95%D7%9C%D7%98%D7%90%D7%99",
+   "for": [
+    "science58"
+   ],
+   "status": 200,
+   "end": "https://science.huji.ac.il/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%A4%D7%A7%D7%95%D7%9C%D7%98%D7%90%D7%99",
+   "type": "text/html",
+   "len": 97413,
+   "title": "תקנון פקולטאי | הפקולטה למתמטיקה ולמדעי הטבע",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://science.huji.ac.il/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA-%D7%95%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA",
+   "for": [
+    "science59"
+   ],
+   "status": 200,
+   "end": "https://science.huji.ac.il/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA-%D7%95%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA",
+   "type": "text/html",
+   "len": 84016,
+   "title": "תקנות ובטיחות | הפקולטה למתמטיקה ולמדעי הטבע",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://science.huji.ac.il/reserves",
+   "for": [
+    "sci36"
+   ],
+   "status": 200,
+   "end": "https://science.huji.ac.il/reserves",
+   "type": "text/html",
+   "len": 85141,
+   "title": "מילואים חרבות ברזל | הפקולטה למתמטיקה ולמדעי הטבע",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://science.huji.ac.il/sites/default/files/hujiscience/files/nvhl_ykhydt_bkhynvt_lbkhynvt_mqvvnvt_005.pdf",
+   "for": [
+    "science1203"
+   ],
+   "status": 200,
+   "end": "https://science.huji.ac.il/sites/default/files/hujiscience/files/nvhl_ykhydt_bkhynvt_lbkhynvt_mqvvnvt_005.pdf",
+   "type": "application/pdf",
+   "len": 242957,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://science.huji.ac.il/vocab/%D7%9E%D7%96%D7%9B%D7%99%D7%A8%D7%95%D7%AA",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://science.huji.ac.il/vocab/%D7%9E%D7%96%D7%9B%D7%99%D7%A8%D7%95%D7%AA",
+   "type": "text/html",
+   "len": 100564,
+   "title": "המזכירות לענייני הוראה ותלמידים | הפקולטה למתמטיקה ולמדעי הטבע",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://shnaton.huji.ac.il/",
+   "for": [
+    "contacts"
+   ],
+   "status": 200,
+   "end": "https://shnaton.huji.ac.il/",
+   "type": "text/html",
+   "len": 573,
+   "title": "שנתון האוניברסיטה העברית | Hebrew University Course Catalog",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://social.huji.ac.il/%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D",
+   "for": [
+    "social563"
+   ],
+   "status": 200,
+   "end": "https://social.huji.ac.il/%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 55354,
+   "title": "יועצים | הפקולטה למדעי החברה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://social.huji.ac.il/%D7%9E%D7%96%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99%D7%9D",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://social.huji.ac.il/%D7%9E%D7%96%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 71448,
+   "title": "מזכירות הפקולטה לענייני הוראה ותלמידים | הפקולטה למדעי החברה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://social.huji.ac.il/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-%D7%97%D7%A8%D7%91%D7%95%D7%AA-%D7%91%D7%A8%D7%96%D7%9C",
+   "for": [
+    "social190"
+   ],
+   "status": 200,
+   "end": "https://social.huji.ac.il/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-%D7%97%D7%A8%D7%91%D7%95%D7%AA-%D7%91%D7%A8%D7%96%D7%9C",
+   "type": "text/html",
+   "len": 57216,
+   "title": "מילואים חרבות ברזל | הפקולטה למדעי החברה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://social.huji.ac.il/%D7%A1%D7%99%D7%95%D7%A2-%D7%A0%D7%95%D7%A1%D7%A3",
+   "for": [
+    "soc10",
+    "soc11",
+    "soc12",
+    "soc13"
+   ],
+   "status": 200,
+   "end": "https://social.huji.ac.il/%D7%A1%D7%99%D7%95%D7%A2-%D7%A0%D7%95%D7%A1%D7%A3",
+   "type": "text/html",
+   "len": 59199,
+   "title": "סיוע נוסף | הפקולטה למדעי החברה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://social.huji.ac.il/book/%D7%9E%D7%99%D7%93%D7%A2-%D7%9C%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98",
+   "for": [
+    "social1051"
+   ],
+   "status": 200,
+   "end": "https://social.huji.ac.il/book/%D7%9E%D7%99%D7%93%D7%A2-%D7%9C%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98",
+   "type": "text/html",
+   "len": 62494,
+   "title": "מזכירות הפקולטה להוראה ותלמידים | הפקולטה למדעי החברה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://social.huji.ac.il/book/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-ma",
+   "for": [
+    "social_ma_sch"
+   ],
+   "status": 200,
+   "end": "https://social.huji.ac.il/book/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-ma",
+   "type": "text/html",
+   "len": 55601,
+   "title": "מלגות M.A | הפקולטה למדעי החברה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://social.huji.ac.il/people/%D7%A1%D7%92%D7%9C/%D7%9E%D7%96%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99%D7%9D",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://social.huji.ac.il/people/%D7%A1%D7%92%D7%9C/%D7%9E%D7%96%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 67992,
+   "title": "מזכירות תלמידים | הפקולטה למדעי החברה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://social.huji.ac.il/sites/default/files/socialfacolty/files/tqnvn_mlgvt.pdf",
+   "for": [
+    "social1212"
+   ],
+   "status": 200,
+   "end": "https://social.huji.ac.il/sites/default/files/socialfacolty/files/tqnvn_mlgvt.pdf",
+   "type": "application/pdf",
+   "len": 570103,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://sociology.huji.ac.il/book/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://sociology.huji.ac.il/book/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8",
+   "type": "text/html",
+   "len": 53601,
+   "title": "צור קשר | המחלקה לסוציולוגיה ולאנתרופולוגיה",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/%D7%90%D7%99%D7%9A-%D7%9E%D7%92%D7%99%D7%A9%D7%99%D7%9D-%D7%91%D7%A7%D7%A9%D7%94",
+   "for": [
+    "negishut_apply"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/%D7%90%D7%99%D7%9A-%D7%9E%D7%92%D7%99%D7%A9%D7%99%D7%9D-%D7%91%D7%A7%D7%A9%D7%94",
+   "type": "text/html",
+   "len": 74276,
+   "title": "איך מגישים בקשה לקבלת סיוע מיחידת הנגישות? | דיקנט הסטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/%D7%94%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%94%D7%A4%D7%A1%D7%99%D7%9B%D7%95%D7%9C%D7%95%D7%92%D7%99",
+   "for": [
+    "psych"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/%D7%94%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%94%D7%A4%D7%A1%D7%99%D7%9B%D7%95%D7%9C%D7%95%D7%92%D7%99",
+   "type": "text/html",
+   "len": 71857,
+   "title": "השירות הפסיכולוגי | דיקנט הסטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/%D7%94%D7%AA%D7%90%D7%9E%D7%95%D7%AA-%D7%91%D7%93%D7%A8%D7%9B%D7%99-%D7%94%D7%99%D7%91%D7%97%D7%A0%D7%95%D7%AA-0",
+   "for": [
+    "c435"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/%D7%94%D7%AA%D7%90%D7%9E%D7%95%D7%AA-%D7%91%D7%93%D7%A8%D7%9B%D7%99-%D7%94%D7%99%D7%91%D7%97%D7%A0%D7%95%D7%AA-0",
+   "type": "text/html",
+   "len": 72897,
+   "title": "התאמות בדרכי היבחנות | דיקנט הסטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-0",
+   "for": [
+    "c251"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-0",
+   "type": "text/html",
+   "len": 72783,
+   "title": "מלחמת &quot;חרבות ברזל&quot; | דיקנט הסטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/%D7%9E%D7%A1%D7%9C%D7%95%D7%9C%D7%99-%D7%9E%D7%A2%D7%95%D7%A8%D7%91%D7%95%D7%AA",
+   "for": [
+    "c415",
+    "c416",
+    "c417",
+    "c418"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/%D7%9E%D7%A1%D7%9C%D7%95%D7%9C%D7%99-%D7%9E%D7%A2%D7%95%D7%A8%D7%91%D7%95%D7%AA",
+   "type": "text/html",
+   "len": 85772,
+   "title": "מעורבות תמורת מלגה | דיקנט הסטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/%D7%9E%D7%A8%D7%9B%D7%96-%D7%9C%D7%9E%D7%99%D7%93%D7%94-%D7%9C%D7%A2%D7%99%D7%95%D7%95%D7%A8",
+   "for": [
+    "ivver"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/%D7%9E%D7%A8%D7%9B%D7%96-%D7%9C%D7%9E%D7%99%D7%93%D7%94-%D7%9C%D7%A2%D7%99%D7%95%D7%95%D7%A8",
+   "type": "text/html",
+   "len": 77588,
+   "title": "מרכז למידה לעיוור | דיקנט הסטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%95%D7%9E%D7%95%D7%92%D7%91%D7%9C%D7%95%D7%99%D7%95%D7%AA",
+   "for": [
+    "deans_access"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%95%D7%9E%D7%95%D7%92%D7%91%D7%9C%D7%95%D7%99%D7%95%D7%AA",
+   "type": "text/html",
+   "len": 78239,
+   "title": "נגישות ומוגבלויות | דיקנט הסטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/%D7%A0%D7%94%D7%9C%D7%99-%D7%94%D7%92%D7%A9%D7%AA-%D7%95%D7%9C%D7%AA%D7%9D-%D7%95%D7%A2%D7%93%D7%94-%D7%9C%D7%AA%D7%99%D7%90%D7%95%D7%9D-%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D",
+   "for": [
+    "c252",
+    "c253"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/%D7%A0%D7%94%D7%9C%D7%99-%D7%94%D7%92%D7%A9%D7%AA-%D7%95%D7%9C%D7%AA%D7%9D-%D7%95%D7%A2%D7%93%D7%94-%D7%9C%D7%AA%D7%99%D7%90%D7%95%D7%9D-%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 77498,
+   "title": "הגשת ולת&quot;ם | דיקנט הסטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/%D7%A0%D7%95%D7%94%D7%9C-%D7%94%D7%AA%D7%90%D7%9E%D7%95%D7%AA-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D-%D7%91%D7%92%D7%99%D7%9F-%D7%9E%D7%95%D7%92%D7%91%D7%9C%D7%95%D7%AA-%D7%A8%D7%A4%D7%95%D7%90%D7%99%D7%AA",
+   "for": [
+    "negishut_nohal"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/%D7%A0%D7%95%D7%94%D7%9C-%D7%94%D7%AA%D7%90%D7%9E%D7%95%D7%AA-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D-%D7%91%D7%92%D7%99%D7%9F-%D7%9E%D7%95%D7%92%D7%91%D7%9C%D7%95%D7%AA-%D7%A8%D7%A4%D7%95%D7%90%D7%99%D7%AA",
+   "type": "text/html",
+   "len": 78028,
+   "title": "נוהל התאמות נגישות בלימודים בגין מוגבלות רפואית | דיקנט הסטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/%D7%A4%D7%A0%D7%99%D7%95%D7%AA-%D7%95%D7%A7%D7%91%D7%99%D7%9C%D7%95%D7%AA",
+   "for": [
+    "deans_complaints",
+    "contacts"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/%D7%A4%D7%A0%D7%99%D7%95%D7%AA-%D7%95%D7%A7%D7%91%D7%99%D7%9C%D7%95%D7%AA",
+   "type": "text/html",
+   "len": 77111,
+   "title": "פניות וקבילות | דיקנט הסטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%AA-%D7%94%D7%99%D7%97%D7%99%D7%93%D7%94-%D7%9C%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%95%D7%9E%D7%95%D7%92%D7%91%D7%9C%D7%95%D7%99%D7%95%D7%AA",
+   "for": [
+    "negishut_services"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%AA-%D7%94%D7%99%D7%97%D7%99%D7%93%D7%94-%D7%9C%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%95%D7%9E%D7%95%D7%92%D7%91%D7%9C%D7%95%D7%99%D7%95%D7%AA",
+   "type": "text/html",
+   "len": 80701,
+   "title": "אילו מענים מציעה היחידה? | דיקנט הסטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/%D7%A7%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%95%D7%A0%D7%99%D7%9D-%D7%9C%D7%94%D7%A2%D7%A0%D7%A7%D7%AA-%D7%9E%D7%9C%D7%92%D7%95%D7%AA",
+   "for": [
+    "deans_aid"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/%D7%A7%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%95%D7%A0%D7%99%D7%9D-%D7%9C%D7%94%D7%A2%D7%A0%D7%A7%D7%AA-%D7%9E%D7%9C%D7%92%D7%95%D7%AA",
+   "type": "text/html",
+   "len": 79215,
+   "title": "תנאים לקבלת מלגה | דיקנט הסטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/%D7%A8%D7%A9%D7%99%D7%9E%D7%AA-%D7%A8%D7%9B%D7%96%D7%99-%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D",
+   "for": [
+    "c254",
+    "c255",
+    "c256",
+    "c257"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/%D7%A8%D7%A9%D7%99%D7%9E%D7%AA-%D7%A8%D7%9B%D7%96%D7%99-%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 106465,
+   "title": "רשימת רכזי/ות המילואים | דיקנט הסטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/%D7%A9%D7%90%D7%98%D7%9C%D7%99%D7%9D",
+   "for": [
+    "shuttles",
+    "contacts"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/%D7%A9%D7%90%D7%98%D7%9C%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 79281,
+   "title": "שאטלים | דיקנט הסטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/%D7%A9%D7%99%D7%9C%D7%95%D7%91-%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%9D-%D7%A2%D7%9C-%D7%94%D7%A8%D7%A6%D7%A3-%D7%94%D7%90%D7%95%D7%98%D7%99%D7%A1%D7%98%D7%99-0",
+   "for": [
+    "c436"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/%D7%A9%D7%99%D7%9C%D7%95%D7%91-%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%9D-%D7%A2%D7%9C-%D7%94%D7%A8%D7%A6%D7%A3-%D7%94%D7%90%D7%95%D7%98%D7%99%D7%A1%D7%98%D7%99-0",
+   "type": "text/html",
+   "len": 77840,
+   "title": "התוכנית לליווי סטודנטים על הספקטרום האוטיסטי | דיקנט הסטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/%D7%AA%D7%90%D7%99-%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%9D",
+   "for": [
+    "c328",
+    "c329",
+    "c330",
+    "c331"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/%D7%AA%D7%90%D7%99-%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 117899,
+   "title": "תאי סטודנטים | דיקנט הסטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/%D7%AA%D7%95%D7%9B%D7%9F",
+   "for": [
+    "c437"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/%D7%AA%D7%95%D7%9B%D7%9F",
+   "type": "text/html",
+   "len": 64637,
+   "title": "טיפול CBT מותאם לקשיי קשב | דיקנט הסטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/LDD",
+   "for": [
+    "deans_ld",
+    "contacts"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/LDD",
+   "type": "text/html",
+   "len": 80761,
+   "title": "לקויות למידה וקשיי קשב | דיקנט הסטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/negishut",
+   "for": [
+    "contacts"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/negishut",
+   "type": "text/html",
+   "len": 77438,
+   "title": "נגישות ומוגבלויות | דיקנט הסטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studean.huji.ac.il/sites/default/files/deansoffice/files/takanon_stud_cells.pdf",
+   "for": [
+    "c306",
+    "c307",
+    "c308",
+    "c309"
+   ],
+   "status": 200,
+   "end": "https://studean.huji.ac.il/sites/default/files/deansoffice/files/takanon_stud_cells.pdf",
+   "type": "application/pdf",
+   "len": 171132,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/",
+   "for": [
+    "admin"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/",
+   "type": "text/html",
+   "len": 59031,
+   "title": "האגף למנהל סטודנטים",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/%D7%A0%D7%A1%D7%A4%D7%97-%D7%99-%D7%94%D7%9B%D7%A9%D7%A8%D7%95%D7%AA-%D7%A7%D7%9C%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%95%D7%9E%D7%A2%D7%A9%D7%99%D7%95%D7%AA-0",
+   "for": [
+    "c167",
+    "c168",
+    "c169",
+    "c170"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/%D7%A0%D7%A1%D7%A4%D7%97-%D7%99-%D7%94%D7%9B%D7%A9%D7%A8%D7%95%D7%AA-%D7%A7%D7%9C%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%95%D7%9E%D7%A2%D7%A9%D7%99%D7%95%D7%AA-0",
+   "type": "text/html",
+   "len": 67592,
+   "title": "נספח י&#039;: הכשרות קליניות ומעשיות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/%D7%A0%D7%A1%D7%A4%D7%97-%D7%9B-%D7%94%D7%AA%D7%90%D7%9E%D7%95%D7%AA-%D7%91%D7%A9%D7%9C-%D7%A7%D7%A9%D7%99%D7%99%D7%9D-%D7%91%D7%A9%D7%A4%D7%94-%D7%94%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA",
+   "for": [
+    "c177"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/%D7%A0%D7%A1%D7%A4%D7%97-%D7%9B-%D7%94%D7%AA%D7%90%D7%9E%D7%95%D7%AA-%D7%91%D7%A9%D7%9C-%D7%A7%D7%A9%D7%99%D7%99%D7%9D-%D7%91%D7%A9%D7%A4%D7%94-%D7%94%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA",
+   "type": "text/html",
+   "len": 57809,
+   "title": "נספח כ - התאמות בשל קשיים בשפה האנגלית | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/007a",
+   "for": [
+    "c151",
+    "c152",
+    "c153",
+    "c154"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/007a",
+   "type": "text/html",
+   "len": 61227,
+   "title": "נספח ז&#039; - לימודי אנגלית | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/1-1",
+   "for": [
+    "c0"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/1-1",
+   "type": "text/html",
+   "len": 55205,
+   "title": "1.1 הגדרה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/1-10",
+   "for": [
+    "c9"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/1-10",
+   "type": "text/html",
+   "len": 56769,
+   "title": "1.10 שיוך פקולטאי ומעבר מפקולטה לפקולטה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/1-12",
+   "for": [
+    "c11"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/1-12",
+   "type": "text/html",
+   "len": 59655,
+   "title": "1.12 תלמיד הזכאי להתאמות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/1-13",
+   "for": [
+    "c12"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/1-13",
+   "type": "text/html",
+   "len": 54902,
+   "title": "1.13 תלמיד במעמד של סטאז’ר | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/1-3",
+   "for": [
+    "c2"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/1-3",
+   "type": "text/html",
+   "len": 55205,
+   "title": "1.3 תעודת סטודנט | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/1.11",
+   "for": [
+    "c10"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/1.11",
+   "type": "text/html",
+   "len": 55468,
+   "title": "1.11 תלמיד המשתתף בתכנית לחילופי סטודנטים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/1.2",
+   "for": [
+    "c1"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/1.2",
+   "type": "text/html",
+   "len": 54723,
+   "title": "1.2 תחולה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/1.4",
+   "for": [
+    "c3"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/1.4",
+   "type": "text/html",
+   "len": 55746,
+   "title": "1.4 שכר-לימוד | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/1.5",
+   "for": [
+    "c4"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/1.5",
+   "type": "text/html",
+   "len": 55244,
+   "title": "1.5 תלמיד מן המניין | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/1.6",
+   "for": [
+    "c5"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/1.6",
+   "type": "text/html",
+   "len": 55596,
+   "title": "1.6 משלים למחקר | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/1.7",
+   "for": [
+    "c6"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/1.7",
+   "type": "text/html",
+   "len": 56757,
+   "title": "1.7 תלמיד ללימודי הכנה ל&quot;מוסמך&quot; | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/1.8",
+   "for": [
+    "c7"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/1.8",
+   "type": "text/html",
+   "len": 56465,
+   "title": "1.8 תלמיד מיוחד שלא לקראת תואר | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/1.9",
+   "for": [
+    "c8"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/1.9",
+   "type": "text/html",
+   "len": 55247,
+   "title": "1.9 תלמיד על תנאי לתואר &quot;בוגר&quot; | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/10.1",
+   "for": [
+    "c70"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/10.1",
+   "type": "text/html",
+   "len": 57005,
+   "title": "10.1 זכאות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/10.2",
+   "for": [
+    "c71"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/10.2",
+   "type": "text/html",
+   "len": 54882,
+   "title": "10.2 פטור מחובות שוטפים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/10.3",
+   "for": [
+    "c72"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/10.3",
+   "type": "text/html",
+   "len": 54938,
+   "title": "10.3 ציון הקורס במקרה של חזרה על קורס | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/10.4",
+   "for": [
+    "c73"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/10.4",
+   "type": "text/html",
+   "len": 55451,
+   "title": "10.4 הגבלת זכות החזרה על קורסים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/11.1",
+   "for": [
+    "c74"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/11.1",
+   "type": "text/html",
+   "len": 56539,
+   "title": "11.1 קורסי החובה והציונים הנדרשים בקורסים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/11.2",
+   "for": [
+    "c75"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/11.2",
+   "type": "text/html",
+   "len": 55509,
+   "title": "11.2 מעבר ממסלול לימודים דו-חוגי למסלול חד-חוגי | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/11.3",
+   "for": [
+    "c76"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/11.3",
+   "type": "text/html",
+   "len": 54984,
+   "title": "11.3 תלמיד שלא עמד בתנאי המעבר | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/11.4",
+   "for": [
+    "c77"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/11.4",
+   "type": "text/html",
+   "len": 55480,
+   "title": "11.4 תלמיד שלא השלים את חובותיו | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/12.1",
+   "for": [
+    "c78"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/12.1",
+   "type": "text/html",
+   "len": 55854,
+   "title": "12.1 משך הלימודים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/12.2",
+   "for": [
+    "c79"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/12.2",
+   "type": "text/html",
+   "len": 55607,
+   "title": "12.2 ביטול לימודים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/12.3",
+   "for": [
+    "c80"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/12.3",
+   "type": "text/html",
+   "len": 55769,
+   "title": "12.3 חידוש לימודים לתלמידים חדשים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/12.4",
+   "for": [
+    "c81"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/12.4",
+   "type": "text/html",
+   "len": 56737,
+   "title": "12.4 חידוש לימודים לתלמידים ותיקים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/13.1",
+   "for": [
+    "c82"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/13.1",
+   "type": "text/html",
+   "len": 54370,
+   "title": "13.1 הכרה בלימודים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/13.2",
+   "for": [
+    "c83"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/13.2",
+   "type": "text/html",
+   "len": 54803,
+   "title": "13.2 קורסים מתחום אחר באוניברסיטה העברית | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/13.3",
+   "for": [
+    "c84"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/13.3",
+   "type": "text/html",
+   "len": 54800,
+   "title": "13.3 קורסים ממוסדות אחרים להשכלה גבוהה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/13.4",
+   "for": [
+    "c85"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/13.4",
+   "type": "text/html",
+   "len": 58941,
+   "title": "13.4 זיכויים אקדמיים לתואר בוגר | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/13.5",
+   "for": [
+    "c86"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/13.5",
+   "type": "text/html",
+   "len": 58070,
+   "title": "13.5 הכרה בלימודים קודמים לתואר מוסמך | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/14.1",
+   "for": [
+    "c87"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/14.1",
+   "type": "text/html",
+   "len": 56612,
+   "title": "14.1 תנאי זכאות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/14.2",
+   "for": [
+    "c88"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/14.2",
+   "type": "text/html",
+   "len": 57883,
+   "title": "14.2 חישוב ציון הגמר לתואר | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/14.3",
+   "for": [
+    "c89"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/14.3",
+   "type": "text/html",
+   "len": 55839,
+   "title": "14.3 מועד זכאות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/14.4",
+   "for": [
+    "c90"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/14.4",
+   "type": "text/html",
+   "len": 56848,
+   "title": "14.4 סופיות ציוני גמר ותעודות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/14.5",
+   "for": [
+    "c91"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/14.5",
+   "type": "text/html",
+   "len": 58977,
+   "title": "14.5 הגדרה מילולית של ציון גמר לתואר בוגר ומוסמך | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/14.6",
+   "for": [
+    "c92"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/14.6",
+   "type": "text/html",
+   "len": 55932,
+   "title": "14.6 דיפלומות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/15.1",
+   "for": [
+    "c93"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/15.1",
+   "type": "text/html",
+   "len": 57951,
+   "title": "15.1 תדפיס ציונים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/15.2",
+   "for": [
+    "c94"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/15.2",
+   "type": "text/html",
+   "len": 54703,
+   "title": "15.2 אישור לימודים כללי | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/15.3",
+   "for": [
+    "c95"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/15.3",
+   "type": "text/html",
+   "len": 54614,
+   "title": "15.3 תעודת גמר ואישור זכאות לתואר | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/15.4",
+   "for": [
+    "c96"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/15.4",
+   "type": "text/html",
+   "len": 55454,
+   "title": "15.4 תשלום עבור אישורים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/16-3",
+   "for": [
+    "c99"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/16-3",
+   "type": "text/html",
+   "len": 58384,
+   "title": "16.3 תלמידים מצטיינים לתואר מוסמך | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/16.1",
+   "for": [
+    "c97"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/16.1",
+   "type": "text/html",
+   "len": 57387,
+   "title": "16.1 נהלים כלליים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/16.2",
+   "for": [
+    "c98"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/16.2",
+   "type": "text/html",
+   "len": 61824,
+   "title": "16.2 תלמידים מצטיינים לתואר בוגר | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/17",
+   "for": [
+    "c100"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/17",
+   "type": "text/html",
+   "len": 55362,
+   "title": "17. העברת מידע על תלמידים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/17.1",
+   "for": [
+    "c101"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/17.1",
+   "type": "text/html",
+   "len": 54960,
+   "title": "17.1 כללי | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/17.2",
+   "for": [
+    "c102"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/17.2",
+   "type": "text/html",
+   "len": 57618,
+   "title": "17.2 העברת מידע פרטני על התלמיד | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/17.3",
+   "for": [
+    "c103"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/17.3",
+   "type": "text/html",
+   "len": 56693,
+   "title": "17.3 העברת מידע סטטיסטי של קבוצות תלמידים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/17.4",
+   "for": [
+    "c104"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/17.4",
+   "type": "text/html",
+   "len": 54758,
+   "title": "17.4 אחריות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/17.5",
+   "for": [
+    "c105"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/17.5",
+   "type": "text/html",
+   "len": 54019,
+   "title": "17.5 תשלום | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/18.1",
+   "for": [
+    "c106"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/18.1",
+   "type": "text/html",
+   "len": 55520,
+   "title": "18.1 זכויות יוצרים של תלמידים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/18.2",
+   "for": [
+    "c107"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/18.2",
+   "type": "text/html",
+   "len": 55659,
+   "title": "18.2 זכויות יוצרים ביחס לחומרי לימוד | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/19",
+   "for": [
+    "c108"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/19",
+   "type": "text/html",
+   "len": 56933,
+   "title": "19. נהלי ערעורים, פניות ותלונות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/19.1",
+   "for": [
+    "c109"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/19.1",
+   "type": "text/html",
+   "len": 58248,
+   "title": "19.1 עירעור על ציון בבחינה, מטלה או קורס | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/19.2",
+   "for": [
+    "c110"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/19.2",
+   "type": "text/html",
+   "len": 56644,
+   "title": "19.2 תלונה על חריגה מנהלי הוראה ולימודים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/19.3",
+   "for": [
+    "c111"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/19.3",
+   "type": "text/html",
+   "len": 55502,
+   "title": "19.3 ערעור על הפסקת לימודים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/19.4",
+   "for": [
+    "c112"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/19.4",
+   "type": "text/html",
+   "len": 54936,
+   "title": "19.4 תלונה על רקע אישי | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/19.5",
+   "for": [
+    "c113"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/19.5",
+   "type": "text/html",
+   "len": 56431,
+   "title": "19.5 פניה בעניין התאמות אישיות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/19.6",
+   "for": [
+    "c114"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/19.6",
+   "type": "text/html",
+   "len": 55618,
+   "title": "19.6 תלונות לנציב לקבילות סטודנטים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/19.7",
+   "for": [
+    "c115"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/19.7",
+   "type": "text/html",
+   "len": 55376,
+   "title": "19.7 תלונות בעניין הטרדה מינית | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/19.8",
+   "for": [
+    "c116"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/19.8",
+   "type": "text/html",
+   "len": 55902,
+   "title": "19.8 תלונות משמעת נגד חברי סגל אקדמי/מנהלי/סטודנטים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/19.9",
+   "for": [
+    "c117"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/19.9",
+   "type": "text/html",
+   "len": 55492,
+   "title": "19.9 תלונות למבקר האוניברסיטה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/2.1",
+   "for": [
+    "c13"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/2.1",
+   "type": "text/html",
+   "len": 55953,
+   "title": "2.1. תואר &quot;בוגר אוניברסיטה&quot; (תואר ראשון) | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/2.2",
+   "for": [
+    "c14"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/2.2",
+   "type": "text/html",
+   "len": 56416,
+   "title": "2.2. תואר &quot;מוסמך אוניברסיטה&quot; (תואר שני) | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/2.3",
+   "for": [
+    "c15"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/2.3",
+   "type": "text/html",
+   "len": 55975,
+   "title": "2.3. תואר &quot;דוקטור לפילוסופיה&quot; (Ph.D.) ו&quot;דוקטור למשפטים&quot; (LL.D.) | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/2.4",
+   "for": [
+    "c16"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/2.4",
+   "type": "text/html",
+   "len": 55501,
+   "title": "2.4. &quot;דוקטור לרפואה&quot; (M.D.) ו&quot;דוקטור לרפואת שיניים&quot; (D.M.D) | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/2.5",
+   "for": [
+    "c17"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/2.5",
+   "type": "text/html",
+   "len": 55449,
+   "title": "2.5. &quot;דוקטור לרפואה וטרינרית&quot; (D.V.M.) | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/2.6",
+   "for": [
+    "c18"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/2.6",
+   "type": "text/html",
+   "len": 55438,
+   "title": "2.6 &quot;דוקטור לרוקחות קלינית&quot; (Pharm.D) | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/2.7",
+   "for": [
+    "c19"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/2.7",
+   "type": "text/html",
+   "len": 55511,
+   "title": "2.7 לימודי &quot;תעודה&quot; (Diploma) | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/20.1",
+   "for": [
+    "c118"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/20.1",
+   "type": "text/html",
+   "len": 60977,
+   "title": "20.1 בחינות, עבודות וציונים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/20.2",
+   "for": [
+    "c119"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/20.2",
+   "type": "text/html",
+   "len": 55621,
+   "title": "20.2 נוכחות מורים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/20.3",
+   "for": [
+    "c120"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/20.3",
+   "type": "text/html",
+   "len": 54644,
+   "title": "20.3 סיוע לתלמידים המשרתים במילואים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/3.1",
+   "for": [
+    "c20"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/3.1",
+   "type": "text/html",
+   "len": 56422,
+   "title": "3.1 מסלול הלימודים לתואר בוגר | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/3.2",
+   "for": [
+    "c21"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/3.2",
+   "type": "text/html",
+   "len": 55688,
+   "title": "3.2 מסלול הלימודים לתואר מוסמך | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/3.4",
+   "for": [
+    "c23"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/3.4",
+   "type": "text/html",
+   "len": 56213,
+   "title": "3.4 גופי ידע | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/33%C2%A0%C2%A0%D7%9E%D7%A1%D7%9C%D7%95%D7%9C-%D7%99%D7%A9%D7%99%D7%A8-%D7%9C%D7%AA%D7%95%D7%90%D7%A8-%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8",
+   "for": [
+    "c22"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/33%C2%A0%C2%A0%D7%9E%D7%A1%D7%9C%D7%95%D7%9C-%D7%99%D7%A9%D7%99%D7%A8-%D7%9C%D7%AA%D7%95%D7%90%D7%A8-%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8",
+   "type": "text/html",
+   "len": 56103,
+   "title": "3.3 מסלול ישיר לתואר דוקטור | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/4.1",
+   "for": [
+    "c24"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/4.1",
+   "type": "text/html",
+   "len": 57578,
+   "title": "4.1 תוכנית הלימודים (טופס לימודים) | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/4.2",
+   "for": [
+    "c25"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/4.2",
+   "type": "text/html",
+   "len": 55536,
+   "title": "4.2 שינויים בתוכנית הלימודים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/4.3",
+   "for": [
+    "c26"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/4.3",
+   "type": "text/html",
+   "len": 57192,
+   "title": "4.3 לוח זמנים להגשת תוכנית לימודים וטופס שינויים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/4.5",
+   "for": [
+    "c27"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/4.5",
+   "type": "text/html",
+   "len": 56798,
+   "title": "4.5 איחור בהגשת תכניות לימודים ובהגשת שינויים לתכניות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/4.6",
+   "for": [
+    "c28"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/4.6",
+   "type": "text/html",
+   "len": 57480,
+   "title": "4.6. קליטה ממוחשבת של תכניות לימודים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/5-5",
+   "for": [
+    "c33"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/5-5",
+   "type": "text/html",
+   "len": 56057,
+   "title": "5.5 קבלת נ&quot;ז בגין מעורבות חברתית | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/5.1",
+   "for": [
+    "c29"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/5.1",
+   "type": "text/html",
+   "len": 57953,
+   "title": "5.1 לימודי עברית | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/5.2",
+   "for": [
+    "c30"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/5.2",
+   "type": "text/html",
+   "len": 58721,
+   "title": "5.2 לימודי אנגלית | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/5.3",
+   "for": [
+    "c31"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/5.3",
+   "type": "text/html",
+   "len": 57126,
+   "title": "5.3 אבני פינה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/5.4",
+   "for": [
+    "c32"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/5.4",
+   "type": "text/html",
+   "len": 57348,
+   "title": "5.4 חובת לימוד קורסים בשפה האנגלית בתואר בוגר | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/55-%D7%A7%D7%91%D7%9C%D7%AA-%D7%A0%D7%96-%D7%91%D7%92%D7%99%D7%9F-%D7%9E%D7%A2%D7%95%D7%A8%D7%91%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%AA-0",
+   "for": [
+    "c34"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/55-%D7%A7%D7%91%D7%9C%D7%AA-%D7%A0%D7%96-%D7%91%D7%92%D7%99%D7%9F-%D7%9E%D7%A2%D7%95%D7%A8%D7%91%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%AA-0",
+   "type": "text/html",
+   "len": 56550,
+   "title": "5.6 הדרכה בספרייה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/57-%D7%9C%D7%95%D7%9E%D7%93%D7%94",
+   "for": [
+    "c35"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/57-%D7%9C%D7%95%D7%9E%D7%93%D7%94",
+   "type": "text/html",
+   "len": 55966,
+   "title": "5.7 לומדה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/6.1",
+   "for": [
+    "c36"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/6.1",
+   "type": "text/html",
+   "len": 58661,
+   "title": "6.1 קורסים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/6.11",
+   "for": [
+    "c45"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/6.11",
+   "type": "text/html",
+   "len": 57299,
+   "title": "6.11 קורסי קיץ | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/6.2",
+   "for": [
+    "c37"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/6.2",
+   "type": "text/html",
+   "len": 60468,
+   "title": "6.2 חובת הנוכחות בקורסים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/6.3",
+   "for": [
+    "c38"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/6.3",
+   "type": "text/html",
+   "len": 56480,
+   "title": "6.3 מכסת הקורסים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/6.4",
+   "for": [
+    "c39"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/6.4",
+   "type": "text/html",
+   "len": 57844,
+   "title": "6.4 קורסים עודפים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/6.6",
+   "for": [
+    "c40"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/6.6",
+   "type": "text/html",
+   "len": 55579,
+   "title": "6.6 קורסים מוגבלי משתתפים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/6.7",
+   "for": [
+    "c41"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/6.7",
+   "type": "text/html",
+   "len": 56840,
+   "title": "6.7 קורסים חופפים וקורסים חליפים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/6.8",
+   "for": [
+    "c42"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/6.8",
+   "type": "text/html",
+   "len": 55622,
+   "title": "6.8 משקל קורס | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/6.9",
+   "for": [
+    "c43"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/6.9",
+   "type": "text/html",
+   "len": 57194,
+   "title": "6.9 סוגי פעילויות ההוראה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/610",
+   "for": [
+    "c44"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/610",
+   "type": "text/html",
+   "len": 58700,
+   "title": "6.10 נקודות זכות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/7.1",
+   "for": [
+    "c46"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/7.1",
+   "type": "text/html",
+   "len": 57158,
+   "title": "7.1 תנאים להשתתפות בבחינה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/7.10",
+   "for": [
+    "c56"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/7.10",
+   "type": "text/html",
+   "len": 59019,
+   "title": "7.11 ערעורים על ציוני בחינות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/7.11",
+   "for": [
+    "c57"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/7.11",
+   "type": "text/html",
+   "len": 58526,
+   "title": "7.12 שמירת בחינות והחזרתן | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/7.12",
+   "for": [
+    "c58"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/7.12",
+   "type": "text/html",
+   "len": 59405,
+   "title": "7.13 בחינות בעל פה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/7.13",
+   "for": [
+    "c59"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/7.13",
+   "type": "text/html",
+   "len": 57722,
+   "title": "7.14 בחינות בית | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/7.14",
+   "for": [
+    "c60"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/7.14",
+   "type": "text/html",
+   "len": 59586,
+   "title": "7.15 בחינות ביניים/בחנים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/7.2",
+   "for": [
+    "c47"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/7.2",
+   "type": "text/html",
+   "len": 62833,
+   "title": "7.2 מועדי הבחינות, קביעת לוח הבחינות ופרסומו | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/7.3",
+   "for": [
+    "c48"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/7.3",
+   "type": "text/html",
+   "len": 58164,
+   "title": "7.3 שאלוני הבחינות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/7.4",
+   "for": [
+    "c49"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/7.4",
+   "type": "text/html",
+   "len": 63623,
+   "title": "7.4 מועד בחינה מיוחד | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/7.5",
+   "for": [
+    "c50"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/7.5",
+   "type": "text/html",
+   "len": 63188,
+   "title": "7.5 ניהול הבחינה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/7.6",
+   "for": [
+    "c51"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/7.6",
+   "type": "text/html",
+   "len": 59040,
+   "title": "7.6 התאמות מיוחדות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/7.7",
+   "for": [
+    "c53"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/7.7",
+   "type": "text/html",
+   "len": 61245,
+   "title": "7.8 בדיקת הבחינות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/7.8",
+   "for": [
+    "c54"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/7.8",
+   "type": "text/html",
+   "len": 57565,
+   "title": "7.9 פרסום ציונים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/7.9",
+   "for": [
+    "c55"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/7.9",
+   "type": "text/html",
+   "len": 57411,
+   "title": "7.10 סולם הציונים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/77%C2%A0%D7%91%D7%97%D7%99%D7%A0%D7%95%D7%AA-%D7%9E%D7%9E%D7%95%D7%97%D7%A9%D7%91%D7%95%D7%AA-0",
+   "for": [
+    "c52"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/77%C2%A0%D7%91%D7%97%D7%99%D7%A0%D7%95%D7%AA-%D7%9E%D7%9E%D7%95%D7%97%D7%A9%D7%91%D7%95%D7%AA-0",
+   "type": "text/html",
+   "len": 62486,
+   "title": "7.7 בחינות ממוחשבות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/8",
+   "for": [
+    "c61"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/8",
+   "type": "text/html",
+   "len": 56344,
+   "title": "8. מטלות בכתב | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/8.1",
+   "for": [
+    "c62"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/8.1",
+   "type": "text/html",
+   "len": 57683,
+   "title": "8.1 אופן ההגשה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/8.2",
+   "for": [
+    "c63"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/8.2",
+   "type": "text/html",
+   "len": 59418,
+   "title": "8.2 מועד ההגשה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/8.3",
+   "for": [
+    "c64"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/8.3",
+   "type": "text/html",
+   "len": 58759,
+   "title": "8.3 בדיקת מטלות בכתב ומועד החזרתן | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/8.4",
+   "for": [
+    "c65"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/8.4",
+   "type": "text/html",
+   "len": 55835,
+   "title": "8.4 שמירת עבודות והחזרתן | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/8.5",
+   "for": [
+    "c66"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/8.5",
+   "type": "text/html",
+   "len": 56685,
+   "title": "8.5 ערעור על ציון בעבודה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/8.6",
+   "for": [
+    "c67"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/8.6",
+   "type": "text/html",
+   "len": 57664,
+   "title": "8.6 אחריות התלמיד לעבודתו | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/9.1",
+   "for": [
+    "c68"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/9.1",
+   "type": "text/html",
+   "len": 56355,
+   "title": "9.1 ציונים הנכללים בממוצע | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/9.2",
+   "for": [
+    "c69"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/9.2",
+   "type": "text/html",
+   "len": 57373,
+   "title": "9.2 ציונים שאינם נכללים בממוצע | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/AcademicExemption",
+   "for": [
+    "c356"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/AcademicExemption",
+   "type": "text/html",
+   "len": 55795,
+   "title": "פטורים אקדמיים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/BAexchange",
+   "for": [
+    "c372"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/BAexchange",
+   "type": "text/html",
+   "len": 57962,
+   "title": "חילופי סטודנטים בתואר בוגר | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/CancellationProcedures",
+   "for": [
+    "c350"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/CancellationProcedures",
+   "type": "text/html",
+   "len": 60884,
+   "title": "נהלי ביטול לימודים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/DrDental",
+   "for": [
+    "c383"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/DrDental",
+   "type": "text/html",
+   "len": 54426,
+   "title": "ד&quot;ר לרפואה ורפואת שיניים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/FixedMA",
+   "for": [
+    "c368"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/FixedMA",
+   "type": "text/html",
+   "len": 59121,
+   "title": "תכניות במוסמך בהן שכר הלימוד קבוע | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/IDF",
+   "for": [
+    "c354"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/IDF",
+   "type": "text/html",
+   "len": 57508,
+   "title": "הקלות למשרתי מילואים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/MA/1",
+   "for": [
+    "c392",
+    "c393",
+    "c394"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/MA/1",
+   "type": "text/html",
+   "len": 58933,
+   "title": "חישוב שכר לימוד | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/MA/3",
+   "for": [
+    "c369"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/MA/3",
+   "type": "text/html",
+   "len": 57981,
+   "title": "חיוב תקורה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/MA/6",
+   "for": [
+    "c382"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/MA/6",
+   "type": "text/html",
+   "len": 58039,
+   "title": "בחינות ועבודות גמר | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/MAexchange",
+   "for": [
+    "c373"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/MAexchange",
+   "type": "text/html",
+   "len": 58198,
+   "title": "חילופי סטודנטים בתואר מוסמך | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/MAstandard",
+   "for": [
+    "c367"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/MAstandard",
+   "type": "text/html",
+   "len": 57559,
+   "title": "שנות תקן ואחוזי צבירה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/MAsummer",
+   "for": [
+    "c370"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/MAsummer",
+   "type": "text/html",
+   "len": 56250,
+   "title": "קורסי קיץ בתואר מוסמך | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/NursingScholarships",
+   "for": [
+    "c376"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/NursingScholarships",
+   "type": "text/html",
+   "len": 57848,
+   "title": "מלגות שכר לימוד לתלמידי סיעוד ממשרד הבריאות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/PHDPHARMA",
+   "for": [
+    "c384"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/PHDPHARMA",
+   "type": "text/html",
+   "len": 54072,
+   "title": "ד&quot;ר לרוקחות קלינית | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/PhdTuition",
+   "for": [
+    "c395"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/PhdTuition",
+   "type": "text/html",
+   "len": 55391,
+   "title": "חישוב שכר לימוד | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/TuitionRates",
+   "for": [
+    "c353"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/TuitionRates",
+   "type": "text/html",
+   "len": 57235,
+   "title": "תעריפי שכר לימוד | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/TwoDegrees",
+   "for": [
+    "c365"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/TwoDegrees",
+   "type": "text/html",
+   "len": 57078,
+   "title": "לימודים לשני תארים במקביל | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/aguda",
+   "for": [
+    "c377",
+    "c378",
+    "c379"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/aguda",
+   "type": "text/html",
+   "len": 68196,
+   "title": "תשלומים נלווים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/app01",
+   "for": [
+    "c121",
+    "c122",
+    "c123",
+    "c124"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/app01",
+   "type": "text/html",
+   "len": 74073,
+   "title": "נספח א&#039; - השתתפות בתכניות לחילופי סטודנטים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/app02",
+   "for": [
+    "c128"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/app02",
+   "type": "text/html",
+   "len": 59188,
+   "title": "נספח ב&#039; - התאמות בשל קשיים בשפה העברית | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/app03",
+   "for": [
+    "c129"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/app03",
+   "type": "text/html",
+   "len": 60798,
+   "title": "נספח ג&#039; - התאמות בשל לקויות למידה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/app04",
+   "for": [
+    "c130"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/app04",
+   "type": "text/html",
+   "len": 77710,
+   "title": "נספח ד&#039; - התאמות בנסיבות הורות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/app05",
+   "for": [
+    "c131",
+    "c132",
+    "c133",
+    "c134"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/app05",
+   "type": "text/html",
+   "len": 86732,
+   "title": "נספח ה&#039; - התאמות למשרתים במילואים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/app06",
+   "for": [
+    "c150"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/app06",
+   "type": "text/html",
+   "len": 57955,
+   "title": "נספח ו&#039; - לימודי עברית | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/app07",
+   "for": [
+    "c162"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/app07",
+   "type": "text/html",
+   "len": 61038,
+   "title": "נספח ח&#039; - התאמות בגין ליקויי ראייה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/app09",
+   "for": [
+    "c163",
+    "c164",
+    "c165",
+    "c166"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/app09",
+   "type": "text/html",
+   "len": 59321,
+   "title": "נספח ט&#039; - קבלת נ&quot;ז בגין מעורבות חברתית | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/appeal",
+   "for": [
+    "c355"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/appeal",
+   "type": "text/html",
+   "len": 55653,
+   "title": "ועדת ערעורים לענייני שכר לימוד | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/card",
+   "for": [
+    "c357",
+    "c358"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/card",
+   "type": "text/html",
+   "len": 60515,
+   "title": "כרטיס סטודנט | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/contactheb",
+   "for": [
+    "contacts"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/contactheb",
+   "type": "text/html",
+   "len": 56895,
+   "title": "מוקד המידע והשירות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/exempt/1",
+   "for": [
+    "c399",
+    "c400",
+    "c401"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/exempt/1",
+   "type": "text/html",
+   "len": 58651,
+   "title": "החזרי שכר לימוד בגין תשלומי יתר | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/exempt/3",
+   "for": [
+    "c397"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/exempt/3",
+   "type": "text/html",
+   "len": 59475,
+   "title": "מימון שכר לימוד ממוסדות אחרים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/exempt/4",
+   "for": [
+    "c374"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/exempt/4",
+   "type": "text/html",
+   "len": 58595,
+   "title": "מימון שכ&quot;ל לתלמידי מוסמך מחקרי בפקולטות ניסוייות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/exempt/5",
+   "for": [
+    "c375"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/exempt/5",
+   "type": "text/html",
+   "len": 56478,
+   "title": "מימון שכר לימוד בגין הצטיינות בלימודים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/key",
+   "for": [
+    "c359",
+    "c360",
+    "c361",
+    "c362"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/key",
+   "type": "text/html",
+   "len": 59768,
+   "title": "הסבר ומפתח סמלים לתדפיס לימודים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/loan",
+   "for": [
+    "c391"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/loan",
+   "type": "text/html",
+   "len": 59870,
+   "title": "הלוואות ומלגות סיוע | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/odefMA",
+   "for": [
+    "c371"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/odefMA",
+   "type": "text/html",
+   "len": 55747,
+   "title": "קורסים עודפים במסגרת תואר מוסמך | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/olympic",
+   "for": [
+    "c398"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/olympic",
+   "type": "text/html",
+   "len": 60815,
+   "title": "מימון שכ&quot;ל למשתתפי אולימפיאדות מדעים וחידון התנ&quot;ך | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/options",
+   "for": [
+    "c402"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/options",
+   "type": "text/html",
+   "len": 55530,
+   "title": "דרכי תשלום שכר לימוד | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/payment1",
+   "for": [
+    "c403"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/payment1",
+   "type": "text/html",
+   "len": 57111,
+   "title": "תשלום מקדמה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/sites/default/files/minhalt/files/nahal2020-2021.pdf",
+   "for": [
+    "nahal65_old"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/sites/default/files/minhalt/files/nahal2020-2021.pdf",
+   "type": "application/pdf",
+   "len": 1579454,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/special/10",
+   "for": [
+    "c364"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/special/10",
+   "type": "text/html",
+   "len": 56839,
+   "title": "לימודים במהלך שירות צבאי / עתודאים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/special/12",
+   "for": [
+    "c366"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/special/12",
+   "type": "text/html",
+   "len": 56419,
+   "title": "תלמיד במעמד מיוחד / לא לתואר | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/special/2",
+   "for": [
+    "c363"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/special/2",
+   "type": "text/html",
+   "len": 56723,
+   "title": "לימודים בין מוסדיים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/study",
+   "for": [
+    "nahal"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/study",
+   "type": "text/html",
+   "len": 92407,
+   "title": "נהלי הוראה ולימודים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/summary",
+   "for": [
+    "c386",
+    "c387",
+    "c720",
+    "c388"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/summary",
+   "type": "text/html",
+   "len": 69534,
+   "title": "הסבר מקוצר על שכר לימוד | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/tuition",
+   "for": [
+    "c352"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/tuition",
+   "type": "text/html",
+   "len": 76653,
+   "title": "המחלקה למערכות לימודים ותשלומי סטודנטים | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/tuitionapproval",
+   "for": [
+    "c404",
+    "c405"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/tuitionapproval",
+   "type": "text/html",
+   "len": 56327,
+   "title": "אישורי שכר לימוד וקבלות | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/uniexempt",
+   "for": [
+    "c396"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/uniexempt",
+   "type": "text/html",
+   "len": 59479,
+   "title": "מימון שכר לימוד לעובדי האוניברסיטה העברית | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/withdrawal/4",
+   "for": [
+    "c381"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/withdrawal/4",
+   "type": "text/html",
+   "len": 57396,
+   "title": "ביטול לימודים לתלמידי מכינה רגילה | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://studentsadmin.huji.ac.il/withdrawal/research",
+   "for": [
+    "c380"
+   ],
+   "status": 200,
+   "end": "https://studentsadmin.huji.ac.il/withdrawal/research",
+   "type": "text/html",
+   "len": 57951,
+   "title": "ביטול לימודים לתלמידי מחקר | האגף למנהל סטודנטים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/agri-study/inter-institutional-courses",
+   "for": [
+    "agri384"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/inter-institutional-courses",
+   "type": "text/html",
+   "len": 80506,
+   "title": "קורסים בינאוניברסיטאיים | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": true
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/agri-study/learning-disabilities",
+   "for": [
+    "agri385"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/learning-disabilities",
+   "type": "text/html",
+   "len": 85729,
+   "title": "היחידה לאבחון ותמיכה בסטודנטים לקויי למידה | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": true
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/agri-study/veterinary-studies",
+   "for": [
+    "agri381"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/veterinary-studies",
+   "type": "text/html",
+   "len": 77337,
+   "title": "לימודי וטרינריה | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": true
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/bachelor-info/registration-regulations-and-acceptance-conditions",
+   "for": [
+    "agr43"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/bachelor-info/registration-regulations-and-acceptance-conditions",
+   "type": "text/html",
+   "len": 76598,
+   "title": "סדרי ההרשמה ותנאי הקבלה | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/contact-study-programs-secretariats",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/contact-study-programs-secretariats",
+   "type": "text/html",
+   "len": 77966,
+   "title": "מזכירויות החוגים | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/master-info/registration-regulations",
+   "for": [
+    "agri1097"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/master-info/registration-regulations",
+   "type": "text/html",
+   "len": 75757,
+   "title": "סדרי ההרשמה | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/mazkirut",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/mazkirut",
+   "type": "text/html",
+   "len": 75646,
+   "title": "המזכירות לענייני הוראה ותלמידים | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/miluim-harvot-barzel/exemptions",
+   "for": [
+    "agr46",
+    "agr47",
+    "agr48",
+    "agr49"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/miluim-harvot-barzel/exemptions",
+   "type": "text/html",
+   "len": 84905,
+   "title": "התאמות | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/miluim-harvot-barzel/select-year",
+   "for": [
+    "agri366"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/miluim-harvot-barzel/select-year",
+   "type": "text/html",
+   "len": 74142,
+   "title": "מילואים - מתווים ויועצים | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/miluim-harvot-barzel/studies",
+   "for": [
+    "agri1092"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/miluim-harvot-barzel/studies",
+   "type": "text/html",
+   "len": 80855,
+   "title": "לימודים | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/miluim-harvot-barzel/studies/minimal",
+   "for": [
+    "agr55",
+    "agr57"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/miluim-harvot-barzel/studies/minimal",
+   "type": "text/html",
+   "len": 80079,
+   "title": "תוכנית לימודים מינימלית לשנה א&#039;-סמסטר א&#039; | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/1.4-tuition-fees",
+   "for": [
+    "agri763",
+    "agr21"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/1.4-tuition-fees",
+   "type": "text/html",
+   "len": 77792,
+   "title": "1.4 שכר לימוד | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/12.5-studies-renewal",
+   "for": [
+    "agr33"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/12.5-studies-renewal",
+   "type": "text/html",
+   "len": 79885,
+   "title": "12.5 חידוש לימודים - מעבר לחוג אחר בפקולטה | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/13.4-studies-recognition-bachelor",
+   "for": [
+    "agr34"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/13.4-studies-recognition-bachelor",
+   "type": "text/html",
+   "len": 77108,
+   "title": "13.4 זיכויים אקדמיים לתואר &quot;בוגר&quot; | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/13.6-studies-recognition-demands",
+   "for": [
+    "agr35"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/13.6-studies-recognition-demands",
+   "type": "text/html",
+   "len": 79034,
+   "title": "13.6 תנאים לקבלת זיכויים אקדמיים | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/14.1-entitlement-demands",
+   "for": [
+    "agr36"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/14.1-entitlement-demands",
+   "type": "text/html",
+   "len": 77935,
+   "title": "14.1 תנאי זכאות | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/14.2-final-grade-calculation",
+   "for": [
+    "agr37"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/14.2-final-grade-calculation",
+   "type": "text/html",
+   "len": 78555,
+   "title": "14.2 חישוב ציון הגמר | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/14.7-graduation-ceremony",
+   "for": [
+    "agr38"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/14.7-graduation-ceremony",
+   "type": "text/html",
+   "len": 78720,
+   "title": "14.7 טקס חלוקת תעודות | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/20.3-reserve-duty",
+   "for": [
+    "agr39"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/20.3-reserve-duty",
+   "type": "text/html",
+   "len": 77088,
+   "title": "20.3 סיוע לתלמידים המשרתים במילואים | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/4.2-study-program",
+   "for": [
+    "agr22"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/4.2-study-program",
+   "type": "text/html",
+   "len": 79739,
+   "title": "4.2 תכנית הלימודים | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/4.7-faculty-change",
+   "for": [
+    "agr23"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/4.7-faculty-change",
+   "type": "text/html",
+   "len": 79180,
+   "title": "4.7 שיוך פקולטאי ומעבר מפקולטה לפקולטה | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/5.2-english-studies",
+   "for": [
+    "agr24"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/5.2-english-studies",
+   "type": "text/html",
+   "len": 77142,
+   "title": "5.2 לימודי אנגלית | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/5.3-library",
+   "for": [
+    "agr25"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/5.3-library",
+   "type": "text/html",
+   "len": 79379,
+   "title": "5.3 ספרייה | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/5.4-general-courses",
+   "for": [
+    "agr26",
+    "agr27"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/5.4-general-courses",
+   "type": "text/html",
+   "len": 86493,
+   "title": "5.4 קורסים על-חוגיים | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/6.12-courses-of-other-faculties",
+   "for": [
+    "agr30"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/6.12-courses-of-other-faculties",
+   "type": "text/html",
+   "len": 77733,
+   "title": "6.12 קורסים מפקולטאות אחרות | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/6.13-camps",
+   "for": [
+    "agr31"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/6.13-camps",
+   "type": "text/html",
+   "len": 77644,
+   "title": "6.13 מחנות וסיורים לימודיים | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/6.2-attendance",
+   "for": [
+    "agr28"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/6.2-attendance",
+   "type": "text/html",
+   "len": 77077,
+   "title": "6.2 חובת השתתפות בקורסים | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/6.5-stored-courses",
+   "for": [
+    "agr29"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/6.5-stored-courses",
+   "type": "text/html",
+   "len": 78994,
+   "title": "6.5 קורסים מאוחסנים | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/9.1-grades-counted-in-average",
+   "for": [
+    "agr32"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/9.1-grades-counted-in-average",
+   "type": "text/html",
+   "len": 79077,
+   "title": "9.1 ציונים הנכללים בממוצע | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://study.agri.huji.ac.il/support",
+   "for": [
+    "agri365"
+   ],
+   "status": 200,
+   "end": "https://study.agri.huji.ac.il/support",
+   "type": "text/html",
+   "len": 82026,
+   "title": "מערך תמיכה לסטודנט | סטודנטים - לימודים ונהלים",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://sw.huji.ac.il/%D7%94%D7%92%D7%A9%D7%AA-%D7%91%D7%A7%D7%A9%D7%95%D7%AA-%D7%9C%D7%9E%D7%95%D7%A2%D7%93%D7%99%D7%9D-%D7%9E%D7%99%D7%95%D7%97%D7%93%D7%99%D7%9D",
+   "for": [
+    "sw988"
+   ],
+   "status": 200,
+   "end": "https://sw.huji.ac.il/%D7%94%D7%92%D7%A9%D7%AA-%D7%91%D7%A7%D7%A9%D7%95%D7%AA-%D7%9C%D7%9E%D7%95%D7%A2%D7%93%D7%99%D7%9D-%D7%9E%D7%99%D7%95%D7%97%D7%93%D7%99%D7%9D",
+   "type": "text/html",
+   "len": 85078,
+   "title": "הגשת בקשות למועדים מיוחדים | ביה\"ס לעבודה סוציאלית ולרווחה חברתית ע\"ש פול ברוולד",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://sw.huji.ac.il/%D7%94%D7%9C%D7%99%D7%9A-%D7%91%D7%A8%D7%95%D7%A8-%D7%90%D7%AA%D7%99",
+   "for": [
+    "sw72"
+   ],
+   "status": 200,
+   "end": "https://sw.huji.ac.il/%D7%94%D7%9C%D7%99%D7%9A-%D7%91%D7%A8%D7%95%D7%A8-%D7%90%D7%AA%D7%99",
+   "type": "text/html",
+   "len": 82843,
+   "title": "הליך ברור אתי | ביה\"ס לעבודה סוציאלית ולרווחה חברתית ע\"ש פול ברוולד",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://sw.huji.ac.il/%D7%99%D7%A2%D7%95%D7%A5-%D7%90%D7%A7%D7%93%D7%9E%D7%99",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://sw.huji.ac.il/%D7%99%D7%A2%D7%95%D7%A5-%D7%90%D7%A7%D7%93%D7%9E%D7%99",
+   "type": "text/html",
+   "len": 80506,
+   "title": "יעוץ אקדמי | ביה\"ס לעבודה סוציאלית ולרווחה חברתית ע\"ש פול ברוולד",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://sw.huji.ac.il/%D7%A0%D7%95%D7%94%D7%9C-%D7%94%D7%92%D7%A9%D7%AA-%D7%A2%D7%A8%D7%A2%D7%95%D7%A8-%D7%A2%D7%9C-%D7%A6%D7%99%D7%95%D7%9F",
+   "for": [
+    "sw74"
+   ],
+   "status": 200,
+   "end": "https://sw.huji.ac.il/%D7%A0%D7%95%D7%94%D7%9C-%D7%94%D7%92%D7%A9%D7%AA-%D7%A2%D7%A8%D7%A2%D7%95%D7%A8-%D7%A2%D7%9C-%D7%A6%D7%99%D7%95%D7%9F",
+   "type": "text/html",
+   "len": 82261,
+   "title": "נוהל הגשת ערעור על ציון | ביה\"ס לעבודה סוציאלית ולרווחה חברתית ע\"ש פול ברוולד",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://sw.huji.ac.il/Milhemetharavot_main",
+   "for": [
+    "sw985"
+   ],
+   "status": 200,
+   "end": "https://sw.huji.ac.il/Milhemetharavot_main",
+   "type": "text/html",
+   "len": 80458,
+   "title": "מלחמת חרבות ברזל - תפריט ראשי | ביה\"ס לעבודה סוציאלית ולרווחה חברתית ע\"ש פול ברוולד",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://sw.huji.ac.il/book/%D7%91%D7%95%D7%92%D7%A8-%D7%91%D7%A2%D7%91%D7%95%D7%93%D7%94-%D7%A1%D7%95%D7%A6%D7%99%D7%90%D7%9C%D7%99%D7%AA",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://sw.huji.ac.il/book/%D7%91%D7%95%D7%92%D7%A8-%D7%91%D7%A2%D7%91%D7%95%D7%93%D7%94-%D7%A1%D7%95%D7%A6%D7%99%D7%90%D7%9C%D7%99%D7%AA",
+   "type": "text/html",
+   "len": 91709,
+   "title": "בוגר בעבודה סוציאלית | ביה\"ס לעבודה סוציאלית ולרווחה חברתית ע\"ש פול ברוולד",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://sw.huji.ac.il/book/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-%D7%9E%D7%9C%D7%97%D7%9E%D7%AA-%D7%97%D7%A8%D7%91%D7%95%D7%AA-%D7%91%D7%A8%D7%96%D7%9C",
+   "for": [
+    "sw5",
+    "sw6"
+   ],
+   "status": 200,
+   "end": "https://sw.huji.ac.il/book/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-%D7%9E%D7%9C%D7%97%D7%9E%D7%AA-%D7%97%D7%A8%D7%91%D7%95%D7%AA-%D7%91%D7%A8%D7%96%D7%9C",
+   "type": "text/html",
+   "len": 92239,
+   "title": "מילואים - מלחמת חרבות ברזל | ביה\"ס לעבודה סוציאלית ולרווחה חברתית ע\"ש פול ברוולד",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://sw.huji.ac.il/book/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%9C%D7%AA%D7%95%D7%90%D7%A8-%D7%A8%D7%90%D7%A9%D7%95%D7%9F",
+   "for": [
+    "sw19",
+    "sw20"
+   ],
+   "status": 200,
+   "end": "https://sw.huji.ac.il/book/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%9C%D7%AA%D7%95%D7%90%D7%A8-%D7%A8%D7%90%D7%A9%D7%95%D7%9F",
+   "type": "text/html",
+   "len": 93272,
+   "title": "מלגות לתואר ראשון | ביה\"ס לעבודה סוציאלית ולרווחה חברתית ע\"ש פול ברוולד",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://sw.huji.ac.il/book/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%9C%D7%AA%D7%95%D7%90%D7%A8-%D7%A9%D7%A0%D7%99",
+   "for": [
+    "sw21",
+    "sw22"
+   ],
+   "status": 200,
+   "end": "https://sw.huji.ac.il/book/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%9C%D7%AA%D7%95%D7%90%D7%A8-%D7%A9%D7%A0%D7%99",
+   "type": "text/html",
+   "len": 93469,
+   "title": "מלגות לתואר שני | ביה\"ס לעבודה סוציאלית ולרווחה חברתית ע\"ש פול ברוולד",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://sw.huji.ac.il/book/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%9C%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99-%D7%9E%D7%97%D7%A7%D7%A8-%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8%D7%98",
+   "for": [
+    "sw23",
+    "sw24"
+   ],
+   "status": 200,
+   "end": "https://sw.huji.ac.il/book/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%9C%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99-%D7%9E%D7%97%D7%A7%D7%A8-%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8%D7%98",
+   "type": "text/html",
+   "len": 95628,
+   "title": "מלגות לתלמידי מחקר (דוקטורט) | ביה\"ס לעבודה סוציאלית ולרווחה חברתית ע\"ש פול ברוולד",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://sw.huji.ac.il/book/export/html/30059",
+   "for": [
+    "book"
+   ],
+   "status": 403,
+   "end": "https://sw.huji.ac.il/book/export/html/30059",
+   "type": "",
+   "len": 36885,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://sw.huji.ac.il/melagot",
+   "for": [
+    "sw_sch"
+   ],
+   "status": 200,
+   "end": "https://sw.huji.ac.il/melagot",
+   "type": "text/html",
+   "len": 82924,
+   "title": "מלגות פרסים והלוואות | ביה\"ס לעבודה סוציאלית ולרווחה חברתית ע\"ש פול ברוולד",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://sw.huji.ac.il/people/%D7%A1%D7%99%D7%95%D7%95%D7%92-%D7%90%D7%A0%D7%A9%D7%99-%D7%A1%D7%92%D7%9C/%D7%94%D7%A0%D7%94%D7%9C%D7%94-%D7%95%D7%A1%D7%92%D7%9C-%D7%9E%D7%A0%D7%94%D7%9C%D7%99",
+   "for": [
+    "book"
+   ],
+   "status": 500,
+   "end": "https://sw.huji.ac.il/people/%D7%A1%D7%99%D7%95%D7%95%D7%92-%D7%90%D7%A0%D7%A9%D7%99-%D7%A1%D7%92%D7%9C/%D7%94%D7%A0%D7%94%D7%9C%D7%94-%D7%95%D7%A1%D7%92%D7%9C-%D7%9E%D7%A0%D7%94%D7%9C%D7%99",
+   "type": "text/html",
+   "len": 11051,
+   "title": "שגיאה | ביה\"ס לעבודה סוציאלית ולרווחה חברתית ע\"ש פול ברוולד",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://sw.huji.ac.il/people/people/%D7%A1%D7%99%D7%95%D7%95%D7%92-%D7%90%D7%A0%D7%A9%D7%99-%D7%A1%D7%92%D7%9C/%D7%94%D7%A0%D7%94%D7%9C%D7%94-%D7%95%D7%A1%D7%92%D7%9C-%D7%9E%D7%A0%D7%94%D7%9C%D7%99",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://sw.huji.ac.il/people/people/%D7%A1%D7%99%D7%95%D7%95%D7%92-%D7%90%D7%A0%D7%A9%D7%99-%D7%A1%D7%92%D7%9C/%D7%94%D7%A0%D7%94%D7%9C%D7%94-%D7%95%D7%A1%D7%92%D7%9C-%D7%9E%D7%A0%D7%94%D7%9C%D7%99",
+   "type": "text/html",
+   "len": 129716,
+   "title": "הנהלה וסגל מנהלי | ביה\"ס לעבודה סוציאלית ולרווחה חברתית ע\"ש פול ברוולד",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://sw.huji.ac.il/sites/default/files/s-w/files/tqnvn_hnkhyyt_stvdntym.yvt_ltrym_mtqdmym_bvnybrsyth_hbryt_002.pdf",
+   "for": [
+    "sw989"
+   ],
+   "status": 200,
+   "end": "https://sw.huji.ac.il/sites/default/files/s-w/files/tqnvn_hnkhyyt_stvdntym.yvt_ltrym_mtqdmym_bvnybrsyth_hbryt_002.pdf",
+   "type": "application/pdf",
+   "len": 235035,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://sw.huji.ac.il/sites/default/files/s-w/files/tqnvn_nhlym_lmlgvt_lstvdntym_ltvr_shny_vdvqtvrt.pdf",
+   "for": [
+    "sw1225"
+   ],
+   "status": 200,
+   "end": "https://sw.huji.ac.il/sites/default/files/s-w/files/tqnvn_nhlym_lmlgvt_lstvdntym_ltvr_shny_vdvqtvrt.pdf",
+   "type": "application/pdf",
+   "len": 95826,
+   "title": "",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://talmud.huji.ac.il/",
+   "for": [
+    "book"
+   ],
+   "status": 200,
+   "end": "https://talmud.huji.ac.il/",
+   "type": "text/html",
+   "len": 50478,
+   "title": "החוג לתלמוד והלכה",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://womeninacademy.huji.ac.il/book/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%9C%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%95%D7%AA-%D7%9C%D7%AA%D7%95%D7%90%D7%A8-%D7%9E%D7%95%D7%A1%D7%9E%D7%9A-%D7%90%D7%95-%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8%D7%98",
+   "for": [
+    "research_women"
+   ],
+   "status": 200,
+   "end": "https://womeninacademy.huji.ac.il/book/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%9C%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%95%D7%AA-%D7%9C%D7%AA%D7%95%D7%90%D7%A8-%D7%9E%D7%95%D7%A1%D7%9E%D7%9A-%D7%90%D7%95-%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8%D7%98",
+   "type": "text/html",
+   "len": 71233,
+   "title": "מלגות לסטודנטיות לתואר דוקטורט או מוסמך | הוגנות מגדרית - קידום נשים במדע ובמחקר",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://www.aguda.org.il/articles/agudamembership2025",
+   "for": [
+    "c688"
+   ],
+   "status": 200,
+   "end": "https://www.aguda.org.il/articles/agudamembership2025",
+   "type": "text/html",
+   "len": 73206,
+   "title": "כך תוודאו שאתם&#x2F;ן חברי&#x2F;ות אגודה 🐊",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://www.aguda.org.il/articles/zhutonim-new",
+   "for": [
+    "union_rights"
+   ],
+   "status": 200,
+   "end": "https://www.aguda.org.il/articles/zhutonim-new",
+   "type": "text/html",
+   "len": 85518,
+   "title": "הזכותונים החדשים – כל הזכויות בידיים שלכם!",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://www.aguda.org.il/lockers",
+   "for": [
+    "c717"
+   ],
+   "status": 200,
+   "end": "https://www.aguda.org.il/lockers",
+   "type": "text/html",
+   "len": 61871,
+   "title": "אגודת הסטודנטים של האוניברסיטה העברית",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://www.bio.huji.ac.il/he/content/%D7%9E%D7%A1%D7%9C%D7%95%D7%9C-%D7%9E%D7%95%D7%90%D7%A5-%D7%9C%D7%9E%D7%95%D7%A1%D7%9E%D7%9A",
+   "for": [
+    "science_bio_fast"
+   ],
+   "status": 200,
+   "end": "https://www.bio.huji.ac.il/he/content/%D7%9E%D7%A1%D7%9C%D7%95%D7%9C-%D7%9E%D7%95%D7%90%D7%A5-%D7%9C%D7%9E%D7%95%D7%A1%D7%9E%D7%9A",
+   "type": "text/html",
+   "len": 42043,
+   "title": "מסלול מואץ למוסמך | המכון למדעי החיים ע&quot;ש אלכסנדר סילברמן",
+   "home": false,
+   "moved": false
+  },
+  {
+   "url": "https://www.hebcal.com/",
+   "for": [
+    "dates_check"
+   ],
+   "status": 200,
+   "end": "https://www.hebcal.com/",
+   "type": "text/html",
+   "len": 14707,
+   "title": "Jewish Calendar, Hebrew Date Converter, Holidays - hebcal.com",
+   "home": true,
+   "moved": false
+  },
+  {
+   "url": "https://www.huji.ac.il/cgi-bin/mm/ScriptsXpA/mgrqcgi?appname=RISHUM&prgname=CreateExtMessageToUniversity&arguments=-N0,-N642",
+   "for": [
+    "contacts"
+   ],
+   "status": 200,
+   "end": "https://www.huji.ac.il/cgi-bin/mm/ScriptsXpA/mgrqcgi?appname=RISHUM&prgname=CreateExtMessageToUniversity&arguments=-N0,-N642",
+   "type": "text/html",
+   "len": 38120,
+   "title": "האוניברסיטה העברית - יצירת קשר",
+   "home": false,
+   "moved": false
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+name: linkcheck
+# Opens every address the bot gives as a source and records where it really leads. Runs when linkcheck/request.json changes.
+on:
+  push:
+    branches: [main]
+    paths: ['linkcheck/request.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: linkcheck
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: node linkcheck/run.mjs
+      - run: |
+          git config user.name "linkcheck" && git config user.email "linkcheck@users.noreply.github.com"
+          git add linkcheck/result.json
+          git commit -qm "בדיקת קישורי המקורות [CI Skip]" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done

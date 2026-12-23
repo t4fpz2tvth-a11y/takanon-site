@@ -1,0 +1,3096 @@
+[
+{
+"url": "https://studentsadmin.huji.ac.il/study",
+"for": [
+"nahal"
+]
+},
+{
+"url": "https://new.huji.ac.il/sites/default/files/mainsite/files/mishmaat_talmidim_2021.pdf",
+"for": [
+"mishmaat"
+]
+},
+{
+"url": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/kvilot_0.pdf",
+"for": [
+"kvilot"
+]
+},
+{
+"url": "https://new.huji.ac.il/update_miluim",
+"for": [
+"miluim",
+"miluim_outline",
+"book"
+]
+},
+{
+"url": "https://hatrada.huji.ac.il/sites/default/files/hatrada/files/tqnvn_lmnyt_htrdh_mynyt_-_mrts_2025.pdf",
+"for": [
+"harassment"
+]
+},
+{
+"url": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/hangashat_homrei_limud.pdf",
+"for": [
+"access"
+]
+},
+{
+"url": "https://academic-secretary.huji.ac.il/%D7%AA%D7%A7%D7%A0%D7%95%D7%A0%D7%99%D7%9D",
+"for": [
+"univ",
+"calendar_old"
+]
+},
+{
+"url": "https://studean.huji.ac.il/%D7%A0%D7%95%D7%94%D7%9C-%D7%94%D7%AA%D7%90%D7%9E%D7%95%D7%AA-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%91%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D-%D7%91%D7%92%D7%99%D7%9F-%D7%9E%D7%95%D7%92%D7%91%D7%9C%D7%95%D7%AA-%D7%A8%D7%A4%D7%95%D7%90%D7%99%D7%AA",
+"for": [
+"negishut_nohal"
+]
+},
+{
+"url": "https://studean.huji.ac.il/%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%AA-%D7%94%D7%99%D7%97%D7%99%D7%93%D7%94-%D7%9C%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%95%D7%9E%D7%95%D7%92%D7%91%D7%9C%D7%95%D7%99%D7%95%D7%AA",
+"for": [
+"negishut_services"
+]
+},
+{
+"url": "https://studean.huji.ac.il/%D7%90%D7%99%D7%9A-%D7%9E%D7%92%D7%99%D7%A9%D7%99%D7%9D-%D7%91%D7%A7%D7%A9%D7%94",
+"for": [
+"negishut_apply"
+]
+},
+{
+"url": "https://studean.huji.ac.il/%D7%9E%D7%A8%D7%9B%D7%96-%D7%9C%D7%9E%D7%99%D7%93%D7%94-%D7%9C%D7%A2%D7%99%D7%95%D7%95%D7%A8",
+"for": [
+"ivver"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/",
+"for": [
+"admin"
+]
+},
+{
+"url": "https://studean.huji.ac.il/%D7%A4%D7%A0%D7%99%D7%95%D7%AA-%D7%95%D7%A7%D7%91%D7%99%D7%9C%D7%95%D7%AA",
+"for": [
+"deans_complaints",
+"contacts"
+]
+},
+{
+"url": "https://studean.huji.ac.il/%D7%A7%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%95%D7%A0%D7%99%D7%9D-%D7%9C%D7%94%D7%A2%D7%A0%D7%A7%D7%AA-%D7%9E%D7%9C%D7%92%D7%95%D7%AA",
+"for": [
+"deans_aid"
+]
+},
+{
+"url": "https://studean.huji.ac.il/LDD",
+"for": [
+"deans_ld",
+"contacts"
+]
+},
+{
+"url": "https://studean.huji.ac.il/%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA-%D7%95%D7%9E%D7%95%D7%92%D7%91%D7%9C%D7%95%D7%99%D7%95%D7%AA",
+"for": [
+"deans_access"
+]
+},
+{
+"url": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/nohal_bdikat_migbala.pdf",
+"for": [
+"migbala"
+]
+},
+{
+"url": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/committee_harvot_barzel.pdf",
+"for": [
+"mishmaat_war"
+]
+},
+{
+"url": "https://academic-secretary.huji.ac.il/%D7%A9%D7%9C%D7%91%D7%99-%D7%91%D7%99%D7%A8%D7%95%D7%A8-%D7%AA%D7%9C%D7%95%D7%A0%D7%94",
+"for": [
+"mishmaat_steps"
+]
+},
+{
+"url": "https://overseas.huji.ac.il/wp-content/uploads/2022/01/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%A2%D7%91%D7%A8%D7%99%D7%AA.pdf",
+"for": [
+"mechina"
+]
+},
+{
+"url": "https://dorms.huji.ac.il/media/uglonlbz/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F-%D7%A2%D7%91%D7%A8%D7%99%D7%AA-%D7%9B%D7%95%D7%9C%D7%9C-%D7%A0%D7%A1%D7%A4%D7%97-%D7%9E%D7%A9%D7%9E%D7%A2%D7%AA-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F-%D7%9B%D7%95%D7%9C%D7%9C-%D7%92%D7%99%D7%9C-%D7%A2%D7%93%D7%9B%D7%95%D7%9F.pdf",
+"for": [
+"dorms_takanon"
+]
+},
+{
+"url": "https://dormsreg.huji.ac.il/%D7%9E%D7%99%D7%93%D7%A2-%D7%9B%D7%9C%D7%9C%D7%99/",
+"for": [
+"dorms_agreement"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/sites/default/files/minhalt/files/nahal2020-2021.pdf",
+"for": [
+"nahal65_old"
+]
+},
+{
+"url": "https://studean.huji.ac.il/%D7%A9%D7%90%D7%98%D7%9C%D7%99%D7%9D",
+"for": [
+"shuttles",
+"contacts"
+]
+},
+{
+"url": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/seder_limudim_tashpaz.pdf",
+"for": [
+"holidays_5787"
+]
+},
+{
+"url": "https://academic-secretary.huji.ac.il/%D7%9C%D7%95%D7%97-%D7%A9%D7%A0%D7%94-%D7%90%D7%A7%D7%93%D7%9E%D7%99",
+"for": [
+"calendar_5787",
+"calendar_5788",
+"c323",
+"c324"
+]
+},
+{
+"url": "https://www.hebcal.com/",
+"for": [
+"dates_check"
+]
+},
+{
+"url": "https://new.huji.ac.il/%D7%94%D7%A7%D7%9E%D7%A4%D7%95%D7%A1%D7%99%D7%9D-%D7%A9%D7%9C%D7%A0%D7%95",
+"for": [
+"campuses"
+]
+},
+{
+"url": "https://bus.gov.il/",
+"for": [
+"transit"
+]
+},
+{
+"url": "https://aguda.prpl.global/",
+"for": [
+"union"
+]
+},
+{
+"url": "https://libraries.huji.ac.il/",
+"for": [
+"libraries",
+"contacts"
+]
+},
+{
+"url": "https://che.org.il/wp-content/uploads/2026/11/%D7%9E%D7%AA%D7%95%D7%95%D7%94-%D7%9E%D7%A9%D7%A8%D7%AA%D7%99%D7%9D-%D7%AA%D7%A9%D7%A4%D7%96-%D7%9E%D7%A9%D7%95%D7%AA%D7%A3-%D7%9C%D7%95%D7%A8%D7%94-%D7%95%D7%A8%D7%9E-%D7%A8%D7%9E%D7%90-22.10.26-%D7%A1%D7%95%D7%A4%D7%99.pdf",
+"for": [
+"miluim_mlg27"
+]
+},
+{
+"url": "https://new.huji.ac.il/sites/default/files/mainsite/files/ysvr_knyst_bly_khyym_lshtkhy_hqmpvsym_shl_hvnybrsyth_hbryt.pdf",
+"for": [
+"campus_animals"
+]
+},
+{
+"url": "https://new.huji.ac.il/sites/default/files/mainsite/files/mnyt_hyshvn_bmqvmvt_tsybvryym_vhkhshyph_lyshvn.pdf",
+"for": [
+"campus_smoking"
+]
+},
+{
+"url": "https://new.huji.ac.il/sites/default/files/mainsite/files/vulnerable_populations_heb.pdf",
+"for": [
+"vulnerable"
+]
+},
+{
+"url": "https://drive.google.com/file/d/1QjDqilBcg8ban0FpDHv-T9tJHKAV0zVF/view",
+"for": [
+"union_takanon"
+]
+},
+{
+"url": "https://www.aguda.org.il/articles/zhutonim-new",
+"for": [
+"union_rights"
+]
+},
+{
+"url": "https://studean.huji.ac.il/%D7%94%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%94%D7%A4%D7%A1%D7%99%D7%9B%D7%95%D7%9C%D7%95%D7%92%D7%99",
+"for": [
+"psych"
+]
+},
+{
+"url": "https://en.huji.ac.il/sports-and-fitness",
+"for": [
+"huji_services"
+]
+},
+{
+"url": "https://sw.huji.ac.il/%D7%A0%D7%95%D7%94%D7%9C-%D7%94%D7%92%D7%A9%D7%AA-%D7%A2%D7%A8%D7%A2%D7%95%D7%A8-%D7%A2%D7%9C-%D7%A6%D7%99%D7%95%D7%9F",
+"for": [
+"sw74"
+]
+},
+{
+"url": "https://sw.huji.ac.il/%D7%94%D7%9C%D7%99%D7%9A-%D7%91%D7%A8%D7%95%D7%A8-%D7%90%D7%AA%D7%99",
+"for": [
+"sw72"
+]
+},
+{
+"url": "https://sw.huji.ac.il/%D7%94%D7%92%D7%A9%D7%AA-%D7%91%D7%A7%D7%A9%D7%95%D7%AA-%D7%9C%D7%9E%D7%95%D7%A2%D7%93%D7%99%D7%9D-%D7%9E%D7%99%D7%95%D7%97%D7%93%D7%99%D7%9D",
+"for": [
+"sw988"
+]
+},
+{
+"url": "https://sw.huji.ac.il/Milhemetharavot_main",
+"for": [
+"sw985"
+]
+},
+{
+"url": "https://sw.huji.ac.il/sites/default/files/s-w/files/tqnvn_hnkhyyt_stvdntym.yvt_ltrym_mtqdmym_bvnybrsyth_hbryt_002.pdf",
+"for": [
+"sw989"
+]
+},
+{
+"url": "https://sw.huji.ac.il/sites/default/files/s-w/files/tqnvn_nhlym_lmlgvt_lstvdntym_ltvr_shny_vdvqtvrt.pdf",
+"for": [
+"sw1225"
+]
+},
+{
+"url": "https://sw.huji.ac.il/melagot",
+"for": [
+"sw_sch"
+]
+},
+{
+"url": "https://research-students.huji.ac.il/%D7%9E%D7%94%D7%9C%D7%9A-%D7%94%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D",
+"for": [
+"research404"
+]
+},
+{
+"url": "https://research-students.huji.ac.il/%D7%94%D7%A4%D7%A1%D7%A7%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D-%D7%95%D7%97%D7%99%D7%93%D7%95%D7%A9%D7%9D",
+"for": [
+"research405"
+]
+},
+{
+"url": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/talmidei_mehkar_2023.pdf",
+"for": [
+"research4"
+]
+},
+{
+"url": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/tqnvn_hnkhyyt_stvdntym.yvt_ltrym_mtqdmym_bvnybrsyth_hbryt.pdf",
+"for": [
+"research5"
+]
+},
+{
+"url": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/mihya.pdf",
+"for": [
+"research3"
+]
+},
+{
+"url": "https://research.huji.ac.il/%D7%94%D7%92%D7%A9%D7%AA-%D7%94%D7%A6%D7%A2%D7%95%D7%AA",
+"for": [
+"research_rates"
+]
+},
+{
+"url": "https://womeninacademy.huji.ac.il/book/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%9C%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%95%D7%AA-%D7%9C%D7%AA%D7%95%D7%90%D7%A8-%D7%9E%D7%95%D7%A1%D7%9E%D7%9A-%D7%90%D7%95-%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8%D7%98",
+"for": [
+"research_women"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/agri-study/learning-disabilities",
+"for": [
+"agri385"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/agri-study/inter-institutional-courses",
+"for": [
+"agri384"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/miluim-harvot-barzel/select-year",
+"for": [
+"agri366"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/support",
+"for": [
+"agri365"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/agri-study/veterinary-studies",
+"for": [
+"agri381"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/1.4-tuition-fees",
+"for": [
+"agri763",
+"agr21"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/master-info/registration-regulations",
+"for": [
+"agri1097"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/miluim-harvot-barzel/studies",
+"for": [
+"agri1092"
+]
+},
+{
+"url": "https://hum.huji.ac.il/%D7%AA%D7%95%D7%90%D7%A8-%D7%A8%D7%90%D7%A9%D7%95%D7%9F",
+"for": [
+"hum1134"
+]
+},
+{
+"url": "https://hum.huji.ac.il/%D7%AA%D7%95%D7%90%D7%A8-%D7%A9%D7%A0%D7%99",
+"for": [
+"hum1135"
+]
+},
+{
+"url": "https://hum.huji.ac.il/%D7%97%D7%99%D7%93%D7%95%D7%A9-%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D",
+"for": [
+"hum1138"
+]
+},
+{
+"url": "https://hum.huji.ac.il/sites/default/files/hum/files/mktb_lstvdntym-mdy_hrvkh-tshph.pdf",
+"for": [
+"hum1246"
+]
+},
+{
+"url": "https://hum.huji.ac.il/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-58",
+"for": [
+"hum_ma_sch"
+]
+},
+{
+"url": "https://education.huji.ac.il/studies",
+"for": [
+"edu1144"
+]
+},
+{
+"url": "https://education.huji.ac.il/studies_teacher_training_about_program",
+"for": [
+"edu1273"
+]
+},
+{
+"url": "https://education.huji.ac.il/students_BA1",
+"for": [
+"edu1109"
+]
+},
+{
+"url": "https://science.huji.ac.il/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%A4%D7%A7%D7%95%D7%9C%D7%98%D7%90%D7%99",
+"for": [
+"science58"
+]
+},
+{
+"url": "https://science.huji.ac.il/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA-%D7%95%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA",
+"for": [
+"science59"
+]
+},
+{
+"url": "https://science.huji.ac.il/sites/default/files/hujiscience/files/nvhl_ykhydt_bkhynvt_lbkhynvt_mqvvnvt_005.pdf",
+"for": [
+"science1203"
+]
+},
+{
+"url": "https://openscholar.huji.ac.il/sites/default/files/hujiscience/files/tqnvn_hnkhyyt_stvdntym.yvt_ltrym_mtqdmym_bvnybrsyth_hbryt_2.docx",
+"for": [
+"science1204"
+]
+},
+{
+"url": "https://science.huji.ac.il/%D7%A7%D7%91%D7%9C%D7%94-%D7%94%D7%A8%D7%A9%D7%9E%D7%94-%D7%95%D7%9E%D7%99%D7%93%D7%A2-%D7%A0%D7%95%D7%A1%D7%A3",
+"for": [
+"science1208"
+]
+},
+{
+"url": "https://he.mathematics.huji.ac.il/%D7%AA%D7%90%D7%A8%D7%99%D7%9D-%D7%9E%D7%AA%D7%A7%D7%93%D7%9E%D7%99%D7%9D",
+"for": [
+"science_math"
+]
+},
+{
+"url": "https://earth.huji.ac.il/Tearim_mitkadmim",
+"for": [
+"science_earth"
+]
+},
+{
+"url": "https://openday-science.huji.ac.il/home",
+"for": [
+"science_openday"
+]
+},
+{
+"url": "https://www.bio.huji.ac.il/he/content/%D7%9E%D7%A1%D7%9C%D7%95%D7%9C-%D7%9E%D7%95%D7%90%D7%A5-%D7%9C%D7%9E%D7%95%D7%A1%D7%9E%D7%9A",
+"for": [
+"science_bio_fast"
+]
+},
+{
+"url": "https://biotechnology.huji.ac.il/book/%D7%9E%D7%9C%D7%92%D7%95%D7%AA",
+"for": [
+"science_biotech"
+]
+},
+{
+"url": "https://chemistry.huji.ac.il/scholarships-stipends-and-positions",
+"for": [
+"science_chem"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/Pages/reserveService.aspx",
+"for": [
+"med17"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/MDClinical.aspx",
+"for": [
+"med26"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/md.aspx",
+"for": [
+"med31"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/exams.aspx",
+"for": [
+"med30"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/staj.aspx",
+"for": [
+"med33"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/nationalFinalExams.aspx",
+"for": [
+"med32"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/thesisMD.aspx",
+"for": [
+"med34"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/completing.aspx",
+"for": [
+"med27"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/completingReserveService.aspx",
+"for": [
+"med28"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/education/curriculumMedicine/Pages/Convention.aspx",
+"for": [
+"med533"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsNursing/Pages/graduated.aspx",
+"for": [
+"med35"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsNursing/Pages/scholarships.aspx",
+"for": [
+"med36"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsOccupationalTherapy/Pages/clinicalTraining.aspx",
+"for": [
+"med37"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsOccupationalTherapy/Pages/graduated.aspx",
+"for": [
+"med38"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsOccupationalTherapy/Pages/scholarships.aspx",
+"for": [
+"med39"
+]
+},
+{
+"url": "https://schoolofpharmacy.huji.ac.il/excellence-program-protocol",
+"for": [
+"med599"
+]
+},
+{
+"url": "https://schoolofpharmacy.huji.ac.il/m-sc-protocol",
+"for": [
+"med600"
+]
+},
+{
+"url": "https://schoolofpharmacy.huji.ac.il/pharmd-protocol",
+"for": [
+"med601"
+]
+},
+{
+"url": "https://schoolofpharmacy.huji.ac.il/professional-internship-protocol",
+"for": [
+"med602"
+]
+},
+{
+"url": "https://pharmacyschool.huji.ac.il/%D7%A0%D7%A1%D7%A4%D7%97%D7%99%D7%9D-%D7%9C%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%91%D7%99%D7%94%D7%A1",
+"for": [
+"med171"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsPublicHealth/Pages/postgraduate.aspx",
+"for": [
+"med44"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsPublicHealth/Pages/scholarships.aspx",
+"for": [
+"med45"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsPublicHealth/Pages/supplementalThesis.aspx",
+"for": [
+"med46"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsPublicHealth/Pages/thesis.aspx",
+"for": [
+"med47"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsPublicHealth/Pages/combinedStudyMDMPH.aspx",
+"for": [
+"med172"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsPublicHealth/Pages/finalExam.aspx",
+"for": [
+"med173"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/graduated.aspx",
+"for": [
+"med21"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/postgraduate.aspx",
+"for": [
+"med22"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/finalExam.aspx",
+"for": [
+"med20"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/directTrackExam.aspx",
+"for": [
+"med19"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/examination.aspx",
+"for": [
+"med151"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/scholarships.aspx",
+"for": [
+"med23"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/scholarshipsMDPhD.aspx",
+"for": [
+"med24"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/supervising.aspx",
+"for": [
+"med25"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsBioMed/Pages/MDMSc.aspx",
+"for": [
+"med146"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/education/curriculumMedicine/Pages/MDPHDMarom.aspx",
+"for": [
+"med156"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/regulations/regulationsMedicine/Pages/scholarshipsMDPhD.aspx",
+"for": [
+"med158"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/Pages/medStudentsSupport.aspx",
+"for": [
+"med512",
+"book"
+]
+},
+{
+"url": "https://schoolofpharmacy.huji.ac.il/b-sc-protocol",
+"for": [
+"med598"
+]
+},
+{
+"url": "https://openscholar.huji.ac.il/sites/default/files/pharmacyschoolheb/files/hnkhyvt_lktybt_htst_mkhqr_syvm_shnh_tvr_mvsmk.docx",
+"for": [
+"med545"
+]
+},
+{
+"url": "https://openscholar.huji.ac.il/sites/default/files/pharmacyschoolheb/files/hnkhyvt_lktybt_bvdt_gmr.doc",
+"for": [
+"med546"
+]
+},
+{
+"url": "https://bschool.huji.ac.il/Accelerated-study-track",
+"for": [
+"bschool84"
+]
+},
+{
+"url": "https://bschool.huji.ac.il/Accelerated-study-track-all",
+"for": [
+"bschool76"
+]
+},
+{
+"url": "https://bschool.huji.ac.il/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-%D7%97%D7%A8%D7%91%D7%95%D7%AA-%D7%91%D7%A8%D7%96%D7%9C",
+"for": [
+"bschool80"
+]
+},
+{
+"url": "https://bschool.huji.ac.il/%D7%9E%D7%AA%D7%95%D7%95%D7%94-%D7%9E%D7%99%D7%95%D7%97%D7%93",
+"for": [
+"bschool83"
+]
+},
+{
+"url": "https://bschool.huji.ac.il/phd",
+"for": [
+"bschool7"
+]
+},
+{
+"url": "https://bschool.huji.ac.il/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8%D7%A0%D7%98%D7%99%D7%9D",
+"for": [
+"bschool_phd"
+]
+},
+{
+"url": "http://law.huji.ac.il/book/%D7%AA%D7%95%D7%90%D7%A8-%D7%A8%D7%90%D7%A9%D7%95%D7%9F-%D7%91%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%9D",
+"for": [
+"law443"
+]
+},
+{
+"url": "https://law.huji.ac.il/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-%D7%97%D7%A8%D7%91%D7%95%D7%AA-%D7%91%D7%A8%D7%96%D7%9C",
+"for": [
+"law117"
+]
+},
+{
+"url": "https://law.huji.ac.il/%D7%94%D7%9E%D7%96%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%9C%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99-%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99%D7%9D",
+"for": [
+"law125",
+"book"
+]
+},
+{
+"url": "https://law.huji.ac.il/sites/default/files/law/files/law_graduate_regulations_-_june_2024.pdf",
+"for": [
+"law849"
+]
+},
+{
+"url": "https://law.huji.ac.il/%D7%94%D7%AA%D7%90%D7%9E%D7%95%D7%AA-%D7%A2%D7%9C-%D7%A8%D7%A7%D7%A2-%D7%9C%D7%A7%D7%95%D7%99%D7%95%D7%AA-%D7%9C%D7%9E%D7%99%D7%93%D7%94/",
+"for": [
+"law851"
+]
+},
+{
+"url": "https://law.huji.ac.il/sites/default/files/law/files/takanon2026.pdf",
+"for": [
+"law900"
+]
+},
+{
+"url": "https://law.huji.ac.il/book/%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99-%D7%9E%D7%95%D7%A1%D7%9E%D7%9A-%D7%91%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%9D",
+"for": [
+"law901"
+]
+},
+{
+"url": "https://law.huji.ac.il/book/%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99-%D7%9E%D7%95%D7%A1%D7%9E%D7%9A-%D7%91%D7%A7%D7%A8%D7%99%D7%9E%D7%99%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94",
+"for": [
+"law904"
+]
+},
+{
+"url": "https://law.huji.ac.il/book/%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99-%D7%94%D7%AA%D7%95%D7%90%D7%A8-%D7%94%D7%A9%D7%9C%D7%99%D7%A9%D7%99-%D7%91%D7%A7%D7%A8%D7%99%D7%9E%D7%99%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94-%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8-%D7%9C%D7%A4%D7%99%D7%9C%D7%95%D7%A1%D7%95%D7%A4%D7%99%D7%94",
+"for": [
+"law905"
+]
+},
+{
+"url": "https://law.huji.ac.il/book/llm-program-regulations",
+"for": [
+"law902"
+]
+},
+{
+"url": "https://criminology.huji.ac.il/%D7%AA%D7%95%D7%90%D7%A8-%D7%9E%D7%95%D7%A1%D7%9E%D7%9A",
+"for": [
+"law1012"
+]
+},
+{
+"url": "https://law.huji.ac.il/sites/default/files/law/files/takanondoc2021.docx",
+"for": [
+"law1129"
+]
+},
+{
+"url": "https://heshinadvancedstudies.huji.ac.il/%D7%A0%D7%95%D7%94%D7%9C-%D7%A7%D7%91%D7%9C%D7%94",
+"for": [
+"law1026"
+]
+},
+{
+"url": "https://heshinadvancedstudies.huji.ac.il/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8%D7%98",
+"for": [
+"law_heshin"
+]
+},
+{
+"url": "https://dental.huji.ac.il/%D7%A0%D7%95%D7%94%D7%9C%D7%99-%D7%94%D7%95%D7%A8%D7%90%D7%94-%D7%95%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D",
+"for": [
+"dental102"
+]
+},
+{
+"url": "https://dental.huji.ac.il/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-%D7%97%D7%A8%D7%91%D7%95%D7%AA-%D7%91%D7%A8%D7%96%D7%9C",
+"for": [
+"dental95"
+]
+},
+{
+"url": "https://dental.huji.ac.il/%D7%92%D7%95%D7%A8%D7%9E%D7%99-%D7%AA%D7%9E%D7%99%D7%9B%D7%94-%D7%9C%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%AA-%D7%A9%D7%9C-%D7%94%D7%A4%D7%A7%D7%95%D7%9C%D7%98%D7%94-%D7%9C%D7%A8%D7%A4%D7%95%D7%90%D7%AA-%D7%A9%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+"for": [
+"dental420"
+]
+},
+{
+"url": "https://dental.huji.ac.il/sites/default/files/dentist.he/files/tqnvn_rpvt_shynyym_mvdkn_3.8.22_.pdf",
+"for": [
+"dental9"
+]
+},
+{
+"url": "https://dental.huji.ac.il/sites/default/files/dentist.he/files/tqnvn_vhnkhyvt_lktybt_htsh_vbvdt_gmr_-_ynvr_2026.pdf",
+"for": [
+"dental424"
+]
+},
+{
+"url": "https://dental.huji.ac.il/%D7%A1%D7%99%D7%95%D7%A2-%D7%94%D7%93%D7%93%D7%99",
+"for": [
+"dental998"
+]
+},
+{
+"url": "https://social.huji.ac.il/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-%D7%97%D7%A8%D7%91%D7%95%D7%AA-%D7%91%D7%A8%D7%96%D7%9C",
+"for": [
+"social190"
+]
+},
+{
+"url": "https://social.huji.ac.il/%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D",
+"for": [
+"social563"
+]
+},
+{
+"url": "https://social.huji.ac.il/book/%D7%9E%D7%99%D7%93%D7%A2-%D7%9C%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98",
+"for": [
+"social1051"
+]
+},
+{
+"url": "https://social.huji.ac.il/sites/default/files/socialfacolty/files/tqnvn_mlgvt.pdf",
+"for": [
+"social1212"
+]
+},
+{
+"url": "https://psychology.huji.ac.il/academic_programs/phd",
+"for": [
+"social_psyphd"
+]
+},
+{
+"url": "https://social.huji.ac.il/book/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-ma",
+"for": [
+"social_ma_sch"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/1-1",
+"for": [
+"c0"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/1.2",
+"for": [
+"c1"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/1-3",
+"for": [
+"c2"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/1.4",
+"for": [
+"c3"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/1.5",
+"for": [
+"c4"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/1.6",
+"for": [
+"c5"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/1.7",
+"for": [
+"c6"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/1.8",
+"for": [
+"c7"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/1.9",
+"for": [
+"c8"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/1-10",
+"for": [
+"c9"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/1.11",
+"for": [
+"c10"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/1-12",
+"for": [
+"c11"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/1-13",
+"for": [
+"c12"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/2.1",
+"for": [
+"c13"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/2.2",
+"for": [
+"c14"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/2.3",
+"for": [
+"c15"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/2.4",
+"for": [
+"c16"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/2.5",
+"for": [
+"c17"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/2.6",
+"for": [
+"c18"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/2.7",
+"for": [
+"c19"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/3.1",
+"for": [
+"c20"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/3.2",
+"for": [
+"c21"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/33%C2%A0%C2%A0%D7%9E%D7%A1%D7%9C%D7%95%D7%9C-%D7%99%D7%A9%D7%99%D7%A8-%D7%9C%D7%AA%D7%95%D7%90%D7%A8-%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8",
+"for": [
+"c22"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/3.4",
+"for": [
+"c23"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/4.1",
+"for": [
+"c24"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/4.2",
+"for": [
+"c25"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/4.3",
+"for": [
+"c26"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/4.5",
+"for": [
+"c27"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/4.6",
+"for": [
+"c28"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/5.1",
+"for": [
+"c29"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/5.2",
+"for": [
+"c30"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/5.3",
+"for": [
+"c31"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/5.4",
+"for": [
+"c32"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/5-5",
+"for": [
+"c33"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/55-%D7%A7%D7%91%D7%9C%D7%AA-%D7%A0%D7%96-%D7%91%D7%92%D7%99%D7%9F-%D7%9E%D7%A2%D7%95%D7%A8%D7%91%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%AA-0",
+"for": [
+"c34"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/57-%D7%9C%D7%95%D7%9E%D7%93%D7%94",
+"for": [
+"c35"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/6.1",
+"for": [
+"c36"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/6.2",
+"for": [
+"c37"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/6.3",
+"for": [
+"c38"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/6.4",
+"for": [
+"c39"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/6.6",
+"for": [
+"c40"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/6.7",
+"for": [
+"c41"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/6.8",
+"for": [
+"c42"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/6.9",
+"for": [
+"c43"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/610",
+"for": [
+"c44"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/6.11",
+"for": [
+"c45"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/7.1",
+"for": [
+"c46"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/7.2",
+"for": [
+"c47"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/7.3",
+"for": [
+"c48"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/7.4",
+"for": [
+"c49"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/7.5",
+"for": [
+"c50"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/7.6",
+"for": [
+"c51"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/77%C2%A0%D7%91%D7%97%D7%99%D7%A0%D7%95%D7%AA-%D7%9E%D7%9E%D7%95%D7%97%D7%A9%D7%91%D7%95%D7%AA-0",
+"for": [
+"c52"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/7.7",
+"for": [
+"c53"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/7.8",
+"for": [
+"c54"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/7.9",
+"for": [
+"c55"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/7.10",
+"for": [
+"c56"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/7.11",
+"for": [
+"c57"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/7.12",
+"for": [
+"c58"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/7.13",
+"for": [
+"c59"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/7.14",
+"for": [
+"c60"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/8",
+"for": [
+"c61"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/8.1",
+"for": [
+"c62"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/8.2",
+"for": [
+"c63"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/8.3",
+"for": [
+"c64"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/8.4",
+"for": [
+"c65"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/8.5",
+"for": [
+"c66"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/8.6",
+"for": [
+"c67"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/9.1",
+"for": [
+"c68"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/9.2",
+"for": [
+"c69"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/10.1",
+"for": [
+"c70"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/10.2",
+"for": [
+"c71"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/10.3",
+"for": [
+"c72"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/10.4",
+"for": [
+"c73"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/11.1",
+"for": [
+"c74"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/11.2",
+"for": [
+"c75"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/11.3",
+"for": [
+"c76"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/11.4",
+"for": [
+"c77"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/12.1",
+"for": [
+"c78"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/12.2",
+"for": [
+"c79"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/12.3",
+"for": [
+"c80"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/12.4",
+"for": [
+"c81"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/13.1",
+"for": [
+"c82"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/13.2",
+"for": [
+"c83"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/13.3",
+"for": [
+"c84"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/13.4",
+"for": [
+"c85"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/13.5",
+"for": [
+"c86"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/14.1",
+"for": [
+"c87"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/14.2",
+"for": [
+"c88"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/14.3",
+"for": [
+"c89"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/14.4",
+"for": [
+"c90"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/14.5",
+"for": [
+"c91"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/14.6",
+"for": [
+"c92"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/15.1",
+"for": [
+"c93"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/15.2",
+"for": [
+"c94"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/15.3",
+"for": [
+"c95"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/15.4",
+"for": [
+"c96"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/16.1",
+"for": [
+"c97"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/16.2",
+"for": [
+"c98"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/16-3",
+"for": [
+"c99"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/17",
+"for": [
+"c100"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/17.1",
+"for": [
+"c101"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/17.2",
+"for": [
+"c102"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/17.3",
+"for": [
+"c103"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/17.4",
+"for": [
+"c104"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/17.5",
+"for": [
+"c105"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/18.1",
+"for": [
+"c106"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/18.2",
+"for": [
+"c107"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/19",
+"for": [
+"c108"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/19.1",
+"for": [
+"c109"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/19.2",
+"for": [
+"c110"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/19.3",
+"for": [
+"c111"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/19.4",
+"for": [
+"c112"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/19.5",
+"for": [
+"c113"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/19.6",
+"for": [
+"c114"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/19.7",
+"for": [
+"c115"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/19.8",
+"for": [
+"c116"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/19.9",
+"for": [
+"c117"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/20.1",
+"for": [
+"c118"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/20.2",
+"for": [
+"c119"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/20.3",
+"for": [
+"c120"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/app01",
+"for": [
+"c121",
+"c122",
+"c123",
+"c124"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/app02",
+"for": [
+"c128"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/app03",
+"for": [
+"c129"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/app04",
+"for": [
+"c130"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/app05",
+"for": [
+"c131",
+"c132",
+"c133",
+"c134"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/app06",
+"for": [
+"c150"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/007a",
+"for": [
+"c151",
+"c152",
+"c153",
+"c154"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/app07",
+"for": [
+"c162"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/app09",
+"for": [
+"c163",
+"c164",
+"c165",
+"c166"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/%D7%A0%D7%A1%D7%A4%D7%97-%D7%99-%D7%94%D7%9B%D7%A9%D7%A8%D7%95%D7%AA-%D7%A7%D7%9C%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%95%D7%9E%D7%A2%D7%A9%D7%99%D7%95%D7%AA-0",
+"for": [
+"c167",
+"c168",
+"c169",
+"c170"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/%D7%A0%D7%A1%D7%A4%D7%97-%D7%9B-%D7%94%D7%AA%D7%90%D7%9E%D7%95%D7%AA-%D7%91%D7%A9%D7%9C-%D7%A7%D7%A9%D7%99%D7%99%D7%9D-%D7%91%D7%A9%D7%A4%D7%94-%D7%94%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA",
+"for": [
+"c177"
+]
+},
+{
+"url": "https://studean.huji.ac.il/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-0",
+"for": [
+"c251"
+]
+},
+{
+"url": "https://studean.huji.ac.il/%D7%A0%D7%94%D7%9C%D7%99-%D7%94%D7%92%D7%A9%D7%AA-%D7%95%D7%9C%D7%AA%D7%9D-%D7%95%D7%A2%D7%93%D7%94-%D7%9C%D7%AA%D7%99%D7%90%D7%95%D7%9D-%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D",
+"for": [
+"c252",
+"c253"
+]
+},
+{
+"url": "https://studean.huji.ac.il/%D7%A8%D7%A9%D7%99%D7%9E%D7%AA-%D7%A8%D7%9B%D7%96%D7%99-%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D",
+"for": [
+"c254",
+"c255",
+"c256",
+"c257"
+]
+},
+{
+"url": "https://openscholar.huji.ac.il/sites/default/files/acs/files/hafsakat_limudim.pdf",
+"for": [
+"c299",
+"c300",
+"c301"
+]
+},
+{
+"url": "https://openscholar.huji.ac.il/sites/default/files/acs/files/morim_talmidim.pdf",
+"for": [
+"c302",
+"c303",
+"c304"
+]
+},
+{
+"url": "https://openscholar.huji.ac.il/sites/default/files/acs/files/prohibition_of_consensual_intimate_relations-heb.pdf",
+"for": [
+"c305"
+]
+},
+{
+"url": "https://studean.huji.ac.il/sites/default/files/deansoffice/files/takanon_stud_cells.pdf",
+"for": [
+"c306",
+"c307",
+"c308",
+"c309"
+]
+},
+{
+"url": "https://studean.huji.ac.il/%D7%AA%D7%90%D7%99-%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%9D",
+"for": [
+"c328",
+"c329",
+"c330",
+"c331"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/CancellationProcedures",
+"for": [
+"c350"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/tuition",
+"for": [
+"c352"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/TuitionRates",
+"for": [
+"c353"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/IDF",
+"for": [
+"c354"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/appeal",
+"for": [
+"c355"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/AcademicExemption",
+"for": [
+"c356"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/card",
+"for": [
+"c357",
+"c358"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/key",
+"for": [
+"c359",
+"c360",
+"c361",
+"c362"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/special/2",
+"for": [
+"c363"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/special/10",
+"for": [
+"c364"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/TwoDegrees",
+"for": [
+"c365"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/special/12",
+"for": [
+"c366"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/MAstandard",
+"for": [
+"c367"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/FixedMA",
+"for": [
+"c368"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/MA/3",
+"for": [
+"c369"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/MAsummer",
+"for": [
+"c370"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/odefMA",
+"for": [
+"c371"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/BAexchange",
+"for": [
+"c372"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/MAexchange",
+"for": [
+"c373"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/exempt/4",
+"for": [
+"c374"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/exempt/5",
+"for": [
+"c375"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/NursingScholarships",
+"for": [
+"c376"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/aguda",
+"for": [
+"c377",
+"c378",
+"c379"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/withdrawal/research",
+"for": [
+"c380"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/withdrawal/4",
+"for": [
+"c381"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/MA/6",
+"for": [
+"c382"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/DrDental",
+"for": [
+"c383"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/PHDPHARMA",
+"for": [
+"c384"
+]
+},
+{
+"url": "https://new.huji.ac.il/%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%9D-%D7%9C%D7%90-%D7%9E%D7%9F-%D7%94%D7%9E%D7%A0%D7%99%D7%99%D7%9F",
+"for": [
+"c385"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/summary",
+"for": [
+"c386",
+"c387",
+"c720",
+"c388"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/loan",
+"for": [
+"c391"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/MA/1",
+"for": [
+"c392",
+"c393",
+"c394"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/PhdTuition",
+"for": [
+"c395"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/uniexempt",
+"for": [
+"c396"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/exempt/3",
+"for": [
+"c397"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/olympic",
+"for": [
+"c398"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/exempt/1",
+"for": [
+"c399",
+"c400",
+"c401"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/options",
+"for": [
+"c402"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/payment1",
+"for": [
+"c403"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/tuitionapproval",
+"for": [
+"c404",
+"c405"
+]
+},
+{
+"url": "https://studean.huji.ac.il/%D7%9E%D7%A1%D7%9C%D7%95%D7%9C%D7%99-%D7%9E%D7%A2%D7%95%D7%A8%D7%91%D7%95%D7%AA",
+"for": [
+"c415",
+"c416",
+"c417",
+"c418"
+]
+},
+{
+"url": "https://studean.huji.ac.il/%D7%94%D7%AA%D7%90%D7%9E%D7%95%D7%AA-%D7%91%D7%93%D7%A8%D7%9B%D7%99-%D7%94%D7%99%D7%91%D7%97%D7%A0%D7%95%D7%AA-0",
+"for": [
+"c435"
+]
+},
+{
+"url": "https://studean.huji.ac.il/%D7%A9%D7%99%D7%9C%D7%95%D7%91-%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%9D-%D7%A2%D7%9C-%D7%94%D7%A8%D7%A6%D7%A3-%D7%94%D7%90%D7%95%D7%98%D7%99%D7%A1%D7%98%D7%99-0",
+"for": [
+"c436"
+]
+},
+{
+"url": "https://studean.huji.ac.il/%D7%AA%D7%95%D7%9B%D7%9F",
+"for": [
+"c437"
+]
+},
+{
+"url": "https://sw.huji.ac.il/book/%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-%D7%9E%D7%9C%D7%97%D7%9E%D7%AA-%D7%97%D7%A8%D7%91%D7%95%D7%AA-%D7%91%D7%A8%D7%96%D7%9C",
+"for": [
+"sw5",
+"sw6"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/bachelor-info/registration-regulations-and-acceptance-conditions",
+"for": [
+"agr43"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/miluim-harvot-barzel/exemptions",
+"for": [
+"agr46",
+"agr47",
+"agr48",
+"agr49"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/miluim-harvot-barzel/studies/minimal",
+"for": [
+"agr55",
+"agr57"
+]
+},
+{
+"url": "https://hum.huji.ac.il/%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D-%D7%91%D7%99%D7%9F%D6%BE%D7%9E%D7%95%D7%A1%D7%93%D7%99%D7%99%D7%9D",
+"for": [
+"hum52"
+]
+},
+{
+"url": "https://education.huji.ac.il/studies_overview_secretary",
+"for": [
+"edu1",
+"edu2",
+"edu3",
+"edu4"
+]
+},
+{
+"url": "https://education.huji.ac.il/studies_special_status",
+"for": [
+"edu10",
+"edu11"
+]
+},
+{
+"url": "https://education.huji.ac.il/studies_teacher_training_study_program",
+"for": [
+"edu22",
+"edu24",
+"edu25"
+]
+},
+{
+"url": "https://education.huji.ac.il/studies_teacher_training_tracks",
+"for": [
+"edu26",
+"edu27",
+"edu28",
+"edu29"
+]
+},
+{
+"url": "https://education.huji.ac.il/students_teacher_training",
+"for": [
+"edu38"
+]
+},
+{
+"url": "https://education.huji.ac.il/studies_MA_educational_counseling",
+"for": [
+"edu42",
+"edu43"
+]
+},
+{
+"url": "https://education.huji.ac.il/students_scholarships",
+"for": [
+"edu44"
+]
+},
+{
+"url": "https://science.huji.ac.il/%D7%AA%D7%95%D7%90%D7%A8-%D7%A9%D7%A0%D7%99%D7%9E%D7%95%D7%A1%D7%9E%D7%9A",
+"for": [
+"sci35"
+]
+},
+{
+"url": "https://science.huji.ac.il/reserves",
+"for": [
+"sci36"
+]
+},
+{
+"url": "https://social.huji.ac.il/%D7%A1%D7%99%D7%95%D7%A2-%D7%A0%D7%95%D7%A1%D7%A3",
+"for": [
+"soc10",
+"soc11",
+"soc12",
+"soc13"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/4.2-study-program",
+"for": [
+"agr22"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/4.7-faculty-change",
+"for": [
+"agr23"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/5.2-english-studies",
+"for": [
+"agr24"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/5.3-library",
+"for": [
+"agr25"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/5.4-general-courses",
+"for": [
+"agr26",
+"agr27"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/6.2-attendance",
+"for": [
+"agr28"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/6.5-stored-courses",
+"for": [
+"agr29"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/6.12-courses-of-other-faculties",
+"for": [
+"agr30"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/6.13-camps",
+"for": [
+"agr31"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/9.1-grades-counted-in-average",
+"for": [
+"agr32"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/12.5-studies-renewal",
+"for": [
+"agr33"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/13.4-studies-recognition-bachelor",
+"for": [
+"agr34"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/13.6-studies-recognition-demands",
+"for": [
+"agr35"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/14.1-entitlement-demands",
+"for": [
+"agr36"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/14.2-final-grade-calculation",
+"for": [
+"agr37"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/14.7-graduation-ceremony",
+"for": [
+"agr38"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/studying-procedures/additional-procedures/20.3-reserve-duty",
+"for": [
+"agr39"
+]
+},
+{
+"url": "https://rector.huji.ac.il/news/%D7%94%D7%AA%D7%90%D7%A8%D7%92%D7%A0%D7%95%D7%AA-%D7%9E%D7%A2%D7%A8%D7%9A-%D7%94%D7%94%D7%95%D7%A8%D7%90%D7%94-%D7%A2%D7%9D-%D7%A1%D7%99%D7%95%D7%9D-%D7%9E%D7%A6%D7%91-%D7%94%D7%97%D7%99%D7%A8%D7%95%D7%9D",
+"for": [
+"c550",
+"c551"
+]
+},
+{
+"url": "https://bus.gov.il/route-planner-guide",
+"for": [
+"c507"
+]
+},
+{
+"url": "https://bus.gov.il/Student",
+"for": [
+"c508"
+]
+},
+{
+"url": "https://aguda.prpl.global/articles/101",
+"for": [
+"c510"
+]
+},
+{
+"url": "https://aguda.prpl.global/articles/bilwjuzgi5l1636642019222",
+"for": [
+"c511"
+]
+},
+{
+"url": "https://www.aguda.org.il/articles/agudamembership2025",
+"for": [
+"c688"
+]
+},
+{
+"url": "https://www.aguda.org.il/lockers",
+"for": [
+"c717"
+]
+},
+{
+"url": "https://aguda.prpl.global/boards",
+"for": [
+"c718"
+]
+},
+{
+"url": "https://sw.huji.ac.il/book/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%9C%D7%AA%D7%95%D7%90%D7%A8-%D7%A8%D7%90%D7%A9%D7%95%D7%9F",
+"for": [
+"sw19",
+"sw20"
+]
+},
+{
+"url": "https://sw.huji.ac.il/book/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%9C%D7%AA%D7%95%D7%90%D7%A8-%D7%A9%D7%A0%D7%99",
+"for": [
+"sw21",
+"sw22"
+]
+},
+{
+"url": "https://sw.huji.ac.il/book/%D7%9E%D7%9C%D7%92%D7%95%D7%AA-%D7%9C%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99-%D7%9E%D7%97%D7%A7%D7%A8-%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8%D7%98",
+"for": [
+"sw23",
+"sw24"
+]
+},
+{
+"url": "https://he.mathematics.huji.ac.il/%D7%9E%D7%95%D7%A1%D7%9E%D7%9A",
+"for": [
+"sci37"
+]
+},
+{
+"url": "https://he.mathematics.huji.ac.il/%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8%D7%98",
+"for": [
+"sci38"
+]
+},
+{
+"url": "https://he.mathematics.huji.ac.il/%D7%A4%D7%A8%D7%A1%D7%99%D7%9D-%D7%9C%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99-%D7%AA%D7%90%D7%A8%D7%99%D7%9D-%D7%9E%D7%AA%D7%A7%D7%93%D7%9E%D7%99%D7%9D",
+"for": [
+"sci39"
+]
+},
+{
+"url": "https://he.mathematics.huji.ac.il/%D7%AA%D7%9E%D7%99%D7%9B%D7%94-%D7%9B%D7%9C%D7%9B%D7%9C%D7%99%D7%AA",
+"for": [
+"sci40"
+]
+},
+{
+"url": "https://studentsadmin.huji.ac.il/contactheb",
+"for": [
+"contacts"
+]
+},
+{
+"url": "https://studean.huji.ac.il/negishut",
+"for": [
+"contacts"
+]
+},
+{
+"url": "https://shnaton.huji.ac.il/",
+"for": [
+"contacts"
+]
+},
+{
+"url": "http://pnyot.huji.ac.il/tuition",
+"for": [
+"contacts"
+]
+},
+{
+"url": "https://research-students.huji.ac.il/",
+"for": [
+"contacts"
+]
+},
+{
+"url": "https://hatrada.huji.ac.il/",
+"for": [
+"contacts"
+]
+},
+{
+"url": "https://www.huji.ac.il/cgi-bin/mm/ScriptsXpA/mgrqcgi?appname=RISHUM&prgname=CreateExtMessageToUniversity&arguments=-N0,-N642",
+"for": [
+"contacts"
+]
+},
+{
+"url": "https://linktr.ee/AgudaHUJI",
+"for": [
+"contacts"
+]
+},
+{
+"url": "https://dorms.huji.ac.il/",
+"for": [
+"contacts"
+]
+},
+{
+"url": "https://route.bus.gov.il/",
+"for": [
+"contacts"
+]
+},
+{
+"url": "https://info.huji.ac.il/bachelor/Life-Sciences",
+"for": [
+"book"
+]
+},
+{
+"url": "https://ling.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://amirim.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://criminology.huji.ac.il/book/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/bachelor/Communication-and-Journalism",
+"for": [
+"book"
+]
+},
+{
+"url": "https://hafakulta.agri.huji.ac.il/%D7%9E%D7%93%D7%A2%D7%99-%D7%94%D7%A6%D7%9E%D7%97-%D7%95%D7%92%D7%A0%D7%98%D7%99%D7%A7%D7%94-%D7%91%D7%97%D7%A7%D7%9C%D7%90%D7%95%D7%AA",
+"for": [
+"book"
+]
+},
+{
+"url": "https://en-science.huji.ac.il/ma-consultants/institute-mathematics",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/master/Bio-Medical-Sciences",
+"for": [
+"book"
+]
+},
+{
+"url": "https://hafakulta.agri.huji.ac.il/hanhala",
+"for": [
+"book"
+]
+},
+{
+"url": "https://en-science.huji.ac.il/people/ma-consultants/institute-earth-sciences",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/master/Child-Clinical-and-School-Psychology",
+"for": [
+"book"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/contact-study-programs-secretariats",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/bachelor/Military-Track-Medicine",
+"for": [
+"book"
+]
+},
+{
+"url": "https://law.huji.ac.il/%D7%91%D7%A2%D7%9C%D7%99-%D7%AA%D7%A4%D7%A7%D7%99%D7%93%D7%99%D7%9D-%D7%91%D7%A4%D7%A7%D7%95%D7%9C%D7%98%D7%94",
+"for": [
+"book"
+]
+},
+{
+"url": "https://en.cognitive.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/master/Combined-Studies-In-Education",
+"for": [
+"book"
+]
+},
+{
+"url": "https://medicine.ada.huji.ac.il/he/aboutFaculty/Pages/facultyOfficials.aspx",
+"for": [
+"book"
+]
+},
+{
+"url": "https://ir.huji.ac.il/%D7%A6%D7%A8%D7%95-%D7%A7%D7%A9%D7%A8",
+"for": [
+"book"
+]
+},
+{
+"url": "https://en.russian.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://hafakulta.agri.huji.ac.il/%D7%98%D7%9C%D7%A4%D7%95%D7%A0%D7%99%D7%9D",
+"for": [
+"book"
+]
+},
+{
+"url": "https://hafakulta.agri.huji.ac.il/%D7%94%D7%9E%D7%9B%D7%95%D7%9F-%D7%9C%D7%9E%D7%93%D7%A2%D7%99-%D7%94%D7%A1%D7%91%D7%99%D7%91%D7%94",
+"for": [
+"book"
+]
+},
+{
+"url": "https://complit.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://ppe.huji.ac.il/book/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/bachelor/English",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/bachelor/Dental-Medicine",
+"for": [
+"book"
+]
+},
+{
+"url": "https://hebrew-language.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://romance.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://en.aph.huji.ac.il/faculty/administrative-staff",
+"for": [
+"book"
+]
+},
+{
+"url": "https://en.asia.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://sw.huji.ac.il/%D7%99%D7%A2%D7%95%D7%A5-%D7%90%D7%A7%D7%93%D7%9E%D7%99",
+"for": [
+"book"
+]
+},
+{
+"url": "https://sw.huji.ac.il/book/export/html/30059",
+"for": [
+"book"
+]
+},
+{
+"url": "https://languages.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://he.mathematics.huji.ac.il/%D7%90%D7%A0%D7%A9%D7%99-%D7%A7%D7%A9%D7%A8",
+"for": [
+"book"
+]
+},
+{
+"url": "https://en.classics.huji.ac.il/people",
+"for": [
+"book"
+]
+},
+{
+"url": "https://en.german.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://en.hebrew-language.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://hum.huji.ac.il/%D7%9E%D7%96%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%9C%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99-%D7%94%D7%95%D7%A8%D7%90%D7%94-%D7%95%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99%D7%9D",
+"for": [
+"book"
+]
+},
+{
+"url": "https://hafakulta.agri.huji.ac.il/%D7%91%D7%99%D7%AA-%D7%94%D7%A1%D7%A4%D7%A8-%D7%94%D7%91%D7%99%D7%A0%D7%9C%D7%90%D7%95%D7%9E%D7%99-%D7%9C%D7%9E%D7%93%D7%A2%D7%99-%D7%94%D7%97%D7%A7%D7%9C%D7%90%D7%95%D7%AA",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/bachelor/School-Of-Pharmacy",
+"for": [
+"book"
+]
+},
+{
+"url": "https://folklore.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/bachelor/Electrical-and-Computer-Engineering",
+"for": [
+"book"
+]
+},
+{
+"url": "https://talmud.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/bachelor/Physics",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/bachelor/Islamic-and-Middle-East-Stud",
+"for": [
+"book"
+]
+},
+{
+"url": "https://sociology.huji.ac.il/book/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8",
+"for": [
+"book"
+]
+},
+{
+"url": "https://en.complit.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://social.huji.ac.il/%D7%9E%D7%96%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99%D7%9D",
+"for": [
+"book"
+]
+},
+{
+"url": "https://cognitive.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/bachelor/Comparative-Religion",
+"for": [
+"book"
+]
+},
+{
+"url": "https://en.theatre.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://hafakulta.agri.huji.ac.il/%D7%9B%D7%9C%D7%9B%D7%9C%D7%AA-%D7%A1%D7%91%D7%99%D7%91%D7%94-%D7%95%D7%A0%D7%99%D7%94%D7%95%D7%9C",
+"for": [
+"book"
+]
+},
+{
+"url": "https://ilas.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://bschool.huji.ac.il/school-staff",
+"for": [
+"book"
+]
+},
+{
+"url": "https://education.huji.ac.il/professional_development_education_staff",
+"for": [
+"book"
+]
+},
+{
+"url": "https://hum.huji.ac.il/%D7%91%D7%A2%D7%9C%D7%99-%D7%AA%D7%A4%D7%A7%D7%99%D7%93%D7%99%D7%9D",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/master/Yiddish",
+"for": [
+"book"
+]
+},
+{
+"url": "https://history.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://english.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/bachelor/Electrical-Engineering-and-Applied-Physics",
+"for": [
+"book"
+]
+},
+{
+"url": "https://hebliterature.huji.ac.il/home",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/bachelor/Sociology-and-Anthropology",
+"for": [
+"book"
+]
+},
+{
+"url": "https://education.huji.ac.il/staff_administrative",
+"for": [
+"book"
+]
+},
+{
+"url": "https://education.huji.ac.il/%D7%9E%D7%A0%D7%94%D7%9C%D7%99/%D7%9E%D7%96%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99%D7%9D",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/bachelor/Economics",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/bachelor/Medicine",
+"for": [
+"book"
+]
+},
+{
+"url": "https://sw.huji.ac.il/book/%D7%91%D7%95%D7%92%D7%A8-%D7%91%D7%A2%D7%91%D7%95%D7%93%D7%94-%D7%A1%D7%95%D7%A6%D7%99%D7%90%D7%9C%D7%99%D7%AA",
+"for": [
+"book"
+]
+},
+{
+"url": "https://jewishthought.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://hafakulta.agri.huji.ac.il/%D7%9E%D7%93%D7%A2%D7%99-%D7%94%D7%A7%D7%A8%D7%A7%D7%A2-%D7%95%D7%94%D7%9E%D7%99%D7%9D",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/master/Teaching-And-Learning",
+"for": [
+"book"
+]
+},
+{
+"url": "https://heb.archaeology.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://jewish-history.huji.ac.il/book/%D7%94%D7%99%D7%A1%D7%98%D7%95%D7%A8%D7%99%D7%94-%D7%A9%D7%9C-%D7%94%D7%97%D7%95%D7%92",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/bachelor/Statistics-And-Data-Science",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/master/Geography",
+"for": [
+"book"
+]
+},
+{
+"url": "https://hafakulta.agri.huji.ac.il/%D7%9E%D7%97%D7%9C%D7%95%D7%AA-%D7%A6%D7%9E%D7%97%D7%99%D7%9D-%D7%95%D7%9E%D7%99%D7%A7%D7%A8%D7%95%D7%91%D7%99%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/bachelor/Nursing-Ein-Kerem",
+"for": [
+"book"
+]
+},
+{
+"url": "https://en.inter.huji.ac.il/people",
+"for": [
+"book"
+]
+},
+{
+"url": "https://culture.huji.ac.il/book/administrative-staff",
+"for": [
+"book"
+]
+},
+{
+"url": "https://bschool.huji.ac.il/positions",
+"for": [
+"book"
+]
+},
+{
+"url": "https://musicology.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://science.huji.ac.il/vocab/%D7%9E%D7%96%D7%9B%D7%99%D7%A8%D7%95%D7%AA",
+"for": [
+"book"
+]
+},
+{
+"url": "https://en.religion.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://social.huji.ac.il/people/%D7%A1%D7%92%D7%9C/%D7%9E%D7%96%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99%D7%9D",
+"for": [
+"book"
+]
+},
+{
+"url": "https://ap.huji.ac.il/%D7%99%D7%A6%D7%99%D7%A8%D7%AA-%D7%A7%D7%A9%D7%A8",
+"for": [
+"book"
+]
+},
+{
+"url": "https://study.agri.huji.ac.il/mazkirut",
+"for": [
+"book"
+]
+},
+{
+"url": "https://philosophy.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/master/Environmental-Sciences",
+"for": [
+"book"
+]
+},
+{
+"url": "https://politics.huji.ac.il/book/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8",
+"for": [
+"book"
+]
+},
+{
+"url": "https://en.arthistory.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/master/Public-Policy-Program-in-Leadership",
+"for": [
+"book"
+]
+},
+{
+"url": "https://mathematics.huji.ac.il/people",
+"for": [
+"book"
+]
+},
+{
+"url": "https://sw.huji.ac.il/people/people/%D7%A1%D7%99%D7%95%D7%95%D7%92-%D7%90%D7%A0%D7%A9%D7%99-%D7%A1%D7%92%D7%9C/%D7%94%D7%A0%D7%94%D7%9C%D7%94-%D7%95%D7%A1%D7%92%D7%9C-%D7%9E%D7%A0%D7%94%D7%9C%D7%99",
+"for": [
+"book"
+]
+},
+{
+"url": "https://sw.huji.ac.il/people/%D7%A1%D7%99%D7%95%D7%95%D7%92-%D7%90%D7%A0%D7%A9%D7%99-%D7%A1%D7%92%D7%9C/%D7%94%D7%A0%D7%94%D7%9C%D7%94-%D7%95%D7%A1%D7%92%D7%9C-%D7%9E%D7%A0%D7%94%D7%9C%D7%99",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/master/Geology",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/master/Mathematics",
+"for": [
+"book"
+]
+},
+{
+"url": "https://dental.huji.ac.il/people",
+"for": [
+"book"
+]
+},
+{
+"url": "https://chemistry.huji.ac.il/contacts-0",
+"for": [
+"book"
+]
+},
+{
+"url": "https://hafakulta.agri.huji.ac.il/%D7%91%D7%99%D7%95%D7%9B%D7%99%D7%9E%D7%99%D7%94-%D7%9E%D7%93%D7%A2%D7%99-%D7%94%D7%9E%D7%96%D7%95%D7%9F-%D7%95%D7%AA%D7%96%D7%95%D7%A0%D7%94",
+"for": [
+"book"
+]
+},
+{
+"url": "https://law.huji.ac.il/%D7%99%D7%95%D7%A2%D7%A6%D7%99%D7%9D",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/bachelor/Computer-Sciences",
+"for": [
+"book"
+]
+},
+{
+"url": "https://en.talmud.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://jewishstudies.huji.ac.il/",
+"for": [
+"book"
+]
+},
+{
+"url": "https://education.huji.ac.il/people/staff/student_secretariat",
+"for": [
+"book"
+]
+},
+{
+"url": "https://en.politics.huji.ac.il/people",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/bachelor/Psycobiology-Program",
+"for": [
+"book"
+]
+},
+{
+"url": "https://bschool.huji.ac.il/secretariat",
+"for": [
+"book"
+]
+},
+{
+"url": "https://hafakulta.agri.huji.ac.il/%D7%90%D7%A0%D7%98%D7%95%D7%9E%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94",
+"for": [
+"book"
+]
+},
+{
+"url": "https://info.huji.ac.il/master/Classical-Studies",
+"for": [
+"book"
+]
+},
+{
+"url": "https://law.huji.ac.il/book/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%94%D7%A4%D7%A7%D7%95%D7%9C%D7%98%D7%94-0",
+"for": [
+"law900?"
+]
+}
+]

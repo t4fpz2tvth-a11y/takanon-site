@@ -1,9 +1,9 @@
 {
- "t": "2026-12-20T10:13:03.761Z",
+ "t": "2026-12-27T11:13:08.202Z",
  "looked": 130,
  "first": 0,
- "changed": 0,
- "lost": 0,
- "unreachable": 130,
+ "changed": 4,
+ "lost": 2,
+ "unreachable": 4,
  "sources": 130
 }

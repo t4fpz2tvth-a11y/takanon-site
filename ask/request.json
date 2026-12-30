@@ -1,1 +1,1 @@
-{"tag": "story1", "prompt": "story_full.md", "models": ["anthropic/claude-sonnet-5.5", "anthropic/claude-haiku-5.5"]}
+{"tag": "story1", "prompt": "story_full.md", "models": ["anthropic/claude-sonnet-5.5"]}

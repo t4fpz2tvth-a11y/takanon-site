@@ -3,6 +3,7 @@
 import { text, json, setup, who, allowed, codeCookie, setCookie, newSession, endSession, locked } from '../_lib.js';
 import { newCase } from './push.js';
 import { dropCase, dropDrafts } from '../_files.js';
+import { editCase, mergeNotes, openNotes, tellOpened, caseUpdated } from '../_notes.js';
 const segs = p => String(p).split('/').filter(Boolean);
 // 4.11.2026 (Yoni's decision): a closed case is kept for one year from its closing, then removed with its steps and its
 // private record. Checked at most every six hours by each server copy, on the next call
@@ -96,6 +97,26 @@ export async function onRequestPost({ request, env, waitUntil }) {
       const fresh = mine && !(await env.DB.prepare('SELECT 1 FROM docs WHERE path = ?').bind(path).first());
       await env.DB.prepare('INSERT OR REPLACE INTO docs (path, coll, data, t) VALUES (?, ?, ?, ?)').bind(path, coll, s, now).run();
       if (fresh) await tell(newCase(env, new URL(request.url).origin, u, sg[3], !!data.general));
+      return json({ ok: true });
+    }
+    // 30.12.2026 (Yoni: the head hears when a remark was opened and when a case was updated): a case record is changed against what is
+    // stored at that moment (a reply that came meanwhile stays), and its own coordinator's change may tell the head (_notes.js)
+    const cs = segs(path);
+    if (cs.length === 4 && cs[0] === 'log' && cs[2] === 'cases') {
+      const own = cs[1] === u.uid && !u.admin; let heads = [];
+      const e = await editCase(env, path, d => {
+        const m = Object.assign({}, d, data);
+        // the page sends only the details and the steps that changed, and counts on the rest staying (as in Claude's own store): until
+        // 30.12.2026 one changed detail of the student (a course) dropped the others from the record until the next full write
+        for (const k of ['student', 'im']) if (d[k] && data[k] && typeof d[k] === 'object' && typeof data[k] === 'object' && !Array.isArray(data[k])) m[k] = Object.assign({}, d[k], data[k]);
+        if (d.headNotes || data.headNotes) { m.headNotes = mergeNotes(d.headNotes, data.headNotes, u.admin); heads = [];
+          if (own) { const was = new Map((d.headNotes || []).map(x => [x && x.id, x]));   // an older page marks "seen" by itself: that is an opening too
+            m.headNotes = m.headNotes.map(x => { const w = was.get(x.id); if (!x.seen || x.openedT || (w && w.seen)) return x; const o = openNotes({ headNotes: [Object.assign({}, x, { seen: false })] }, 'bot'); heads.push(...o.heads); return o.list[0]; }); } }
+        return m;
+      });
+      if (e.missing) return json({ code: 'invalid_argument', message: 'missing' }, 404);
+      if (e.busy) return json({ code: 'unavailable' }, 503);
+      if (own) { const o = new URL(request.url).origin; await tell((async () => { try { await tellOpened(env, o, u, cs[3], heads, 'bot'); } catch (_) {} await caseUpdated(env, o, u, cs[3], e.old, e.data); })()); }
       return json({ ok: true });
     }
     const r = await env.DB.prepare('SELECT data FROM docs WHERE path = ?').bind(path).first();

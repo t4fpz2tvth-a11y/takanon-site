@@ -38,7 +38,7 @@ export async function onRequestPost({ request, env }) {
     if (!(lead && lead.write && lead.of.includes(owner)) || !UID.test(owner) || !UID.test(id)) return json({ error: 'not allowed' }, 403);
     const text = String(b.text || '').replace(/[\u0000-\u0008\u000b-\u001f]/g, ' ').replace(/[ \t]+/g, ' ').trim().slice(0, 600); if (!text) return json({ error: 'empty' }, 400);
     const path = 'log/' + owner + '/cases/' + id, r = await env.DB.prepare('SELECT data FROM docs WHERE path = ?').bind(path).first(); if (!r) return json({ error: 'no such case' }, 404);
-    const d = JSON.parse(r.data), list = (Array.isArray(d.headNotes) ? d.headNotes : []).concat([{ id: Date.now().toString(36), t: new Date().toISOString(), text, seen: false, by: String(u.name || '').slice(0, 60) }]).slice(-20);
+    const d = JSON.parse(r.data), list = (Array.isArray(d.headNotes) ? d.headNotes : []).concat([{ id: Date.now().toString(36), t: new Date().toISOString(), text, seen: false, by: String(u.name || '').slice(0, 60), byUid: u.uid }]).slice(-20);
     await env.DB.prepare('UPDATE docs SET data = ? WHERE path = ?').bind(JSON.stringify(Object.assign({}, d, { headNotes: list })), path).run();
     return json({ ok: true });
   }

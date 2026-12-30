@@ -59,16 +59,27 @@ export async function notify(env, uid, body, url) {
 // 17.11.2026 23:35 (Yoni: "שיגיד בדיוק באיזה מקרה, מה ההערה, וקישור ישיר"): the mail now names the case (as the head's page
 // describes it), carries the remark and links straight to the case. So the remark and that description do pass through the
 // department's mailbox to the coordinator's; that is the head's decision. A double tap within a minute sends one mail. Until the script is connected (or updated), nothing is sent
-async function mailNote(env, uid, more) {
+// 30.12.2026 (Yoni: the coordinator answers in the mail itself, and the answer is kept in the bot): each mail carries a code of its
+// own (nref:<code> -> the coordinator, the case, the remark, the address), good for 60 days. A script of 30.12.2026 or later (tool
+// "note_mail") puts it in the subject and collects the answers (/api/notes, op "mail"); an older one sends the mail as before
+const REF = () => [...crypto.getRandomValues(new Uint8Array(10))].map(x => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[x % 32]).join('');
+export async function mailNote(env, uid, more, at) {
   try {
     const last = await env.DB.prepare('SELECT v FROM push_cfg WHERE k = ?').bind('mail:' + uid).first();
-    if (last && Date.now() - Number(last.v) < 60e3) return false;   // 23:35: each remark has its own mail now (it carries the remark), so only a double tap is held back
+    if (!at && last && Date.now() - Number(last.v) < 60e3) return false;   // 23:35: each remark has its own mail now (it carries the remark), so only a double tap is held back; 30.12.2026: a remark kept by /api/notes is never a double
     const row = await env.DB.prepare('SELECT data FROM docs WHERE path = ?').bind('config/sheet').first(), cfg = row ? JSON.parse(row.data) : {};
     const secret = (env.SHEET_SECRET && String(env.SHEET_SECRET).length >= 24) ? String(env.SHEET_SECRET) : cfg.secret || '';
     const rec = await env.DB.prepare('SELECT data FROM docs WHERE path = ?').bind('log/' + uid).first(), to = rec ? String(JSON.parse(rec.data).email || '').trim() : '';
     if (!cfg.url || secret.length < 24 || to.length > 120 || !/^[^@\s,;<>]+@[^@\s,;<>]+\.[^@\s,;<>]+$/.test(to)) return false;
-    const r = await fetch(cfg.url, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ tool: 'send_mail', args: Object.assign({ to }, more || {}), secret }), redirect: 'follow' });
-    let j = null; try { j = JSON.parse(await r.text()); } catch (_) {}
+    const call = async (tool, args) => { const r = await fetch(cfg.url, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ tool, args, secret }), redirect: 'follow' }); let j = null; try { j = JSON.parse(await r.text()); } catch (_) {} return j; };
+    let j = null;
+    if (at && at.id && at.nid) {
+      const ref = REF();
+      await env.DB.prepare('INSERT INTO push_cfg (k, v) VALUES (?, ?)').bind('nref:' + ref, JSON.stringify({ uid, id: at.id, nid: at.nid, to, t: Date.now() })).run();
+      await env.DB.prepare("DELETE FROM push_cfg WHERE k LIKE 'nref:%' AND json_extract(v, '$.t') < ?").bind(Date.now() - 60 * 864e5).run();
+      j = await call('note_mail', Object.assign({ to, ref }, more || {}));
+    }
+    if (!(j && j.ok)) j = await call('send_mail', Object.assign({ to }, more || {}));
     if (!(j && j.ok)) return false;
     await env.DB.prepare('INSERT INTO push_cfg (k, v) VALUES (?, ?) ON CONFLICT (k) DO UPDATE SET v = excluded.v').bind('mail:' + uid, String(Date.now())).run();
     return true;

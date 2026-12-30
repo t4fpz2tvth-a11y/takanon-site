@@ -91,7 +91,7 @@ self.addEventListener('notificationclick', (e) => {
   const url = (e.notification.data && e.notification.data.url) || ROOT();
   e.waitUntil((async () => {
     const all = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
-    for (const c of all) { if (new URL(c.url).pathname.indexOf(ROOT()) === 0) { try { await c.navigate(url); } catch (_) {} try { return await c.focus(); } catch (_) {} } }
+    for (const c of all) { if (new URL(c.url).pathname.indexOf(ROOT()) === 0) { let w = null; try { w = await c.navigate(url); } catch (_) {} if (!w) try { c.postMessage({ tkGo: url }); } catch (_) {}   /* 30.12.2026: a phone that does not let the page be moved from here: the page moves itself */ try { return await (w || c).focus(); } catch (_) {} } }
     return self.clients.openWindow(url);
   })());
 });

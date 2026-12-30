@@ -7,6 +7,7 @@
 //   POST { op: 'state' | 'key' | 'unkey' | 'take' } (the signed-in page) -> { hasKey, shortcut } | { key } | { ok } | { items }
 import { json, text, who, sha } from '../_lib.js';
 import { transcribe, kindOf, readImage, readPdf, readZip } from '../_voice.js';
+import { saveWhole, claimFile } from '../_files.js';
 // the iCloud link of the Apple Shortcut "לבוט הרכזים" (not a secret); the setting SHORTCUT_URL overrides it
 const SHORTCUT = 'https://www.icloud.com/shortcuts/b4651da468e84c5dbf6cf4616e6576e6';   // 17.11.2026 13:49, from Yoni
 const MAX = 12 * 1048576, KEEP = 30 * 60e3, KEY = /^[a-f0-9]{40}$/;
@@ -72,6 +73,12 @@ export async function onRequestPost({ request, env }) {
       const a = new Uint8Array(16); crypto.getRandomValues(a);
       const id = [...a].map(x => x.toString(16).padStart(2, '0')).join('');
       await env.DB.prepare('INSERT INTO inbox_t (id, body, t) VALUES (?, ?, ?)').bind(id, what.kind[0] + '|' + said.slice(0, 60000), Date.now()).run();
+      // 30.12.2026 (Yoni: the head sees every file, recordings too): the recording, picture or document itself waits with its text
+      // for the case it will be sent with (../_files.js). A failure here never stops the text from arriving
+      if (what.kind !== 'text') try {
+        const mime = what.kind === 'pdf' ? 'application/pdf' : what.mime || (request.headers.get('Content-Type') || '').split(';')[0];
+        await saveWhole(env, { tk: id, name: name === 'הודעה קולית' && what.kind !== 'voice' ? (what.kind === 'image' ? 'תמונה מוואטסאפ' : 'מסמך מוואטסאפ') : name, mime: /^multipart/i.test(mime) ? '' : mime, kind: { voice: 'voice', image: 'image', pdf: 'pdf' }[what.kind] || 'doc', bytes: buf, txt: said });
+      } catch (_) {}
       return back(id);
     }
     await env.DB.prepare('INSERT INTO inbox (uid, name, body, t) VALUES (?, ?, ?, ?)').bind(owner.uid, name, said.slice(0, 60000), Date.now()).run();
@@ -110,7 +117,7 @@ export async function onRequestPost({ request, env }) {
     // arrived means the Shortcut is installed and works; the head can reset it (voice-reset), and the button comes back
     if (r) await env.DB.prepare('INSERT INTO inbox_done (uid, t, last, n) VALUES (?, ?, ?, 1) ON CONFLICT (uid) DO UPDATE SET last = excluded.last, n = n + 1').bind(w.uid, Date.now(), Date.now()).run();
     const m = r ? /^([vitpz])\|([\s\S]*)$/.exec(r.body) : null;
-    return json({ text: r ? (m ? m[2] : r.body) : '', kind: m ? { v: 'voice', i: 'image', t: 'text', p: 'doc', z: 'doc' }[m[1]] : 'voice', gone: !r });
+    return json({ text: r ? (m ? m[2] : r.body) : '', kind: m ? { v: 'voice', i: 'image', t: 'text', p: 'doc', z: 'doc' }[m[1]] : 'voice', gone: !r, fid: r ? await claimFile(env, id, w.uid) : '' });
   }
   if (b.op === 'take') {
     const rs = await env.DB.prepare('SELECT id, name, body, t FROM inbox WHERE uid = ? ORDER BY id LIMIT 10').bind(w.uid).all(), items = rs.results || [];

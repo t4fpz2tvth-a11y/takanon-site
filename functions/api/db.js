@@ -2,6 +2,7 @@
 // collection add/orderBy/limit/get), kept in Cloudflare D1. POST { op, path, data?, order?, dir?, limit? } with X-Code.
 import { text, json, setup, who, allowed, codeCookie, setCookie, newSession, endSession, locked } from '../_lib.js';
 import { newCase } from './push.js';
+import { dropCase, dropDrafts } from '../_files.js';
 const segs = p => String(p).split('/').filter(Boolean);
 // 4.11.2026 (Yoni's decision): a closed case is kept for one year from its closing, then removed with its steps and its
 // private record. Checked at most every six hours by each server copy, on the next call
@@ -17,7 +18,9 @@ async function sweep(env) {
       const [, uid, , id] = segs(r.path), priv = 'data/users/' + uid + '/priv/cases/' + id;
       await env.DB.prepare('DELETE FROM docs WHERE path = ? OR path LIKE ? OR path = ? OR path LIKE ?').bind(r.path, r.path + '/%', priv, priv + '/%').run();
       await env.DB.prepare('DELETE FROM docs WHERE path = ?').bind('log/' + uid + '/orig/' + id).run();   // 20.11.2026: the pasted message kept for the head goes with its case
+      await env.DB.prepare('DELETE FROM docs WHERE path = ?').bind('log/' + uid + '/story/' + id).run(); await dropCase(env, uid, id);   // 30.12.2026: and its files and its story
     }
+    await dropDrafts(env, now);   // 30.12.2026: shared recordings that no question took
     // 5.11.2026: the public bot's feedback is kept for one year
     await env.DB.prepare("DELETE FROM docs WHERE coll = 'fb' AND t < ?").bind(now - 365 * 864e5).run();
     // 16.11.2026: the "לא נמצא" list is kept for one year too
@@ -50,6 +53,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   }
   const write = ['set', 'update', 'delete', 'add'].includes(op);
   let ok = allowed(u, path, write, op);
+  if (/^log\/[^/]+\/story(\/|$)/.test(path) && !u.admin) ok = false;   // 30.12.2026: the head's story of a case is the head's alone
   // 17.11.2026 21:30 (Yoni approved remarks beside the addresses): the shared book lets a coordinator add; changing and deleting
   // are the head's. One exception: a coordinator deletes a remark (note: true) that they wrote themselves
   if (!ok && op === 'delete' && !u.notify && !u.bench && (sg0 => sg0.length === 2 && sg0[0] === 'dir')(segs(path))) {
@@ -106,7 +110,11 @@ export async function onRequestPost({ request, env, waitUntil }) {
     // copy (X-Preview), a deleted case takes its private record with it, as the yearly sweep already does
     const sg = segs(path);
     // 20.11.2026: the pasted message kept for the head (log/<uid>/orig/<case>) is deleted with its case, from every copy
-    if (sg.length === 4 && sg[0] === 'log' && sg[2] === 'cases') await env.DB.prepare('DELETE FROM docs WHERE path = ?').bind('log/' + sg[1] + '/orig/' + sg[3]).run();
+    if (sg.length === 4 && sg[0] === 'log' && sg[2] === 'cases') {
+      await env.DB.prepare('DELETE FROM docs WHERE path = ?').bind('log/' + sg[1] + '/orig/' + sg[3]).run();
+      await env.DB.prepare('DELETE FROM docs WHERE path = ?').bind('log/' + sg[1] + '/story/' + sg[3]).run();   // 30.12.2026: the case's story and its files too
+      try { await dropCase(env, sg[1], sg[3]); } catch (_) {}
+    }
     if (request.headers.get('X-Preview') === '1' && sg.length === 4 && sg[0] === 'log' && sg[2] === 'cases') {
       const priv = 'data/users/' + sg[1] + '/priv/cases/' + sg[3];
       await env.DB.prepare('DELETE FROM docs WHERE path = ? OR path LIKE ?').bind(priv, priv + '/%').run();
